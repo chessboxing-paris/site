@@ -40,4 +40,6 @@ jobs:
       - name: Lancer Lighthouse
         run: npx --yes @lhci/cli@0.15.1 autorun || true
       - name: Résumer les scores
-        run: node outils/lighthouse_resume.js
+        run: node outils/lighthouse_resume.js scores
+      - name: Points à corriger
+        run: node outils/lighthouse_resume.js problemes
