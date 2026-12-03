@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Génère les pages du site à partir de src/. Lancer : python3 build.py"""
-import json, re, pathlib
+import json, re, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+import accueil
 
 ROOT = pathlib.Path(__file__).parent
 SRC = ROOT / "src"
@@ -167,7 +169,7 @@ insta = ('<section><div class="s-wrap"><div class="s-kick">Instagram</div>'
 # --- Pages ---
 page("", "Chessboxing Paris",
      "Rejoignez le Chessboxing Paris, un club en plein essor qui rassemble vos passions : les échecs, la boxe, et ce sport unique et inédit qui combine les deux. Découvrez le chessboxing, sport inventé par Enki Bilal en 1992.",
-     (SRC / "accueil.html").read_text(encoding="utf-8"), css="accueil.css", keywords=KEYWORDS, jsonld=ORG)
+     accueil.render(json.loads((ROOT / "content" / "accueil.json").read_text(encoding="utf-8"))), css="accueil.css", keywords=KEYWORDS, jsonld=ORG)
 
 page("vie-du-club", "Vie du club · Chessboxing Paris", "Salles, champions et actualités du club Chessboxing Paris.",
      hub("Vie du club", VIE), css="accueil.css", index=True)
