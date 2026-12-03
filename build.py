@@ -163,7 +163,8 @@ def textes(name):
     # Mode édition : repères invisibles pour retrouver chaque champ dans Pages CMS (assets/edition.js)
     stem = name.replace(".html", "")
     champs = json.loads((ROOT / "outils" / "champs" / f"{stem}.json").read_text(encoding="utf-8"))
-    carte = {c["name"]: [sec["label"], c["label"]] for sec in champs for c in sec["fields"]}
+    carte = {c["name"]: [sec["label"], c["label"], ("P" + c["name"][1:]) if c["name"].startswith("i") else c["name"].upper()]
+             for sec in champs for c in sec["fields"]}
     ecrire_carte(stem, carte)
 
     def val(m):
