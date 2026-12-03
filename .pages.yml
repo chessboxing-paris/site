@@ -2,6 +2,8 @@
 media:
   input: img
   output: img
+  categories: [image]
+  rename: safe
 
 content:
   - name: accueil
