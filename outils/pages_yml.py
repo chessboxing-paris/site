@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Régénère la fin de .pages.yml (formulaires des autres pages) à partir de outils/champs/*.json.
+Usage : python3 outils/pages_yml.py"""
+import json, pathlib, re
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+PAGES = [("nos-salles", "Nos salles", "vie-du-club-nos-salles"),
+         ("nos-champions", "Nos champions", "vie-du-club-nos-champions"),
+         ("competitions", "Compétitions", "competitions-comp-titions-de-chessboxing"),
+         ("regles", "Règles", "competitions-regles"),
+         ("calendrier", "Calendrier", "competitions-calendrier"),
+         ("database", "Base de données", "competitions-database"),
+         ("wcbo-2026", "Worlds WCBO 2026", "competitions-wcbo-2026")]
+
+
+def j(x):
+    return json.dumps(x, ensure_ascii=False)
+
+
+out = ["  - name: pages", "    label: Autres pages", "    type: group", "    items:"]
+for key, label, f in PAGES:
+    champs = json.loads((ROOT / "outils" / "champs" / f"{f}.json").read_text(encoding="utf-8"))
+    for sec in champs:
+        for c in sec["fields"]:
+            c["label"] = re.sub(r"<[^>]+>", "", c["label"])
+    out.append(f"      - name: {key}\n        label: {j(label)}\n        type: file\n        path: content/pages/{f}.json\n"
+               f"        format: json\n        fields: {j(champs)}")
+out += ["  - name: gabarits", "    label: Mise en page (HTML, pour les avancés)", "    type: group", "    items:"]
+for key, label, f in PAGES:
+    out.append(f"      - {{ name: gabarit-{key}, label: {j(label)}, type: file, path: src/pages/{f}.html }}")
+out.append("      - { name: mentions, label: Mentions légales, type: file, path: src/mentions-legales.html }")
+
+p = ROOT / ".pages.yml"
+s = p.read_text(encoding="utf-8")
+s = s[:s.index("  - name: blocs")] if "  - name: blocs" in s else s[:s.index("  - name: pages")]
+p.write_text(s + "\n".join(out) + "\n", encoding="utf-8")
+print("écrit .pages.yml")
