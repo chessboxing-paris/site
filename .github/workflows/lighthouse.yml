@@ -13,6 +13,11 @@ on:
       - ".lighthouserc.json"
       - ".github/workflows/lighthouse.yml"
       - "outils/lighthouse_resume.js"
+  pull_request:
+    paths:
+      - ".lighthouserc.json"
+      - ".github/workflows/lighthouse.yml"
+      - "outils/lighthouse_resume.js"
   workflow_dispatch:
 
 permissions:
@@ -28,7 +33,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || '' }}
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
