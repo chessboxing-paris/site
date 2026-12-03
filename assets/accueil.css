@@ -17,7 +17,7 @@ section h2{font-size:clamp(40px,6vw,68px);margin-bottom:22px}
 
 .s-texte p{font-size:18px}
 .s-noir{background:var(--noir);color:#e6e0d4}
-.s-noir h2{color:#fff}
+.s-noir h1,.s-noir h2,.s-noir h3{color:#fff}
 .s-planning{padding:0 0 80px}
 .s-planning img{width:100%;height:auto;border-radius:14px;border:1px solid var(--trait)}
 

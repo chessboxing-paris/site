@@ -279,7 +279,8 @@ for path, d, fichier in NOUVELLES:
         continue
     photo = f'<img src="{accueil.img(d["photo"])}" alt="" style="width:100%;border-radius:14px;margin:0 0 30px">' if d.get("photo") else ""
     contenu = re.sub(r'(src|href)="/?(img/)', r'\1="{{P}}\2', accueil.rich(d.get("contenu") or ""))
-    corps = (f'<section class="s-texte s-libre" data-cms="page"><div class="s-wrap s-col"><div class="s-kick">{accueil.e(d.get("menu") if d.get("menu") in ("Vie du club", "Compétitions") else "Chessboxing Paris")}</div>'
+    fond = " s-noir" if d.get("fond_noir") else ""
+    corps = (f'<section class="s-texte s-libre{fond}" data-cms="page"><div class="s-wrap s-col"><div class="s-kick">{accueil.e(d.get("menu") if d.get("menu") in ("Vie du club", "Compétitions") else "Chessboxing Paris")}</div>'
              f'<h1 style="font-size:clamp(44px,7vw,84px);margin:10px 0 26px">{accueil.e(d["titre"])}</h1>{photo}{contenu}</div></section>')
     bloc = (d.get("html") or "").strip()
     if bloc:  # page faite d'un bloc HTML complet (embed) : affiché tel quel, sans titre ajouté
