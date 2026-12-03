@@ -32,12 +32,17 @@ def slug(t):
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-") or "page"
 
 
+# Dossier = rubrique : nouvelles-pages/vie-du-club/, nouvelles-pages/competitions/, nouvelles-pages/ (hors menu)
 NOUVELLES = []
-for f in sorted((ROOT / "content" / "nouvelles-pages").glob("*.json")):
+DOSSIERS = [("vie-du-club", "Vie du club", "pages-vie-du-club"), ("competitions", "Compétitions", "pages-competitions"), ("", None, "pages-hors-menu")]
+for dossier, rubrique, collection in DOSSIERS:
+  for f in sorted((ROOT / "content" / "nouvelles-pages" / dossier).glob("*.json")):
     d = json.loads(f.read_text(encoding="utf-8"))
     if not d.get("titre"):
         continue
-    rub = {"Vie du club": ("vie-du-club/", VIE), "Compétitions": ("competitions/", COMP)}.get(d.get("menu"), ("", None))
+    d["menu"] = rubrique or d.get("menu")  # ancien champ « menu » pour les fichiers à la racine
+    d["_collection"] = collection
+    rub = {"Vie du club": ("vie-du-club/", VIE), "Compétitions": ("competitions/", COMP)}.get(d["menu"], ("", None))
     path = rub[0] + slug(d.get("adresse") or d["titre"])
     NOUVELLES.append((path, d, f.relative_to(ROOT).as_posix()))
     if rub[1] is not None and not any(h == path for h, _ in rub[1]):
@@ -276,7 +281,7 @@ for path, d, fichier in NOUVELLES:
     corps = (f'<section class="s-texte s-libre" data-cms="page"><div class="s-wrap s-col"><div class="s-kick">{accueil.e(d.get("menu") if d.get("menu") in ("Vie du club", "Compétitions") else "Chessboxing Paris")}</div>'
              f'<h1 style="font-size:clamp(44px,7vw,84px);margin:10px 0 26px">{accueil.e(d["titre"])}</h1>{photo}{contenu}</div></section>')
     page(path, d["titre"] + " · Chessboxing Paris", accueil.e(d.get("description") or d["titre"]), corps, css="accueil.css", keywords=KEYWORDS,
-         cms=("collection/nouvelles-pages/entry/" + fichier, None))
+         cms=("collection/" + d["_collection"] + "/entry/" + fichier, None))
     faites.append(path + ".html")
 for vieille in avant - set(faites):
     (ROOT / vieille).unlink(missing_ok=True)
