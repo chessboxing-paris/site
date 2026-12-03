@@ -43,18 +43,85 @@
   </div>
 </header>
 <main id="main">
-<div class="s-c">
-<section class="s-texte s-libre" data-cms="page"><div class="s-wrap s-col"><div class="s-kick">Vie du club</div><h1 style="font-size:clamp(44px,7vw,84px);margin:10px 0 26px">L&#x27;Équipe</h1><img src="../img/team/img-3414.jpeg" alt="" style="width:100%;border-radius:14px;margin:0 0 30px"><p>La team Chessboxing Paris ! Une association loi 1901 portée par des bénévoles qui montent eux-mêmes sur le ring : nos trois membres du bureau sont tous champions du monde de chessboxing.</p>
-<h2>Le bureau</h2>
-<h3>Valentin « Chauffe » Marcel · Co-président</h3>
-<p>Triple champion du monde de chessboxing (2022, 2023, 2024) et vice-champion du monde des -85 kg à Istanbul en 2026, où sa finale a été élue combat masculin de l'année.</p>
-<h3>Lucille Ballarini · Co-présidente</h3>
-<p>Championne du monde des -55 kg à Loznica (Serbie) en 2025, un an seulement après ses débuts aux échecs, puis de nouveau sacrée à Istanbul en 2026. Elle a aussi combattu à l'Intellectual Fight Club au Théâtre de la Renaissance.</p>
-<h3>Jérémy Marlin · Trésorier et secrétaire</h3>
-<p>Champion du monde Masters des -92 kg à Istanbul en novembre 2026, au temps au 5e round face au Russe Konstantin Novinskii. Acteur engagé de la vie et du rayonnement du club.</p>
-<h2>Nous écrire</h2>
-<p>Une question, un partenariat, une demande presse : <a href="mailto:contact@chessboxingparis.com">contact@chessboxingparis.com</a>.</p></div></section>
-</div>
+<div data-cms="page"><style>
+.eq{--or:#F2B54F;--noir:#0b0b0c;--os:#f6f1e7;font-family:Roboto,system-ui,sans-serif;color:#111827}
+.eq *{box-sizing:border-box}
+.eq h1,.eq h2,.eq h3{font-family:"Passion One",Impact,sans-serif;font-weight:700;line-height:.95;margin:0}
+.eq-wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.eq-kick{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
+.eq-hero{background:var(--noir);color:#e6e0d4;padding:70px 0}
+.eq-hero .eq-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.eq-hero h1{font-size:clamp(56px,9vw,110px);color:#fff;margin:12px 0 20px}
+.eq-hero p{font-size:19px;line-height:1.55;max-width:520px;margin:0 0 14px}
+.eq-hero img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block}
+.eq-stat{display:flex;gap:28px;margin-top:26px;flex-wrap:wrap}
+.eq-stat b{display:block;font-family:"Passion One",Impact,sans-serif;font-size:54px;line-height:1;color:var(--or)}
+.eq-stat span{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8f887c}
+.eq-bureau{background:var(--os);padding:80px 0}
+.eq-bureau h2{font-size:clamp(40px,6vw,68px);margin:10px 0 34px}
+.eq-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.eq-card{background:#fff;border:1px solid #e5dfd3;border-radius:18px;padding:30px 26px;display:flex;flex-direction:column}
+.eq-role{align-self:flex-start;background:var(--noir);color:var(--or);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-radius:40px;padding:6px 12px;margin-bottom:18px}
+.eq-card h3{font-size:36px;margin-bottom:6px}
+.eq-titre{font-weight:700;color:#8a6420;font-size:14px;margin:0 0 14px}
+.eq-card p{font-size:16px;line-height:1.55;margin:0}
+.eq-cta{background:var(--or);text-align:center;padding:64px 0}
+.eq-cta h2{font-size:clamp(36px,5vw,56px);margin-bottom:14px}
+.eq-cta p{font-size:18px;margin:0 0 24px}
+.eq-cta a{display:inline-block;background:var(--noir);color:#fff;text-decoration:none;font-weight:700;border-radius:40px;padding:13px 26px}
+@media (max-width:900px){.eq-hero .eq-wrap,.eq-cards{grid-template-columns:1fr}.eq-hero{padding:48px 0}}
+</style>
+<div class="eq">
+  <section class="eq-hero">
+    <div class="eq-wrap">
+      <div>
+        <div class="eq-kick">Vie du club</div>
+        <h1>L'Équipe</h1>
+        <p>La team Chessboxing Paris ! Une association loi 1901 portée par des bénévoles qui montent eux-mêmes sur le ring.</p>
+        <p>Nos trois membres du bureau sont tous champions du monde de chessboxing.</p>
+        <div class="eq-stat">
+          <div><b>3</b><span>au bureau</span></div>
+          <div><b>3</b><span>champions du monde</span></div>
+          <div><b>2019</b><span>création du club</span></div>
+        </div>
+      </div>
+      <img src="../img/team/img-3414.jpeg" alt="L'équipe de Chessboxing Paris" loading="eager">
+    </div>
+  </section>
+  <section class="eq-bureau">
+    <div class="eq-wrap">
+      <div class="eq-kick">Association</div>
+      <h2>Le bureau</h2>
+      <div class="eq-cards">
+        <article class="eq-card">
+          <span class="eq-role">Co-président</span>
+          <h3>Valentin «&nbsp;Chauffe&nbsp;» Marcel</h3>
+          <p class="eq-titre">Triple champion du monde · Vice-champion du monde 2026</p>
+          <p>Champion du monde de chessboxing en 2022, 2023 et 2024, médaille d'argent des -85 kg à Istanbul en 2026, dans une finale élue combat masculin de l'année.</p>
+        </article>
+        <article class="eq-card">
+          <span class="eq-role">Co-présidente</span>
+          <h3>Lucille Ballarini</h3>
+          <p class="eq-titre">Championne du monde -55 kg · 2025 et 2026</p>
+          <p>Sacrée à Loznica (Serbie) un an seulement après ses débuts aux échecs, puis de nouveau à Istanbul. Elle a aussi combattu à l'Intellectual Fight Club au Théâtre de la Renaissance.</p>
+        </article>
+        <article class="eq-card">
+          <span class="eq-role">Trésorier · Secrétaire</span>
+          <h3>Jérémy Marlin</h3>
+          <p class="eq-titre">Champion du monde Masters -92 kg · 2026</p>
+          <p>Titre mondial à Istanbul en novembre 2026, au temps au 5e round face au Russe Konstantin Novinskii.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="eq-cta">
+    <div class="eq-wrap">
+      <h2>Nous écrire</h2>
+      <p>Une question, un partenariat, une demande presse ?</p>
+      <a href="mailto:contact@chessboxingparis.com">contact@chessboxingparis.com</a>
+    </div>
+  </section>
+</div></div>
 </main>
 <footer class="s-foot">
   <div class="s-wrap">
