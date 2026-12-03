@@ -1,12 +1,14 @@
-/* Mode édition : ouvrir ?edition sur n'importe quelle page du site (et ?edition=0 pour quitter).
-   Un clic sur un texte ou une photo ouvre le bon formulaire dans Pages CMS et indique la section et le champ. */
+/* Mode édition : ouvrir ?edition sur n'importe quelle page du site (et ?edition=0 ou « Quitter » pour sortir).
+   Actif seulement dans l'onglet courant. Un clic sur un texte ou une photo ouvre le bon formulaire dans Pages CMS ;
+   les liens et le menu fonctionnent normalement (Alt+clic sur un lien pour modifier son texte). */
 (function () {
   var CMS = "https://app.pagescms.org/github/chessboxing-paris/site/main/";
   var q = location.search, on = false;
   try {
-    if (/[?&]edition=0/.test(q)) localStorage.removeItem("cbx-edition");
-    else if (/[?&]edition/.test(q)) localStorage.setItem("cbx-edition", "1");
-    on = localStorage.getItem("cbx-edition") === "1";
+    localStorage.removeItem("cbx-edition");  // ancienne version : mode mémorisé pour toujours
+    if (/[?&]edition=0/.test(q)) sessionStorage.removeItem("cbx-edition");
+    else if (/[?&]edition/.test(q)) sessionStorage.setItem("cbx-edition", "1");
+    on = sessionStorage.getItem("cbx-edition") === "1";
   } catch (e) { on = /[?&]edition(?!=0)/.test(q); }
   if (!on) return;
 
@@ -38,7 +40,7 @@
 
   var bar = document.createElement("div");
   bar.id = "cbx-ed";
-  var defaut = cible ? "<b>Mode édition</b> · cliquez sur un texte ou une photo." : "<b>Mode édition</b> · cette page n'est pas modifiable dans Pages CMS.";
+  var defaut = cible ? "<b>Mode édition</b> · cliquez sur un texte ou une photo (Alt+clic sur un lien)." : "<b>Mode édition</b> · cette page n'est pas modifiable dans Pages CMS.";
   bar.innerHTML = "<span>" + defaut + "</span>" +
     (cible ? '<a href="' + CMS + cible + '" target="pagescms" rel="noopener">Ouvrir cette page</a>' : "") +
     '<a class="q" href="?edition=0">Quitter</a>';
@@ -77,9 +79,11 @@
   }
 
   document.addEventListener("click", function (ev) {
-    if (!cible || bar.contains(ev.target)) return;
+    if (!cible || bar.contains(ev.target) || ev.target.closest(".s-top, .s-foot")) return;
+    var lien = ev.target.closest("a[href], button, summary, input, select, textarea, label");
+    if (lien && !ev.altKey) return;  // les liens et boutons gardent leur comportement normal
     var el = ev.target.closest && ev.target.closest("[data-cms]");
-    if (!el && document.elementsFromPoint) {  // photo recouverte par un calque (ex. bandeau avec texte par-dessus)
+    if (!el && !lien && document.elementsFromPoint) {  // photo recouverte par un calque (ex. bandeau avec texte par-dessus)
       el = document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (x) { return x.tagName === "IMG" && x.hasAttribute("data-cms"); })[0];
     }
     if (!el) return;
