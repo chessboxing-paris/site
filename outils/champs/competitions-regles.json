@@ -1,1 +1,1202 @@
-[{"name": "s01", "label": "1. Les règles du chessboxing", "type": "object", "fields": [{"name": "t001", "label": "Texte · Règlement officiel · WCBO & Chessboxing France", "type": "string"}, {"name": "t002", "label": "Titre · Les règles du chessboxing", "type": "string"}, {"name": "t003", "label": "Texte · Une partie d’échecs rapide alternée avec des r…", "type": "text"}, {"name": "t004", "label": "Lien · 1. Chessboxing Classic", "type": "string"}, {"name": "t005", "label": "Lien · Catégories & pesée", "type": "string"}, {"name": "t006", "label": "Lien · 2. Chessboxing Light", "type": "string"}, {"name": "t007", "label": "Lien · 3. Chessboxing Fit", "type": "string"}, {"name": "t008", "label": "Lien · Tableau comparatif", "type": "string"}, {"name": "t229", "label": "Titre · Envie de passer de la théorie au ring ?", "type": "string"}, {"name": "t230", "label": "Texte · Retrouvez le circuit des compétitions (intercl…", "type": "text"}, {"name": "t231", "label": "Lien · Voir les compétitions & le palmarès", "type": "string"}, {"name": "t232", "label": "Lien · Découvrir Chessboxing Paris", "type": "string"}]}, {"name": "s02", "label": "2. 1. Chessboxing Classic", "type": "object", "fields": [{"name": "t009", "label": "Texte · Format officiel · Discipline reine", "type": "string"}, {"name": "t010", "label": "Titre · 1. Chessboxing Classic", "type": "string"}, {"name": "t011", "label": "Texte · Le format des Championnats du Monde WCBO, des…", "type": "text"}, {"name": "t012", "label": "Texte · Plein contact", "type": "string"}, {"name": "t013", "label": "Texte · Commence par les échecs", "type": "string"}, {"name": "t014", "label": "Texte · 5, 7 ou 9–11 rounds", "type": "string"}, {"name": "t015", "label": "Texte · 1 minute de pause", "type": "string"}, {"name": "t016", "label": "Texte · Chessboxing Classic · Ring WCBO", "type": "string"}, {"name": "t017", "label": "Texte · © Entropi Production", "type": "string"}, {"name": "t018", "label": "Texte · Schéma — Déroulé & cadences d’un combat Classic", "type": "string"}, {"name": "t019", "label": "Texte · Échecs = 1 seule partie continue", "type": "string"}, {"name": "t020", "label": "Texte · Schéma — Comment on gagne & départage en cas d…", "type": "string"}, {"name": "t021", "label": "Texte · WCBO officiel", "type": "string"}, {"name": "t022", "label": "Sous-titre · Comptes, avertissements & fautes (WCBO)", "type": "string"}, {"name": "t023", "label": "Point · Coaching échiquéen interdit : aucun conseil d’…", "type": "text"}, {"name": "t024", "label": "Point · Avertissement boxe : retire 1 point aux juges…", "type": "text"}, {"name": "t025", "label": "Point · Coup illégal aux échecs : vaut 1 avertissement…", "type": "text"}, {"name": "t026", "label": "Point · Limite de comptes : 3 comptes dans un même rou…", "type": "text"}, {"name": "t027", "label": "Sous-titre · Spécificités IFC & combats professionnels", "type": "string"}, {"name": "t028", "label": "Point · Distance : 9 à 11 rounds (jusqu’à 6 échecs + 5…", "type": "text"}, {"name": "t029", "label": "Point · Cumul des comptes à l’IFC : les comptes en box…", "type": "text"}, {"name": "t030", "label": "Point · Départage en soirée : identique — points des j…", "type": "text"}, {"name": "t031", "label": "Point · Niveaux en France (FFCB) : Novice jusqu’à 5 co…", "type": "text"}, {"name": "t032", "label": "Texte · Équipement, poids & médical · Classic", "type": "string"}, {"name": "t033", "label": "Titre · Catégories officielles WCBO", "type": "string"}, {"name": "t034", "label": "Tableau · Catégorie", "type": "string"}, {"name": "t035", "label": "Tableau · Âge", "type": "string"}, {"name": "t036", "label": "Tableau · Casque", "type": "string"}, {"name": "t037", "label": "Tableau · Boxe", "type": "string"}, {"name": "t038", "label": "Tableau · Gants & tranches de poids officielles (kg)", "type": "string"}, {"name": "t039", "label": "Tableau · Femmes", "type": "text"}, {"name": "t040", "label": "Tableau · 18–40 ans", "type": "string"}, {"name": "t041", "label": "Tableau · Non", "type": "string"}, {"name": "t042", "label": "Tableau · 3′", "type": "string"}, {"name": "t043", "label": "Texte · 12 oz :", "type": "string"}, {"name": "t044", "label": "Texte · −52", "type": "string"}, {"name": "t045", "label": "Texte · −55", "type": "string"}, {"name": "t046", "label": "Texte · −59", "type": "string"}, {"name": "t047", "label": "Texte · −63", "type": "string"}, {"name": "t048", "label": "Texte · −67", "type": "string"}, {"name": "t049", "label": "Texte · 14 oz :", "type": "string"}, {"name": "t050", "label": "Texte · −72", "type": "string"}, {"name": "t051", "label": "Texte · −77", "type": "string"}, {"name": "t052", "label": "Texte · −82", "type": "string"}, {"name": "t053", "label": "Texte · +82", "type": "string"}, {"name": "t054", "label": "Tableau · Hommes", "type": "text"}, {"name": "t055", "label": "Tableau · 18–40 ans", "type": "string"}, {"name": "t056", "label": "Tableau · Non", "type": "string"}, {"name": "t057", "label": "Tableau · 3′", "type": "string"}, {"name": "t058", "label": "Texte · 12 oz :", "type": "string"}, {"name": "t059", "label": "Texte · −57", "type": "string"}, {"name": "t060", "label": "Texte · −61", "type": "string"}, {"name": "t061", "label": "Texte · −65", "type": "string"}, {"name": "t062", "label": "Texte · −69", "type": "string"}, {"name": "t063", "label": "Texte · 14 oz :", "type": "string"}, {"name": "t064", "label": "Texte · −74", "type": "string"}, {"name": "t065", "label": "Texte · −79", "type": "string"}, {"name": "t066", "label": "Texte · −85", "type": "string"}, {"name": "t067", "label": "Texte · 16 oz :", "type": "string"}, {"name": "t068", "label": "Texte · −92", "type": "string"}, {"name": "t069", "label": "Texte · −100", "type": "string"}, {"name": "t070", "label": "Texte · +100", "type": "string"}, {"name": "t071", "label": "Tableau · Juniors Filles", "type": "text"}, {"name": "t072", "label": "Tableau · 16–17 ans", "type": "string"}, {"name": "t073", "label": "Tableau · Oui", "type": "text"}, {"name": "t074", "label": "Tableau · 3′", "type": "string"}, {"name": "t075", "label": "Texte · 14 oz :", "type": "string"}, {"name": "t076", "label": "Texte · −48", "type": "string"}, {"name": "t077", "label": "Texte · −52", "type": "string"}, {"name": "t078", "label": "Texte · −56", "type": "string"}, {"name": "t079", "label": "Texte · −60", "type": "string"}, {"name": "t080", "label": "Texte · −65", "type": "string"}, {"name": "t081", "label": "Texte · −70", "type": "string"}, {"name": "t082", "label": "Texte · 16 oz :", "type": "string"}, {"name": "t083", "label": "Texte · −76", "type": "string"}, {"name": "t084", "label": "Texte · −82", "type": "string"}, {"name": "t085", "label": "Texte · +82", "type": "string"}, {"name": "t086", "label": "Tableau · Juniors Garçons", "type": "text"}, {"name": "t087", "label": "Tableau · 16–17 ans", "type": "string"}, {"name": "t088", "label": "Tableau · Oui", "type": "text"}, {"name": "t089", "label": "Tableau · 3′", "type": "string"}, {"name": "t090", "label": "Texte · 14 oz :", "type": "string"}, {"name": "t091", "label": "Texte · −50", "type": "string"}, {"name": "t092", "label": "Texte · −54", "type": "string"}, {"name": "t093", "label": "Texte · −59", "type": "string"}, {"name": "t094", "label": "Texte · −63", "type": "string"}, {"name": "t095", "label": "Texte · −67", "type": "string"}, {"name": "t096", "label": "Texte · 16 oz :", "type": "string"}, {"name": "t097", "label": "Texte · −72", "type": "string"}, {"name": "t098", "label": "Texte · −78", "type": "string"}, {"name": "t099", "label": "Texte · −84", "type": "string"}, {"name": "t100", "label": "Texte · −90", "type": "string"}, {"name": "t101", "label": "Texte · +90", "type": "string"}, {"name": "t102", "label": "Tableau · Masters", "type": "text"}, {"name": "t103", "label": "Tableau · 40+ ans", "type": "string"}, {"name": "t104", "label": "Tableau · Oui", "type": "text"}, {"name": "t105", "label": "Tableau · 2′", "type": "text"}, {"name": "t106", "label": "Tableau · Tranches adaptées selon les inscrits · 14 oz e…", "type": "text"}, {"name": "t107", "label": "Sous-titre · Pesée officielle", "type": "string"}, {"name": "t108", "label": "Texte · Dans les 24 h avant le combat, et chaque matin…", "type": "text"}, {"name": "t109", "label": "Sous-titre · Surpoids en gala / IFC", "type": "string"}, {"name": "t110", "label": "Texte · Catchweight max 5 kg. Chaque kilo au-dessus re…", "type": "text"}, {"name": "t111", "label": "Sous-titre · Surpoids en championnat", "type": "string"}, {"name": "t112", "label": "Texte · Montée obligatoire dans la catégorie supérieur…", "type": "text"}, {"name": "t113", "label": "Sous-titre · Certificat médical", "type": "string"}, {"name": "t114", "label": "Texte · Aptitude boxe anglaise / chessboxing de moins…", "type": "text"}]}, {"name": "s03", "label": "3. 2. Chessboxing Light", "type": "object", "fields": [{"name": "t115", "label": "Texte · Variante officielle · Assaut à la touche", "type": "string"}, {"name": "t116", "label": "Titre · 2. Chessboxing Light", "type": "string"}, {"name": "t117", "label": "Texte · Une boxe technique en touches légères et contr…", "type": "text"}, {"name": "t118", "label": "Texte · Casque obligatoire", "type": "string"}, {"name": "t119", "label": "Texte · Commence par la boxe", "type": "string"}, {"name": "t120", "label": "Texte · 2′ boxe · 3′ échecs", "type": "string"}, {"name": "t121", "label": "Texte · Gants 16 oz", "type": "string"}, {"name": "t122", "label": "Texte · Chessboxing Light · Casque & gants 16 oz", "type": "string"}, {"name": "t123", "label": "Texte · © Chessboxing Paris", "type": "string"}, {"name": "t124", "label": "Texte · Schéma — Déroulé, barème par round & seuils de…", "type": "string"}, {"name": "t125", "label": "Texte · WCBO & FISP Art. 2.1 b / 2.2 / 4", "type": "string"}, {"name": "t126", "label": "Sous-titre · Comment fonctionne le barème en boxe ?", "type": "string"}, {"name": "t127", "label": "Point · Noté par un juge unique (ou un jury de 3 juges…", "type": "text"}, {"name": "t128", "label": "Point · 2 points au vainqueur du round · 1 point au pe…", "type": "text"}, {"name": "t129", "label": "Point · 1,5 – 1,5 si le round est jugé égal (rare : le…", "type": "text"}, {"name": "t130", "label": "Point · Pénalités : un avertissement officiel (coup tr…", "type": "text"}, {"name": "t131", "label": "Sous-titre · Issues directes & seuils clés", "type": "string"}, {"name": "t132", "label": "Point · 5,5 points ou plus en boxe : victoire immédiat…", "type": "text"}, {"name": "t133", "label": "Point · 4 points en boxe : garantissent au minimum le…", "type": "text"}, {"name": "t134", "label": "Point · TKO aux 15 touches : dès le 2ème round de boxe…", "type": "text"}, {"name": "t135", "label": "Point · Égalité après R6 : un round de tie-break dépar…", "type": "text"}, {"name": "t136", "label": "Tableau · Rounds", "type": "string"}, {"name": "t137", "label": "Tableau · Boxe · 2 minutes (assaut)", "type": "string"}, {"name": "t138", "label": "Tableau · Échecs · 3 minutes", "type": "string"}, {"name": "t139", "label": "Tableau · R1 – R2", "type": "text"}, {"name": "t140", "label": "Tableau · Aucune issue définitive (sauf abandon ou bless…", "type": "string"}, {"name": "t141", "label": "Tableau · Échec et mat = victoire immédiate. Nulle = nou…", "type": "string"}, {"name": "t142", "label": "Tableau · R3 – R4", "type": "text"}, {"name": "t143", "label": "Tableau · 2 rounds gagnés (4 pts) : le meneur est assuré…", "type": "string"}, {"name": "t144", "label": "Tableau · Gagner aux échecs contre un adversaire à 4 pts…", "type": "text"}, {"name": "t145", "label": "Tableau · R5 – R6", "type": "text"}, {"name": "t146", "label": "Tableau · 5,5 pts ou + = victoire immédiate · 4 pts = au…", "type": "text"}, {"name": "t147", "label": "Tableau · Les échecs décident (4 pts boxe assurent toujo…", "type": "string"}, {"name": "t148", "label": "Tableau · Catégorie Light", "type": "string"}, {"name": "t149", "label": "Tableau · Âge", "type": "string"}, {"name": "t150", "label": "Tableau · Casque", "type": "string"}, {"name": "t151", "label": "Tableau · Gants", "type": "string"}, {"name": "t152", "label": "Tableau · Tranches de poids officielles (kg)", "type": "string"}, {"name": "t153", "label": "Tableau · Femmes", "type": "text"}, {"name": "t154", "label": "Tableau · 18–40 ans", "type": "string"}, {"name": "t155", "label": "Tableau · Oui", "type": "text"}, {"name": "t156", "label": "Tableau · 16 oz (assaut)", "type": "string"}, {"name": "t157", "label": "Tableau · −50−60−70−80+80", "type": "text"}, {"name": "t158", "label": "Tableau · Hommes", "type": "text"}, {"name": "t159", "label": "Tableau · 18–40 ans", "type": "string"}, {"name": "t160", "label": "Tableau · Oui", "type": "text"}, {"name": "t161", "label": "Tableau · 16 oz (assaut)", "type": "string"}, {"name": "t162", "label": "Tableau · −60−70−80−90+90", "type": "text"}, {"name": "t163", "label": "Tableau · Juniors", "type": "text"}, {"name": "t164", "label": "Tableau · 16–17 ans", "type": "string"}, {"name": "t165", "label": "Tableau · Oui", "type": "text"}, {"name": "t166", "label": "Tableau · 16 oz obligatoires", "type": "text"}, {"name": "t167", "label": "Tableau · −70 kg / +70 kg (adapté selon les inscrits)", "type": "string"}, {"name": "t168", "label": "Tableau · Masters", "type": "text"}, {"name": "t169", "label": "Tableau · 40+ ans", "type": "string"}, {"name": "t170", "label": "Tableau · Oui", "type": "text"}, {"name": "t171", "label": "Tableau · 16 oz obligatoires", "type": "text"}, {"name": "t172", "label": "Tableau · −90 kg / +90 kg (adapté selon les inscrits)", "type": "string"}]}, {"name": "s04", "label": "4. 3. Chessboxing Fit", "type": "object", "fields": [{"name": "t173", "label": "Texte · Variante officielle · Zéro contact · Phygital", "type": "string"}, {"name": "t174", "label": "Titre · 3. Chessboxing Fit", "type": "string"}, {"name": "t175", "label": "Texte · Aucune opposition physique directe : on boxe e…", "type": "text"}, {"name": "t176", "label": "Texte · Zéro contact", "type": "string"}, {"name": "t177", "label": "Texte · Sac de frappe solo", "type": "string"}, {"name": "t178", "label": "Texte · Sans catégorie de poids", "type": "string"}, {"name": "t179", "label": "Texte · 2 ou 3 rounds", "type": "string"}, {"name": "t180", "label": "Texte · Chessboxing Fit · Travail au sac", "type": "string"}, {"name": "t181", "label": "Texte · © Chessboxing Paris", "type": "string"}, {"name": "t182", "label": "Texte · Schéma — Format 2/3 rounds & calcul du coeffic…", "type": "string"}, {"name": "t183", "label": "Texte · Livret WCBO 2025 (pp. 17–19)", "type": "string"}, {"name": "t184", "label": "Sous-titre · Les 4 critères du coefficient RS (Rapid & Smart)", "type": "string"}, {"name": "t185", "label": "Point · 1. Technique de frappe : coups classiques poin…", "type": "text"}, {"name": "t186", "label": "Point · 2. Actions défensives : blocages, parades, esq…", "type": "text"}, {"name": "t187", "label": "Point · 3. Transfert d’appuis : poussée des jambes ave…", "type": "text"}, {"name": "t188", "label": "Point · 4. Actions techniques : jeu de jambes et encha…", "type": "text"}, {"name": "t189", "label": "Sous-titre · Règles pratiques & catégories d’âge", "type": "string"}, {"name": "t190", "label": "Point · Sac de frappe : personne d’autre que l’athlète…", "type": "text"}, {"name": "t191", "label": "Point · Juges : le coefficient RS peut différer entre…", "type": "text"}, {"name": "t192", "label": "Point · Fin avant le R3 : mat, perte au temps, abandon…", "type": "text"}, {"name": "t193", "label": "Point · Catégories (âge uniquement) : Juniors (−18 ans…", "type": "text"}]}, {"name": "s05", "label": "5. Classic vs Light vs Fit", "type": "object", "fields": [{"name": "t194", "label": "Texte · En un coup d’œil", "type": "string"}, {"name": "t195", "label": "Titre · Classic vs Light vs Fit", "type": "string"}, {"name": "t196", "label": "Tableau · Critère", "type": "string"}, {"name": "t197", "label": "Tableau · Chessboxing Classic", "type": "string"}, {"name": "t198", "label": "Tableau · Chessboxing Light", "type": "string"}, {"name": "t199", "label": "Tableau · Chessboxing Fit", "type": "string"}, {"name": "t200", "label": "Tableau · Contact", "type": "text"}, {"name": "t201", "label": "Tableau · Plein contact (KO autorisé)", "type": "text"}, {"name": "t202", "label": "Tableau · Touches légères (pas de KO)", "type": "string"}, {"name": "t203", "label": "Tableau · Zéro contact (sac de frappe)", "type": "text"}, {"name": "t204", "label": "Tableau · 1er round", "type": "text"}, {"name": "t205", "label": "Tableau · Échecs", "type": "text"}, {"name": "t206", "label": "Tableau · Boxe (assaut)", "type": "string"}, {"name": "t207", "label": "Tableau · Boxe au sac", "type": "string"}, {"name": "t208", "label": "Tableau · Rounds & durées", "type": "text"}, {"name": "t209", "label": "Tableau · 5, 7 ou 9–11 rounds · 3′ / 3′ (2′ boxe Masters)", "type": "string"}, {"name": "t210", "label": "Tableau · Jusqu’à 6 rounds · 2′ boxe / 3′ échecs", "type": "string"}, {"name": "t211", "label": "Tableau · 2 ou 3 rounds · 1′ sac / 5′ max blitz (3′/j)", "type": "string"}, {"name": "t212", "label": "Tableau · Casque", "type": "text"}, {"name": "t213", "label": "Tableau · Non (Seniors) · Oui (Juniors & Masters)", "type": "string"}, {"name": "t214", "label": "Tableau · Obligatoire partout", "type": "text"}, {"name": "t215", "label": "Tableau · Non (pas d’adversaire)", "type": "string"}, {"name": "t216", "label": "Tableau · Catégories de poids", "type": "text"}, {"name": "t217", "label": "Tableau · Oui (tranches WCBO officielles)", "type": "string"}, {"name": "t218", "label": "Tableau · Oui (tranches Light par pas de 10 kg)", "type": "string"}, {"name": "t219", "label": "Tableau · Non (âge uniquement)", "type": "text"}, {"name": "t220", "label": "Tableau · Victoire boxe", "type": "text"}, {"name": "t221", "label": "Tableau · KO, TKO (3 comptes/round ou 4 total), points", "type": "string"}, {"name": "t222", "label": "Tableau · 5,5 pts+ (2 pts/round gagné) ou TKO 15 touches", "type": "string"}, {"name": "t223", "label": "Tableau · Total frappes × coeff. RS (R1 + R3)", "type": "string"}, {"name": "t224", "label": "Tableau · Égalité finale", "type": "text"}, {"name": "t225", "label": "Tableau · Points boxe → moins de fautes → pièces noires", "type": "string"}, {"name": "t226", "label": "Tableau · Round de tie-break", "type": "string"}, {"name": "t227", "label": "Tableau · Pièces noires", "type": "string"}, {"name": "t228", "label": "Texte · Sources officielles : Livret officiel des Cham…", "type": "text"}]}]
+[
+ {
+  "name": "s01",
+  "label": "1. Les règles du chessboxing",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t001",
+    "label": "Texte · Règlement officiel · WCBO & Chessboxing France",
+    "type": "string"
+   },
+   {
+    "name": "t002",
+    "label": "Titre · Les règles du chessboxing",
+    "type": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Texte · Une partie d’échecs rapide alternée avec des r…",
+    "type": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Lien · 1. Chessboxing Classic",
+    "type": "string"
+   },
+   {
+    "name": "t005",
+    "label": "Lien · Catégories & pesée",
+    "type": "string"
+   },
+   {
+    "name": "t006",
+    "label": "Lien · 2. Chessboxing Light",
+    "type": "string"
+   },
+   {
+    "name": "t007",
+    "label": "Lien · 3. Chessboxing Fit",
+    "type": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Lien · Tableau comparatif",
+    "type": "string"
+   },
+   {
+    "name": "t229",
+    "label": "Titre · Envie de passer de la théorie au ring ?",
+    "type": "string"
+   },
+   {
+    "name": "t230",
+    "label": "Texte · Retrouvez le circuit des compétitions (intercl…",
+    "type": "text"
+   },
+   {
+    "name": "t231",
+    "label": "Lien · Voir les compétitions & le palmarès",
+    "type": "string"
+   },
+   {
+    "name": "t232",
+    "label": "Lien · Découvrir Chessboxing Paris",
+    "type": "string"
+   }
+  ]
+ },
+ {
+  "name": "s02",
+  "label": "2. 1. Chessboxing Classic",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t009",
+    "label": "Texte · Format officiel · Discipline reine",
+    "type": "string"
+   },
+   {
+    "name": "t010",
+    "label": "Titre · 1. Chessboxing Classic",
+    "type": "string"
+   },
+   {
+    "name": "t011",
+    "label": "Texte · Le format des Championnats du Monde WCBO, des…",
+    "type": "text"
+   },
+   {
+    "name": "t012",
+    "label": "Texte · Plein contact",
+    "type": "string"
+   },
+   {
+    "name": "t013",
+    "label": "Texte · Commence par les échecs",
+    "type": "string"
+   },
+   {
+    "name": "t014",
+    "label": "Texte · 5, 7 ou 9–11 rounds",
+    "type": "string"
+   },
+   {
+    "name": "t015",
+    "label": "Texte · 1 minute de pause",
+    "type": "string"
+   },
+   {
+    "name": "i001",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t016",
+    "label": "Texte · Chessboxing Classic · Ring WCBO",
+    "type": "string"
+   },
+   {
+    "name": "t017",
+    "label": "Texte · © Entropi Production",
+    "type": "string"
+   },
+   {
+    "name": "t018",
+    "label": "Texte · Schéma — Déroulé & cadences d’un combat Classic",
+    "type": "string"
+   },
+   {
+    "name": "t019",
+    "label": "Texte · Échecs = 1 seule partie continue",
+    "type": "string"
+   },
+   {
+    "name": "t020",
+    "label": "Texte · Schéma — Comment on gagne & départage en cas d…",
+    "type": "string"
+   },
+   {
+    "name": "t021",
+    "label": "Texte · WCBO officiel",
+    "type": "string"
+   },
+   {
+    "name": "t022",
+    "label": "Sous-titre · Comptes, avertissements & fautes (WCBO)",
+    "type": "string"
+   },
+   {
+    "name": "t023",
+    "label": "Point · Coaching échiquéen interdit : aucun conseil d’…",
+    "type": "text"
+   },
+   {
+    "name": "t024",
+    "label": "Point · Avertissement boxe : retire 1 point aux juges…",
+    "type": "text"
+   },
+   {
+    "name": "t025",
+    "label": "Point · Coup illégal aux échecs : vaut 1 avertissement…",
+    "type": "text"
+   },
+   {
+    "name": "t026",
+    "label": "Point · Limite de comptes : 3 comptes dans un même rou…",
+    "type": "text"
+   },
+   {
+    "name": "t027",
+    "label": "Sous-titre · Spécificités IFC & combats professionnels",
+    "type": "string"
+   },
+   {
+    "name": "t028",
+    "label": "Point · Distance : 9 à 11 rounds (jusqu’à 6 échecs + 5…",
+    "type": "text"
+   },
+   {
+    "name": "t029",
+    "label": "Point · Cumul des comptes à l’IFC : les comptes en box…",
+    "type": "text"
+   },
+   {
+    "name": "t030",
+    "label": "Point · Départage en soirée : identique — points des j…",
+    "type": "text"
+   },
+   {
+    "name": "t031",
+    "label": "Point · Niveaux en France (FFCB) : Novice jusqu’à 5 co…",
+    "type": "text"
+   },
+   {
+    "name": "t032",
+    "label": "Texte · Équipement, poids & médical · Classic",
+    "type": "string"
+   },
+   {
+    "name": "t033",
+    "label": "Titre · Catégories officielles WCBO",
+    "type": "string"
+   },
+   {
+    "name": "t034",
+    "label": "Tableau · Catégorie",
+    "type": "string"
+   },
+   {
+    "name": "t035",
+    "label": "Tableau · Âge",
+    "type": "string"
+   },
+   {
+    "name": "t036",
+    "label": "Tableau · Casque",
+    "type": "string"
+   },
+   {
+    "name": "t037",
+    "label": "Tableau · Boxe",
+    "type": "string"
+   },
+   {
+    "name": "t038",
+    "label": "Tableau · Gants & tranches de poids officielles (kg)",
+    "type": "string"
+   },
+   {
+    "name": "t039",
+    "label": "Tableau · Femmes",
+    "type": "text"
+   },
+   {
+    "name": "t040",
+    "label": "Tableau · 18–40 ans",
+    "type": "string"
+   },
+   {
+    "name": "t041",
+    "label": "Tableau · Non",
+    "type": "string"
+   },
+   {
+    "name": "t042",
+    "label": "Tableau · 3′",
+    "type": "string"
+   },
+   {
+    "name": "t043",
+    "label": "Texte · 12 oz :",
+    "type": "string"
+   },
+   {
+    "name": "t044",
+    "label": "Texte · −52",
+    "type": "string"
+   },
+   {
+    "name": "t045",
+    "label": "Texte · −55",
+    "type": "string"
+   },
+   {
+    "name": "t046",
+    "label": "Texte · −59",
+    "type": "string"
+   },
+   {
+    "name": "t047",
+    "label": "Texte · −63",
+    "type": "string"
+   },
+   {
+    "name": "t048",
+    "label": "Texte · −67",
+    "type": "string"
+   },
+   {
+    "name": "t049",
+    "label": "Texte · 14 oz :",
+    "type": "string"
+   },
+   {
+    "name": "t050",
+    "label": "Texte · −72",
+    "type": "string"
+   },
+   {
+    "name": "t051",
+    "label": "Texte · −77",
+    "type": "string"
+   },
+   {
+    "name": "t052",
+    "label": "Texte · −82",
+    "type": "string"
+   },
+   {
+    "name": "t053",
+    "label": "Texte · +82",
+    "type": "string"
+   },
+   {
+    "name": "t054",
+    "label": "Tableau · Hommes",
+    "type": "text"
+   },
+   {
+    "name": "t055",
+    "label": "Tableau · 18–40 ans",
+    "type": "string"
+   },
+   {
+    "name": "t056",
+    "label": "Tableau · Non",
+    "type": "string"
+   },
+   {
+    "name": "t057",
+    "label": "Tableau · 3′",
+    "type": "string"
+   },
+   {
+    "name": "t058",
+    "label": "Texte · 12 oz :",
+    "type": "string"
+   },
+   {
+    "name": "t059",
+    "label": "Texte · −57",
+    "type": "string"
+   },
+   {
+    "name": "t060",
+    "label": "Texte · −61",
+    "type": "string"
+   },
+   {
+    "name": "t061",
+    "label": "Texte · −65",
+    "type": "string"
+   },
+   {
+    "name": "t062",
+    "label": "Texte · −69",
+    "type": "string"
+   },
+   {
+    "name": "t063",
+    "label": "Texte · 14 oz :",
+    "type": "string"
+   },
+   {
+    "name": "t064",
+    "label": "Texte · −74",
+    "type": "string"
+   },
+   {
+    "name": "t065",
+    "label": "Texte · −79",
+    "type": "string"
+   },
+   {
+    "name": "t066",
+    "label": "Texte · −85",
+    "type": "string"
+   },
+   {
+    "name": "t067",
+    "label": "Texte · 16 oz :",
+    "type": "string"
+   },
+   {
+    "name": "t068",
+    "label": "Texte · −92",
+    "type": "string"
+   },
+   {
+    "name": "t069",
+    "label": "Texte · −100",
+    "type": "string"
+   },
+   {
+    "name": "t070",
+    "label": "Texte · +100",
+    "type": "string"
+   },
+   {
+    "name": "t071",
+    "label": "Tableau · Juniors Filles",
+    "type": "text"
+   },
+   {
+    "name": "t072",
+    "label": "Tableau · 16–17 ans",
+    "type": "string"
+   },
+   {
+    "name": "t073",
+    "label": "Tableau · Oui",
+    "type": "text"
+   },
+   {
+    "name": "t074",
+    "label": "Tableau · 3′",
+    "type": "string"
+   },
+   {
+    "name": "t075",
+    "label": "Texte · 14 oz :",
+    "type": "string"
+   },
+   {
+    "name": "t076",
+    "label": "Texte · −48",
+    "type": "string"
+   },
+   {
+    "name": "t077",
+    "label": "Texte · −52",
+    "type": "string"
+   },
+   {
+    "name": "t078",
+    "label": "Texte · −56",
+    "type": "string"
+   },
+   {
+    "name": "t079",
+    "label": "Texte · −60",
+    "type": "string"
+   },
+   {
+    "name": "t080",
+    "label": "Texte · −65",
+    "type": "string"
+   },
+   {
+    "name": "t081",
+    "label": "Texte · −70",
+    "type": "string"
+   },
+   {
+    "name": "t082",
+    "label": "Texte · 16 oz :",
+    "type": "string"
+   },
+   {
+    "name": "t083",
+    "label": "Texte · −76",
+    "type": "string"
+   },
+   {
+    "name": "t084",
+    "label": "Texte · −82",
+    "type": "string"
+   },
+   {
+    "name": "t085",
+    "label": "Texte · +82",
+    "type": "string"
+   },
+   {
+    "name": "t086",
+    "label": "Tableau · Juniors Garçons",
+    "type": "text"
+   },
+   {
+    "name": "t087",
+    "label": "Tableau · 16–17 ans",
+    "type": "string"
+   },
+   {
+    "name": "t088",
+    "label": "Tableau · Oui",
+    "type": "text"
+   },
+   {
+    "name": "t089",
+    "label": "Tableau · 3′",
+    "type": "string"
+   },
+   {
+    "name": "t090",
+    "label": "Texte · 14 oz :",
+    "type": "string"
+   },
+   {
+    "name": "t091",
+    "label": "Texte · −50",
+    "type": "string"
+   },
+   {
+    "name": "t092",
+    "label": "Texte · −54",
+    "type": "string"
+   },
+   {
+    "name": "t093",
+    "label": "Texte · −59",
+    "type": "string"
+   },
+   {
+    "name": "t094",
+    "label": "Texte · −63",
+    "type": "string"
+   },
+   {
+    "name": "t095",
+    "label": "Texte · −67",
+    "type": "string"
+   },
+   {
+    "name": "t096",
+    "label": "Texte · 16 oz :",
+    "type": "string"
+   },
+   {
+    "name": "t097",
+    "label": "Texte · −72",
+    "type": "string"
+   },
+   {
+    "name": "t098",
+    "label": "Texte · −78",
+    "type": "string"
+   },
+   {
+    "name": "t099",
+    "label": "Texte · −84",
+    "type": "string"
+   },
+   {
+    "name": "t100",
+    "label": "Texte · −90",
+    "type": "string"
+   },
+   {
+    "name": "t101",
+    "label": "Texte · +90",
+    "type": "string"
+   },
+   {
+    "name": "t102",
+    "label": "Tableau · Masters",
+    "type": "text"
+   },
+   {
+    "name": "t103",
+    "label": "Tableau · 40+ ans",
+    "type": "string"
+   },
+   {
+    "name": "t104",
+    "label": "Tableau · Oui",
+    "type": "text"
+   },
+   {
+    "name": "t105",
+    "label": "Tableau · 2′",
+    "type": "text"
+   },
+   {
+    "name": "t106",
+    "label": "Tableau · Tranches adaptées selon les inscrits · 14 oz e…",
+    "type": "text"
+   },
+   {
+    "name": "t107",
+    "label": "Sous-titre · Pesée officielle",
+    "type": "string"
+   },
+   {
+    "name": "t108",
+    "label": "Texte · Dans les 24 h avant le combat, et chaque matin…",
+    "type": "text"
+   },
+   {
+    "name": "t109",
+    "label": "Sous-titre · Surpoids en gala / IFC",
+    "type": "string"
+   },
+   {
+    "name": "t110",
+    "label": "Texte · Catchweight max 5 kg. Chaque kilo au-dessus re…",
+    "type": "text"
+   },
+   {
+    "name": "t111",
+    "label": "Sous-titre · Surpoids en championnat",
+    "type": "string"
+   },
+   {
+    "name": "t112",
+    "label": "Texte · Montée obligatoire dans la catégorie supérieur…",
+    "type": "text"
+   },
+   {
+    "name": "t113",
+    "label": "Sous-titre · Certificat médical",
+    "type": "string"
+   },
+   {
+    "name": "t114",
+    "label": "Texte · Aptitude boxe anglaise / chessboxing de moins…",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "name": "s03",
+  "label": "3. 2. Chessboxing Light",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t115",
+    "label": "Texte · Variante officielle · Assaut à la touche",
+    "type": "string"
+   },
+   {
+    "name": "t116",
+    "label": "Titre · 2. Chessboxing Light",
+    "type": "string"
+   },
+   {
+    "name": "t117",
+    "label": "Texte · Une boxe technique en touches légères et contr…",
+    "type": "text"
+   },
+   {
+    "name": "t118",
+    "label": "Texte · Casque obligatoire",
+    "type": "string"
+   },
+   {
+    "name": "t119",
+    "label": "Texte · Commence par la boxe",
+    "type": "string"
+   },
+   {
+    "name": "t120",
+    "label": "Texte · 2′ boxe · 3′ échecs",
+    "type": "string"
+   },
+   {
+    "name": "t121",
+    "label": "Texte · Gants 16 oz",
+    "type": "string"
+   },
+   {
+    "name": "t122",
+    "label": "Texte · Chessboxing Light · Casque & gants 16 oz",
+    "type": "string"
+   },
+   {
+    "name": "t123",
+    "label": "Texte · © Chessboxing Paris",
+    "type": "string"
+   },
+   {
+    "name": "t124",
+    "label": "Texte · Schéma — Déroulé, barème par round & seuils de…",
+    "type": "string"
+   },
+   {
+    "name": "t125",
+    "label": "Texte · WCBO & FISP Art. 2.1 b / 2.2 / 4",
+    "type": "string"
+   },
+   {
+    "name": "t126",
+    "label": "Sous-titre · Comment fonctionne le barème en boxe ?",
+    "type": "string"
+   },
+   {
+    "name": "t127",
+    "label": "Point · Noté par un juge unique (ou un jury de 3 juges…",
+    "type": "text"
+   },
+   {
+    "name": "t128",
+    "label": "Point · 2 points au vainqueur du round · 1 point au pe…",
+    "type": "text"
+   },
+   {
+    "name": "t129",
+    "label": "Point · 1,5 – 1,5 si le round est jugé égal (rare : le…",
+    "type": "text"
+   },
+   {
+    "name": "t130",
+    "label": "Point · Pénalités : un avertissement officiel (coup tr…",
+    "type": "text"
+   },
+   {
+    "name": "t131",
+    "label": "Sous-titre · Issues directes & seuils clés",
+    "type": "string"
+   },
+   {
+    "name": "t132",
+    "label": "Point · 5,5 points ou plus en boxe : victoire immédiat…",
+    "type": "text"
+   },
+   {
+    "name": "t133",
+    "label": "Point · 4 points en boxe : garantissent au minimum le…",
+    "type": "text"
+   },
+   {
+    "name": "t134",
+    "label": "Point · TKO aux 15 touches : dès le 2ème round de boxe…",
+    "type": "text"
+   },
+   {
+    "name": "t135",
+    "label": "Point · Égalité après R6 : un round de tie-break dépar…",
+    "type": "text"
+   },
+   {
+    "name": "t136",
+    "label": "Tableau · Rounds",
+    "type": "string"
+   },
+   {
+    "name": "t137",
+    "label": "Tableau · Boxe · 2 minutes (assaut)",
+    "type": "string"
+   },
+   {
+    "name": "t138",
+    "label": "Tableau · Échecs · 3 minutes",
+    "type": "string"
+   },
+   {
+    "name": "t139",
+    "label": "Tableau · R1 – R2",
+    "type": "text"
+   },
+   {
+    "name": "t140",
+    "label": "Tableau · Aucune issue définitive (sauf abandon ou bless…",
+    "type": "string"
+   },
+   {
+    "name": "t141",
+    "label": "Tableau · Échec et mat = victoire immédiate. Nulle = nou…",
+    "type": "string"
+   },
+   {
+    "name": "t142",
+    "label": "Tableau · R3 – R4",
+    "type": "text"
+   },
+   {
+    "name": "t143",
+    "label": "Tableau · 2 rounds gagnés (4 pts) : le meneur est assuré…",
+    "type": "string"
+   },
+   {
+    "name": "t144",
+    "label": "Tableau · Gagner aux échecs contre un adversaire à 4 pts…",
+    "type": "text"
+   },
+   {
+    "name": "t145",
+    "label": "Tableau · R5 – R6",
+    "type": "text"
+   },
+   {
+    "name": "t146",
+    "label": "Tableau · 5,5 pts ou + = victoire immédiate · 4 pts = au…",
+    "type": "text"
+   },
+   {
+    "name": "t147",
+    "label": "Tableau · Les échecs décident (4 pts boxe assurent toujo…",
+    "type": "string"
+   },
+   {
+    "name": "t148",
+    "label": "Tableau · Catégorie Light",
+    "type": "string"
+   },
+   {
+    "name": "t149",
+    "label": "Tableau · Âge",
+    "type": "string"
+   },
+   {
+    "name": "t150",
+    "label": "Tableau · Casque",
+    "type": "string"
+   },
+   {
+    "name": "t151",
+    "label": "Tableau · Gants",
+    "type": "string"
+   },
+   {
+    "name": "t152",
+    "label": "Tableau · Tranches de poids officielles (kg)",
+    "type": "string"
+   },
+   {
+    "name": "t153",
+    "label": "Tableau · Femmes",
+    "type": "text"
+   },
+   {
+    "name": "t154",
+    "label": "Tableau · 18–40 ans",
+    "type": "string"
+   },
+   {
+    "name": "t155",
+    "label": "Tableau · Oui",
+    "type": "text"
+   },
+   {
+    "name": "t156",
+    "label": "Tableau · 16 oz (assaut)",
+    "type": "string"
+   },
+   {
+    "name": "t157",
+    "label": "Tableau · −50−60−70−80+80",
+    "type": "text"
+   },
+   {
+    "name": "t158",
+    "label": "Tableau · Hommes",
+    "type": "text"
+   },
+   {
+    "name": "t159",
+    "label": "Tableau · 18–40 ans",
+    "type": "string"
+   },
+   {
+    "name": "t160",
+    "label": "Tableau · Oui",
+    "type": "text"
+   },
+   {
+    "name": "t161",
+    "label": "Tableau · 16 oz (assaut)",
+    "type": "string"
+   },
+   {
+    "name": "t162",
+    "label": "Tableau · −60−70−80−90+90",
+    "type": "text"
+   },
+   {
+    "name": "t163",
+    "label": "Tableau · Juniors",
+    "type": "text"
+   },
+   {
+    "name": "t164",
+    "label": "Tableau · 16–17 ans",
+    "type": "string"
+   },
+   {
+    "name": "t165",
+    "label": "Tableau · Oui",
+    "type": "text"
+   },
+   {
+    "name": "t166",
+    "label": "Tableau · 16 oz obligatoires",
+    "type": "text"
+   },
+   {
+    "name": "t167",
+    "label": "Tableau · −70 kg / +70 kg (adapté selon les inscrits)",
+    "type": "string"
+   },
+   {
+    "name": "t168",
+    "label": "Tableau · Masters",
+    "type": "text"
+   },
+   {
+    "name": "t169",
+    "label": "Tableau · 40+ ans",
+    "type": "string"
+   },
+   {
+    "name": "t170",
+    "label": "Tableau · Oui",
+    "type": "text"
+   },
+   {
+    "name": "t171",
+    "label": "Tableau · 16 oz obligatoires",
+    "type": "text"
+   },
+   {
+    "name": "t172",
+    "label": "Tableau · −90 kg / +90 kg (adapté selon les inscrits)",
+    "type": "string"
+   }
+  ]
+ },
+ {
+  "name": "s04",
+  "label": "4. 3. Chessboxing Fit",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t173",
+    "label": "Texte · Variante officielle · Zéro contact · Phygital",
+    "type": "string"
+   },
+   {
+    "name": "t174",
+    "label": "Titre · 3. Chessboxing Fit",
+    "type": "string"
+   },
+   {
+    "name": "t175",
+    "label": "Texte · Aucune opposition physique directe : on boxe e…",
+    "type": "text"
+   },
+   {
+    "name": "t176",
+    "label": "Texte · Zéro contact",
+    "type": "string"
+   },
+   {
+    "name": "t177",
+    "label": "Texte · Sac de frappe solo",
+    "type": "string"
+   },
+   {
+    "name": "t178",
+    "label": "Texte · Sans catégorie de poids",
+    "type": "string"
+   },
+   {
+    "name": "t179",
+    "label": "Texte · 2 ou 3 rounds",
+    "type": "string"
+   },
+   {
+    "name": "t180",
+    "label": "Texte · Chessboxing Fit · Travail au sac",
+    "type": "string"
+   },
+   {
+    "name": "t181",
+    "label": "Texte · © Chessboxing Paris",
+    "type": "string"
+   },
+   {
+    "name": "t182",
+    "label": "Texte · Schéma — Format 2/3 rounds & calcul du coeffic…",
+    "type": "string"
+   },
+   {
+    "name": "t183",
+    "label": "Texte · Livret WCBO 2025 (pp. 17–19)",
+    "type": "string"
+   },
+   {
+    "name": "t184",
+    "label": "Sous-titre · Les 4 critères du coefficient RS (Rapid & Smart)",
+    "type": "string"
+   },
+   {
+    "name": "t185",
+    "label": "Point · 1. Technique de frappe : coups classiques poin…",
+    "type": "text"
+   },
+   {
+    "name": "t186",
+    "label": "Point · 2. Actions défensives : blocages, parades, esq…",
+    "type": "text"
+   },
+   {
+    "name": "t187",
+    "label": "Point · 3. Transfert d’appuis : poussée des jambes ave…",
+    "type": "text"
+   },
+   {
+    "name": "t188",
+    "label": "Point · 4. Actions techniques : jeu de jambes et encha…",
+    "type": "text"
+   },
+   {
+    "name": "t189",
+    "label": "Sous-titre · Règles pratiques & catégories d’âge",
+    "type": "string"
+   },
+   {
+    "name": "t190",
+    "label": "Point · Sac de frappe : personne d’autre que l’athlète…",
+    "type": "text"
+   },
+   {
+    "name": "t191",
+    "label": "Point · Juges : le coefficient RS peut différer entre…",
+    "type": "text"
+   },
+   {
+    "name": "t192",
+    "label": "Point · Fin avant le R3 : mat, perte au temps, abandon…",
+    "type": "text"
+   },
+   {
+    "name": "t193",
+    "label": "Point · Catégories (âge uniquement) : Juniors (−18 ans…",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "name": "s05",
+  "label": "5. Classic vs Light vs Fit",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t194",
+    "label": "Texte · En un coup d’œil",
+    "type": "string"
+   },
+   {
+    "name": "t195",
+    "label": "Titre · Classic vs Light vs Fit",
+    "type": "string"
+   },
+   {
+    "name": "t196",
+    "label": "Tableau · Critère",
+    "type": "string"
+   },
+   {
+    "name": "t197",
+    "label": "Tableau · Chessboxing Classic",
+    "type": "string"
+   },
+   {
+    "name": "t198",
+    "label": "Tableau · Chessboxing Light",
+    "type": "string"
+   },
+   {
+    "name": "t199",
+    "label": "Tableau · Chessboxing Fit",
+    "type": "string"
+   },
+   {
+    "name": "t200",
+    "label": "Tableau · Contact",
+    "type": "text"
+   },
+   {
+    "name": "t201",
+    "label": "Tableau · Plein contact (KO autorisé)",
+    "type": "text"
+   },
+   {
+    "name": "t202",
+    "label": "Tableau · Touches légères (pas de KO)",
+    "type": "string"
+   },
+   {
+    "name": "t203",
+    "label": "Tableau · Zéro contact (sac de frappe)",
+    "type": "text"
+   },
+   {
+    "name": "t204",
+    "label": "Tableau · 1er round",
+    "type": "text"
+   },
+   {
+    "name": "t205",
+    "label": "Tableau · Échecs",
+    "type": "text"
+   },
+   {
+    "name": "t206",
+    "label": "Tableau · Boxe (assaut)",
+    "type": "string"
+   },
+   {
+    "name": "t207",
+    "label": "Tableau · Boxe au sac",
+    "type": "string"
+   },
+   {
+    "name": "t208",
+    "label": "Tableau · Rounds & durées",
+    "type": "text"
+   },
+   {
+    "name": "t209",
+    "label": "Tableau · 5, 7 ou 9–11 rounds · 3′ / 3′ (2′ boxe Masters)",
+    "type": "string"
+   },
+   {
+    "name": "t210",
+    "label": "Tableau · Jusqu’à 6 rounds · 2′ boxe / 3′ échecs",
+    "type": "string"
+   },
+   {
+    "name": "t211",
+    "label": "Tableau · 2 ou 3 rounds · 1′ sac / 5′ max blitz (3′/j)",
+    "type": "string"
+   },
+   {
+    "name": "t212",
+    "label": "Tableau · Casque",
+    "type": "text"
+   },
+   {
+    "name": "t213",
+    "label": "Tableau · Non (Seniors) · Oui (Juniors & Masters)",
+    "type": "string"
+   },
+   {
+    "name": "t214",
+    "label": "Tableau · Obligatoire partout",
+    "type": "text"
+   },
+   {
+    "name": "t215",
+    "label": "Tableau · Non (pas d’adversaire)",
+    "type": "string"
+   },
+   {
+    "name": "t216",
+    "label": "Tableau · Catégories de poids",
+    "type": "text"
+   },
+   {
+    "name": "t217",
+    "label": "Tableau · Oui (tranches WCBO officielles)",
+    "type": "string"
+   },
+   {
+    "name": "t218",
+    "label": "Tableau · Oui (tranches Light par pas de 10 kg)",
+    "type": "string"
+   },
+   {
+    "name": "t219",
+    "label": "Tableau · Non (âge uniquement)",
+    "type": "text"
+   },
+   {
+    "name": "t220",
+    "label": "Tableau · Victoire boxe",
+    "type": "text"
+   },
+   {
+    "name": "t221",
+    "label": "Tableau · KO, TKO (3 comptes/round ou 4 total), points",
+    "type": "string"
+   },
+   {
+    "name": "t222",
+    "label": "Tableau · 5,5 pts+ (2 pts/round gagné) ou TKO 15 touches",
+    "type": "string"
+   },
+   {
+    "name": "t223",
+    "label": "Tableau · Total frappes × coeff. RS (R1 + R3)",
+    "type": "string"
+   },
+   {
+    "name": "t224",
+    "label": "Tableau · Égalité finale",
+    "type": "text"
+   },
+   {
+    "name": "t225",
+    "label": "Tableau · Points boxe → moins de fautes → pièces noires",
+    "type": "string"
+   },
+   {
+    "name": "t226",
+    "label": "Tableau · Round de tie-break",
+    "type": "string"
+   },
+   {
+    "name": "t227",
+    "label": "Tableau · Pièces noires",
+    "type": "string"
+   },
+   {
+    "name": "t228",
+    "label": "Texte · Sources officielles : Livret officiel des Cham…",
+    "type": "text"
+   }
+  ]
+ }
+]

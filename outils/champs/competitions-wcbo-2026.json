@@ -1,1 +1,19 @@
-[{"name": "s01", "label": "1. Section", "type": "object", "fields": [{"name": "t001", "label": "Texte · Ouvrir en plein écran ↗", "type": "text"}, {"name": "t002", "label": "Texte · Ouvrir en plein écran ↗", "type": "text"}]}]
+[
+ {
+  "name": "s01",
+  "label": "1. Section",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t001",
+    "label": "Texte · Ouvrir en plein écran ↗",
+    "type": "text"
+   },
+   {
+    "name": "t002",
+    "label": "Texte · Ouvrir en plein écran ↗",
+    "type": "text"
+   }
+  ]
+ }
+]

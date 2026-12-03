@@ -1,1 +1,1277 @@
-[{"name": "s01", "label": "1. De 2022 à Istanbul 2026 : la dynastie des cham…", "type": "object", "fields": [{"name": "t001", "label": "Texte · Chessboxing Paris · Palmarès mondial 2022–2026", "type": "text"}, {"name": "t002", "label": "Texte · Partager l'article", "type": "string"}, {"name": "t003", "label": "Titre · De 2022 à Istanbul 2026 : la dynastie des cham…", "type": "text"}, {"name": "t004", "label": "Texte · En cinq éditions consécutives des Championnats…", "type": "text"}, {"name": "t005", "label": "Texte · 11", "type": "string"}, {"name": "t006", "label": "Texte · Titres mondiaux", "type": "string"}, {"name": "t007", "label": "Texte · Médailles d'or WCBO remportées par le club dep…", "type": "string"}, {"name": "t008", "label": "Texte · 7", "type": "string"}, {"name": "t009", "label": "Texte · Champions du monde", "type": "string"}, {"name": "t010", "label": "Texte · Femmes, Hommes et Masters formés à Chessboxing…", "type": "string"}, {"name": "t011", "label": "Texte · 5 / 5", "type": "string"}, {"name": "t012", "label": "Texte · Mondiaux en or", "type": "string"}, {"name": "t013", "label": "Texte · Au moins un titre mondial à chaque édition de…", "type": "string"}, {"name": "t014", "label": "Texte · 9", "type": "string"}, {"name": "t015", "label": "Texte · Médailles à Istanbul", "type": "string"}, {"name": "t016", "label": "Texte · 4 or, 2 argent, 3 bronze sur les 21 de l'Équip…", "type": "string"}]}, {"name": "s02", "label": "2. Section", "type": "object", "fields": [{"name": "t017", "label": "Lien · L'ascension 2022–2026", "type": "string"}, {"name": "t018", "label": "Lien · Les 7 champions en images", "type": "string"}, {"name": "t019", "label": "Lien · Chronologie des 5 Mondiaux", "type": "string"}, {"name": "t020", "label": "Lien · Palmarès & photos Istanbul 2026", "type": "string"}, {"name": "t021", "label": "Lien · Paroles de champions", "type": "string"}, {"name": "t022", "label": "Lien · Le secret du gymnase Buffault", "type": "string"}]}, {"name": "s03", "label": "3. D'un pari parisien à une fabrique de champions…", "type": "object", "fields": [{"name": "t023", "label": "Texte · Une trajectoire unique", "type": "string"}, {"name": "t024", "label": "Titre · D'un pari parisien à une fabrique de champions…", "type": "string"}, {"name": "t025", "label": "Texte · Lorsque Chessboxing Paris voit le jour en 2019…", "type": "text"}, {"name": "t026", "label": "Texte · Depuis 2022, pas une seule édition des Champio…", "type": "text"}, {"name": "t027", "label": "Titre · Titres mondiaux WCBO par édition", "type": "string"}, {"name": "t028", "label": "Texte · Progression continue : 1 → 1 → 2 → 3 → 4 titres", "type": "string"}, {"name": "t029", "label": "Texte · 1", "type": "string"}, {"name": "t030", "label": "Texte · 1", "type": "string"}, {"name": "t031", "label": "Texte · 2", "type": "string"}, {"name": "t032", "label": "Texte · 3", "type": "string"}, {"name": "t033", "label": "Texte · 4", "type": "string"}, {"name": "t034", "label": "Texte · 2022", "type": "string"}, {"name": "t035", "label": "Texte · Antalya", "type": "string"}, {"name": "t036", "label": "Texte · Valentin Marcel", "type": "string"}, {"name": "t037", "label": "Texte · 2023", "type": "string"}, {"name": "t038", "label": "Texte · Riccione", "type": "string"}, {"name": "t039", "label": "Texte · Valentin Marcel", "type": "string"}, {"name": "t040", "label": "Texte · 2024", "type": "string"}, {"name": "t041", "label": "Texte · Erevan", "type": "string"}, {"name": "t042", "label": "Texte · Valentin Marcel · Paul Sergent", "type": "string"}, {"name": "t043", "label": "Texte · 2025", "type": "string"}, {"name": "t044", "label": "Texte · Loznica", "type": "string"}, {"name": "t045", "label": "Texte · Jean-Yves Marty · Lucille Ballarini · Jean-Bap…", "type": "string"}, {"name": "t046", "label": "Texte · 2026", "type": "string"}, {"name": "t047", "label": "Texte · Istanbul", "type": "string"}, {"name": "t048", "label": "Texte · Lucille Ballarini · Camille Pionnier · Jean-Ba…", "type": "string"}]}, {"name": "s04", "label": "4. Les 7 championnes et champions du monde de Che…", "type": "object", "fields": [{"name": "t049", "label": "Texte · Hall of Fame · 2022–2026", "type": "string"}, {"name": "t050", "label": "Titre · Les 7 championnes et champions du monde de Che…", "type": "string"}, {"name": "t051", "label": "Texte · Des catégories seniors hommes aux femmes et au…", "type": "text"}, {"name": "t052", "label": "Bouton · Tous (7)", "type": "string"}, {"name": "t053", "label": "Bouton · Multi-titrés (3)", "type": "string"}, {"name": "t054", "label": "Bouton · Femmes (2)", "type": "string"}, {"name": "t055", "label": "Bouton · Hommes (3)", "type": "string"}, {"name": "t056", "label": "Bouton · Masters (2)", "type": "string"}, {"name": "t057", "label": "Texte · 7 champions affichés", "type": "string"}, {"name": "t058", "label": "Texte · Istanbul 2026 · Finale -85 kg© Entropi Product…", "type": "text"}, {"name": "t059", "label": "Texte · Agrandir ↗", "type": "string"}, {"name": "t060", "label": "Texte · ★★★ 3× Champion du monde", "type": "string"}, {"name": "t061", "label": "Texte · Argent 2026", "type": "string"}, {"name": "t062", "label": "Texte · Hommes -85 kg", "type": "string"}, {"name": "t063", "label": "Titre · Valentin « Chauffe » Marcel", "type": "string"}, {"name": "t064", "label": "Texte · Président de Chessboxing Paris · Pionnier de l…", "type": "string"}, {"name": "t065", "label": "Texte · Chercheur en intelligence artificielle et fort…", "type": "text"}, {"name": "t066", "label": "Texte · Or · Antalya 2022", "type": "string"}, {"name": "t067", "label": "Texte · Or · Riccione 2023", "type": "string"}, {"name": "t068", "label": "Texte · Or · Erevan 2024", "type": "string"}, {"name": "t069", "label": "Texte · Argent · Istanbul 2026", "type": "string"}, {"name": "t070", "label": "Texte · Istanbul 2026 · Finale Or -55 kg© Entropi Prod…", "type": "text"}, {"name": "t071", "label": "Texte · Agrandir ↗", "type": "string"}, {"name": "t072", "label": "Texte · ★★ 2× Championne du monde", "type": "string"}, {"name": "t073", "label": "Texte · Femmes -55 kg", "type": "string"}, {"name": "t074", "label": "Titre · Lucille Ballarini", "type": "string"}, {"name": "t075", "label": "Texte · Double reine mondiale · Cheffe de file féminine", "type": "string"}, {"name": "t076", "label": "Texte · Boxeuse expérimentée de longue date, elle se l…", "type": "text"}, {"name": "t077", "label": "Texte · Or · Loznica 2025", "type": "string"}, {"name": "t078", "label": "Texte · Or · Istanbul 2026", "type": "string"}, {"name": "t079", "label": "Texte · Istanbul 2026 · Finale Or Masters -79 kg© Entr…", "type": "text"}, {"name": "t080", "label": "Texte · Agrandir ↗", "type": "string"}, {"name": "t081", "label": "Texte · ★★ 2× Champion du monde", "type": "string"}, {"name": "t082", "label": "Texte · Masters -80 / -79 kg", "type": "string"}, {"name": "t083", "label": "Titre · Jean-Baptiste Landy", "type": "string"}, {"name": "t084", "label": "Texte · Double champion du monde Masters (2025 & 2026)", "type": "string"}, {"name": "t085", "label": "Texte · Titré en Serbie à Loznica en septembre 2025 gr…", "type": "text"}, {"name": "t086", "label": "Texte · Or · Loznica 2025", "type": "string"}, {"name": "t087", "label": "Texte · Or · Istanbul 2026", "type": "string"}, {"name": "t088", "label": "Texte · Istanbul 2026 · Équipe de France© Entropi Prod…", "type": "text"}, {"name": "t089", "label": "Texte · Agrandir ↗", "type": "string"}, {"name": "t090", "label": "Texte · ★ Champion du monde", "type": "string"}, {"name": "t091", "label": "Texte · Hommes -65 kg", "type": "string"}, {"name": "t092", "label": "Titre · Paul Sergent", "type": "string"}, {"name": "t093", "label": "Texte · Champion du monde 2024 · Premier doublé du club", "type": "string"}, {"name": "t094", "label": "Texte · Redoutable stratège sur les 64 cases (~2000 El…", "type": "text"}, {"name": "t095", "label": "Texte · Or · Erevan 2024", "type": "text"}, {"name": "t096", "label": "Texte · Istanbul 2026 · Gala Finale -65 kg© Entropi Pr…", "type": "text"}, {"name": "t097", "label": "Texte · Agrandir ↗", "type": "string"}, {"name": "t098", "label": "Texte · ★ Champion du monde", "type": "string"}, {"name": "t099", "label": "Texte · Hommes -65 kg", "type": "string"}, {"name": "t100", "label": "Titre · Jean-Yves Marty", "type": "string"}, {"name": "t101", "label": "Texte · Champion du monde 2025 · La ceinture -65 kg re…", "type": "string"}, {"name": "t102", "label": "Texte · Issu du monde des échecs qu'il pratique depuis…", "type": "text"}, {"name": "t103", "label": "Texte · Or · Loznica 2025", "type": "text"}, {"name": "t104", "label": "Texte · Istanbul 2026 · Finale Or -59 kg© Entropi Prod…", "type": "text"}, {"name": "t105", "label": "Texte · Agrandir ↗", "type": "string"}, {"name": "t106", "label": "Texte · ★ Championne du monde", "type": "string"}, {"name": "t107", "label": "Texte · Femmes -59 kg", "type": "string"}, {"name": "t108", "label": "Titre · Camille Pionnier", "type": "string"}, {"name": "t109", "label": "Texte · Championne du monde 2026 · Doublé féminin en or", "type": "string"}, {"name": "t110", "label": "Texte · À Istanbul en novembre 2026, Camille Pionnier…", "type": "text"}, {"name": "t111", "label": "Texte · Or · Istanbul 2026", "type": "text"}, {"name": "t112", "label": "Texte · Istanbul 2026 · Finale Or Masters -92 kg© Entr…", "type": "text"}, {"name": "t113", "label": "Texte · Agrandir ↗", "type": "string"}, {"name": "t114", "label": "Texte · ★ Champion du monde", "type": "string"}, {"name": "t115", "label": "Texte · Masters -92 kg", "type": "string"}, {"name": "t116", "label": "Titre · Jérémy Marlin", "type": "string"}, {"name": "t117", "label": "Texte · Champion du monde 2026 · Pilier des Masters pa…", "type": "string"}, {"name": "t118", "label": "Texte · Acteur engagé de la vie et du rayonnement de C…", "type": "text"}, {"name": "t119", "label": "Texte · Or · Istanbul 2026", "type": "text"}]}, {"name": "s05", "label": "5. D'Antalya à Istanbul : cinq années au sommet", "type": "object", "fields": [{"name": "t120", "label": "Texte · Récit des cinq éditions", "type": "string"}, {"name": "t121", "label": "Titre · D'Antalya à Istanbul : cinq années au sommet", "type": "string"}, {"name": "t122", "label": "Texte · Année après année, Chessboxing Paris est passé…", "type": "text"}, {"name": "t123", "label": "Texte · 2022", "type": "string"}, {"name": "t124", "label": "Texte · Antalya, Turquie · 4e Mondiaux WCBO", "type": "string"}, {"name": "t125", "label": "Texte · 1 titre mondial", "type": "string"}, {"name": "t126", "label": "Titre · L'étincelle fondatrice", "type": "string"}, {"name": "t127", "label": "Texte · Trois ans seulement après la création du club,…", "type": "text"}, {"name": "t128", "label": "Texte · Or : Valentin Marcel (-85 kg)", "type": "text"}, {"name": "t129", "label": "Texte · 2023", "type": "string"}, {"name": "t130", "label": "Texte · Riccione, Italie · 5e Mondiaux WCBO", "type": "string"}, {"name": "t131", "label": "Texte · 1 titre mondial", "type": "string"}, {"name": "t132", "label": "Titre · La confirmation au plus haut niveau", "type": "string"}, {"name": "t133", "label": "Texte · Sur la côte adriatique, Valentin Marcel défend…", "type": "text"}, {"name": "t134", "label": "Texte · Or : Valentin Marcel (-85 kg)", "type": "text"}, {"name": "t135", "label": "Texte · 2024", "type": "string"}, {"name": "t136", "label": "Texte · Erevan, Arménie · 6e Mondiaux WCBO", "type": "string"}, {"name": "t137", "label": "Texte · 2 titres mondiaux", "type": "string"}, {"name": "t138", "label": "Titre · Le triplé et le changement d'échelle", "type": "string"}, {"name": "t139", "label": "Texte · L'année 2024 marque un tournant. Après une soi…", "type": "text"}, {"name": "t140", "label": "Texte · Or : Valentin Marcel (-85 kg)", "type": "string"}, {"name": "t141", "label": "Texte · Or : Paul Sergent (-65 kg)", "type": "string"}, {"name": "t142", "label": "Texte · 2025", "type": "string"}, {"name": "t143", "label": "Texte · Loznica, Serbie · 7e Mondiaux WCBO", "type": "string"}, {"name": "t144", "label": "Texte · 3 titres mondiaux", "type": "string"}, {"name": "t145", "label": "Titre · L'explosion collective : Hommes, Femmes et Mas…", "type": "string"}, {"name": "t146", "label": "Texte · À Loznica, le club franchit un cap symbolique…", "type": "text"}, {"name": "t147", "label": "Texte · Or : Jean-Yves Marty (-65 kg)", "type": "string"}, {"name": "t148", "label": "Texte · Or : Lucille Ballarini (-55 kg)", "type": "string"}, {"name": "t149", "label": "Texte · Or : Jean-Baptiste Landy (Masters -80 kg)", "type": "string"}, {"name": "t150", "label": "Texte · 2026", "type": "string"}, {"name": "t151", "label": "Texte · Istanbul, Turquie · 16–21 nov. · 8e Mondiaux W…", "type": "string"}, {"name": "t152", "label": "Texte · 4 titres · 9 médailles", "type": "string"}, {"name": "t153", "label": "Titre · L'apothéose d'Istanbul", "type": "string"}, {"name": "t154", "label": "Texte · Du 16 au 21 novembre 2026, Chessboxing Paris s…", "type": "text"}, {"name": "t155", "label": "Texte · Or : Lucille Ballarini (-55 kg)", "type": "string"}, {"name": "t156", "label": "Texte · Or : Camille Pionnier (-59 kg)", "type": "string"}, {"name": "t157", "label": "Texte · Or : Jean-Baptiste Landy (Masters -79 kg)", "type": "string"}, {"name": "t158", "label": "Texte · Or : Jérémy Marlin (Masters -92 kg)", "type": "string"}]}, {"name": "s06", "label": "6. Le palmarès complet du club à Istanbul 2026", "type": "object", "fields": [{"name": "t159", "label": "Texte · Focus · 16 au 21 novembre 2026", "type": "string"}, {"name": "t160", "label": "Titre · Le palmarès complet du club à Istanbul 2026", "type": "string"}, {"name": "t161", "label": "Texte · Avec quarante adhérents entraînés dans le 9e a…", "type": "text"}, {"name": "t162", "label": "Texte · Chessboxing Paris rapporte 9 des 21 médailles…", "type": "text"}, {"name": "t163", "label": "Texte · 4 Or", "type": "string"}, {"name": "t164", "label": "Texte · 2 Argent", "type": "string"}, {"name": "t165", "label": "Texte · 3 Bronze", "type": "string"}, {"name": "t166", "label": "Tableau · Médaille", "type": "string"}, {"name": "t167", "label": "Tableau · Combattant(e)", "type": "string"}, {"name": "t168", "label": "Tableau · Catégorie", "type": "string"}, {"name": "t169", "label": "Tableau · Or", "type": "text"}, {"name": "t170", "label": "Tableau · Lucille Ballarini", "type": "text"}, {"name": "t171", "label": "Tableau · Femmes -55 kg", "type": "string"}, {"name": "t172", "label": "Tableau · Or", "type": "text"}, {"name": "t173", "label": "Tableau · Camille Pionnier", "type": "text"}, {"name": "t174", "label": "Tableau · Femmes -59 kg", "type": "string"}, {"name": "t175", "label": "Tableau · Or", "type": "text"}, {"name": "t176", "label": "Tableau · Jean-Baptiste Landy", "type": "text"}, {"name": "t177", "label": "Tableau · Masters -79 kg", "type": "string"}, {"name": "t178", "label": "Tableau · Or", "type": "text"}, {"name": "t179", "label": "Tableau · Jérémy Marlin", "type": "text"}, {"name": "t180", "label": "Tableau · Masters -92 kg", "type": "string"}, {"name": "t181", "label": "Tableau · Argent", "type": "text"}, {"name": "t182", "label": "Tableau · Valentin Marcel", "type": "text"}, {"name": "t183", "label": "Tableau · Hommes -85 kg", "type": "string"}, {"name": "t184", "label": "Tableau · Argent", "type": "text"}, {"name": "t185", "label": "Tableau · Timothé Arby", "type": "text"}, {"name": "t186", "label": "Tableau · Masters -79 kg", "type": "string"}, {"name": "t187", "label": "Tableau · Bronze", "type": "text"}, {"name": "t188", "label": "Tableau · François Fugagnoli", "type": "text"}, {"name": "t189", "label": "Tableau · Hommes -61 kg", "type": "string"}, {"name": "t190", "label": "Tableau · Bronze", "type": "text"}, {"name": "t191", "label": "Tableau · Alexandre Johann", "type": "text"}, {"name": "t192", "label": "Tableau · Masters -79 kg", "type": "string"}, {"name": "t193", "label": "Tableau · Bronze", "type": "text"}, {"name": "t194", "label": "Tableau · Jérôme Dargent", "type": "text"}, {"name": "t195", "label": "Tableau · Masters -85 kg", "type": "string"}, {"name": "t196", "label": "Texte · Un triplé 100 % Chessboxing Paris en Masters -…", "type": "text"}, {"name": "t197", "label": "Titre · Istanbul 2026 en images", "type": "string"}, {"name": "t198", "label": "Texte · Cliquez sur une photo pour l'ouvrir en plein é…", "type": "string"}, {"name": "t199", "label": "Légende · Istanbul 2026Trophées officiels des 8e Champio…", "type": "text"}, {"name": "t200", "label": "Légende · Lucille Ballarini · Or -55 kgSur la plus haute…", "type": "text"}, {"name": "t201", "label": "Légende · Camille Pionnier · Or -59 kgÀ l'offensive dans…", "type": "text"}, {"name": "t202", "label": "Légende · Jean-Baptiste Landy · Or Masters -79 kgBras le…", "type": "text"}, {"name": "t203", "label": "Légende · Jérémy Marlin · Or Masters -92 kgVictoire en f…", "type": "text"}, {"name": "t204", "label": "Légende · Valentin Marcel · Gala -85 kgSous les couleurs…", "type": "text"}]}, {"name": "s07", "label": "7. Ce que représente un titre mondial", "type": "object", "fields": [{"name": "t205", "label": "Texte · Paroles de champions", "type": "string"}, {"name": "t206", "label": "Titre · Ce que représente un titre mondial", "type": "string"}, {"name": "t207", "label": "Texte · En sept ans, Chessboxing Paris n'avait jamais…", "type": "text"}, {"name": "t208", "label": "Texte · Valentin Marcel", "type": "string"}, {"name": "t209", "label": "Texte · Président de Chessboxing Paris · Triple champi…", "type": "string"}, {"name": "t210", "label": "Texte · Ce sport m'apporte davantage de confiance en m…", "type": "text"}, {"name": "t211", "label": "Texte · Lucille Ballarini", "type": "string"}, {"name": "t212", "label": "Texte · Double championne du monde -55 kg (2025 & 2026)", "type": "string"}]}, {"name": "s08", "label": "8. Comment se forgent les champions du gymnase Bu…", "type": "object", "fields": [{"name": "t213", "label": "Texte · Les coulisses de la performance", "type": "string"}, {"name": "t214", "label": "Titre · Comment se forgent les champions du gymnase Bu…", "type": "string"}, {"name": "t215", "label": "Texte · Derrière ces onze titres mondiaux, il n'y a au…", "type": "text"}, {"name": "t216", "label": "Titre · Gymnase Buffault (Paris 9e)", "type": "string"}, {"name": "t217", "label": "Texte · Chaque samedi de 18 h à 20 h, les 40 adhérents…", "type": "text"}, {"name": "t218", "label": "Titre · Club d'échecs Palamède", "type": "string"}, {"name": "t219", "label": "Texte · Partenaire échiquéen de Chessboxing Paris, le…", "type": "text"}, {"name": "t220", "label": "Titre · Racing Club de France", "type": "string"}, {"name": "t221", "label": "Texte · Grâce au partenariat avec la section boxe angl…", "type": "text"}, {"name": "t222", "label": "Texte · Le chessboxing en bref", "type": "string"}, {"name": "t223", "label": "Texte · Le chessboxing alterne rounds d'échecs en part…", "type": "text"}]}, {"name": "s09", "label": "9. Prêt à écrire la suite au gymnase Buffault ?", "type": "object", "fields": [{"name": "t224", "label": "Texte · Rejoindre le club", "type": "string"}, {"name": "t225", "label": "Titre · Prêt à écrire la suite au gymnase Buffault ?", "type": "string"}, {"name": "t226", "label": "Texte · Que vous veniez de la boxe, des échecs ou que…", "type": "text"}, {"name": "t227", "label": "Texte · Chessboxing Paris · Gymnase Buffault (Paris 9e…", "type": "text"}]}, {"name": "s10", "label": "10. Section", "type": "object", "fields": [{"name": "t228", "label": "Bouton · ×", "type": "string"}]}]
+[
+ {
+  "name": "s01",
+  "label": "1. De 2022 à Istanbul 2026 : la dynastie des cham…",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t001",
+    "label": "Texte · Chessboxing Paris · Palmarès mondial 2022–2026",
+    "type": "text"
+   },
+   {
+    "name": "t002",
+    "label": "Texte · Partager l'article",
+    "type": "string"
+   },
+   {
+    "name": "t003",
+    "label": "Titre · De 2022 à Istanbul 2026 : la dynastie des cham…",
+    "type": "text"
+   },
+   {
+    "name": "t004",
+    "label": "Texte · En cinq éditions consécutives des Championnats…",
+    "type": "text"
+   },
+   {
+    "name": "t005",
+    "label": "Texte · 11",
+    "type": "string"
+   },
+   {
+    "name": "t006",
+    "label": "Texte · Titres mondiaux",
+    "type": "string"
+   },
+   {
+    "name": "t007",
+    "label": "Texte · Médailles d'or WCBO remportées par le club dep…",
+    "type": "string"
+   },
+   {
+    "name": "t008",
+    "label": "Texte · 7",
+    "type": "string"
+   },
+   {
+    "name": "t009",
+    "label": "Texte · Champions du monde",
+    "type": "string"
+   },
+   {
+    "name": "t010",
+    "label": "Texte · Femmes, Hommes et Masters formés à Chessboxing…",
+    "type": "string"
+   },
+   {
+    "name": "t011",
+    "label": "Texte · 5 / 5",
+    "type": "string"
+   },
+   {
+    "name": "t012",
+    "label": "Texte · Mondiaux en or",
+    "type": "string"
+   },
+   {
+    "name": "t013",
+    "label": "Texte · Au moins un titre mondial à chaque édition de…",
+    "type": "string"
+   },
+   {
+    "name": "t014",
+    "label": "Texte · 9",
+    "type": "string"
+   },
+   {
+    "name": "t015",
+    "label": "Texte · Médailles à Istanbul",
+    "type": "string"
+   },
+   {
+    "name": "t016",
+    "label": "Texte · 4 or, 2 argent, 3 bronze sur les 21 de l'Équip…",
+    "type": "string"
+   }
+  ]
+ },
+ {
+  "name": "s02",
+  "label": "2. Section",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t017",
+    "label": "Lien · L'ascension 2022–2026",
+    "type": "string"
+   },
+   {
+    "name": "t018",
+    "label": "Lien · Les 7 champions en images",
+    "type": "string"
+   },
+   {
+    "name": "t019",
+    "label": "Lien · Chronologie des 5 Mondiaux",
+    "type": "string"
+   },
+   {
+    "name": "t020",
+    "label": "Lien · Palmarès & photos Istanbul 2026",
+    "type": "string"
+   },
+   {
+    "name": "t021",
+    "label": "Lien · Paroles de champions",
+    "type": "string"
+   },
+   {
+    "name": "t022",
+    "label": "Lien · Le secret du gymnase Buffault",
+    "type": "string"
+   }
+  ]
+ },
+ {
+  "name": "s03",
+  "label": "3. D'un pari parisien à une fabrique de champions…",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t023",
+    "label": "Texte · Une trajectoire unique",
+    "type": "string"
+   },
+   {
+    "name": "t024",
+    "label": "Titre · D'un pari parisien à une fabrique de champions…",
+    "type": "string"
+   },
+   {
+    "name": "t025",
+    "label": "Texte · Lorsque Chessboxing Paris voit le jour en 2019…",
+    "type": "text"
+   },
+   {
+    "name": "t026",
+    "label": "Texte · Depuis 2022, pas une seule édition des Champio…",
+    "type": "text"
+   },
+   {
+    "name": "t027",
+    "label": "Titre · Titres mondiaux WCBO par édition",
+    "type": "string"
+   },
+   {
+    "name": "t028",
+    "label": "Texte · Progression continue : 1 → 1 → 2 → 3 → 4 titres",
+    "type": "string"
+   },
+   {
+    "name": "t029",
+    "label": "Texte · 1",
+    "type": "string"
+   },
+   {
+    "name": "t030",
+    "label": "Texte · 1",
+    "type": "string"
+   },
+   {
+    "name": "t031",
+    "label": "Texte · 2",
+    "type": "string"
+   },
+   {
+    "name": "t032",
+    "label": "Texte · 3",
+    "type": "string"
+   },
+   {
+    "name": "t033",
+    "label": "Texte · 4",
+    "type": "string"
+   },
+   {
+    "name": "t034",
+    "label": "Texte · 2022",
+    "type": "string"
+   },
+   {
+    "name": "t035",
+    "label": "Texte · Antalya",
+    "type": "string"
+   },
+   {
+    "name": "t036",
+    "label": "Texte · Valentin Marcel",
+    "type": "string"
+   },
+   {
+    "name": "t037",
+    "label": "Texte · 2023",
+    "type": "string"
+   },
+   {
+    "name": "t038",
+    "label": "Texte · Riccione",
+    "type": "string"
+   },
+   {
+    "name": "t039",
+    "label": "Texte · Valentin Marcel",
+    "type": "string"
+   },
+   {
+    "name": "t040",
+    "label": "Texte · 2024",
+    "type": "string"
+   },
+   {
+    "name": "t041",
+    "label": "Texte · Erevan",
+    "type": "string"
+   },
+   {
+    "name": "t042",
+    "label": "Texte · Valentin Marcel · Paul Sergent",
+    "type": "string"
+   },
+   {
+    "name": "t043",
+    "label": "Texte · 2025",
+    "type": "string"
+   },
+   {
+    "name": "t044",
+    "label": "Texte · Loznica",
+    "type": "string"
+   },
+   {
+    "name": "t045",
+    "label": "Texte · Jean-Yves Marty · Lucille Ballarini · Jean-Bap…",
+    "type": "string"
+   },
+   {
+    "name": "t046",
+    "label": "Texte · 2026",
+    "type": "string"
+   },
+   {
+    "name": "t047",
+    "label": "Texte · Istanbul",
+    "type": "string"
+   },
+   {
+    "name": "t048",
+    "label": "Texte · Lucille Ballarini · Camille Pionnier · Jean-Ba…",
+    "type": "string"
+   }
+  ]
+ },
+ {
+  "name": "s04",
+  "label": "4. Les 7 championnes et champions du monde de Che…",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t049",
+    "label": "Texte · Hall of Fame · 2022–2026",
+    "type": "string"
+   },
+   {
+    "name": "t050",
+    "label": "Titre · Les 7 championnes et champions du monde de Che…",
+    "type": "string"
+   },
+   {
+    "name": "t051",
+    "label": "Texte · Des catégories seniors hommes aux femmes et au…",
+    "type": "text"
+   },
+   {
+    "name": "t052",
+    "label": "Bouton · Tous (7)",
+    "type": "string"
+   },
+   {
+    "name": "t053",
+    "label": "Bouton · Multi-titrés (3)",
+    "type": "string"
+   },
+   {
+    "name": "t054",
+    "label": "Bouton · Femmes (2)",
+    "type": "string"
+   },
+   {
+    "name": "t055",
+    "label": "Bouton · Hommes (3)",
+    "type": "string"
+   },
+   {
+    "name": "t056",
+    "label": "Bouton · Masters (2)",
+    "type": "string"
+   },
+   {
+    "name": "t057",
+    "label": "Texte · 7 champions affichés",
+    "type": "string"
+   },
+   {
+    "name": "i001",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t058",
+    "label": "Texte · Istanbul 2026 · Finale -85 kg© Entropi Product…",
+    "type": "text"
+   },
+   {
+    "name": "t059",
+    "label": "Texte · Agrandir ↗",
+    "type": "string"
+   },
+   {
+    "name": "t060",
+    "label": "Texte · ★★★ 3× Champion du monde",
+    "type": "string"
+   },
+   {
+    "name": "t061",
+    "label": "Texte · Argent 2026",
+    "type": "string"
+   },
+   {
+    "name": "t062",
+    "label": "Texte · Hommes -85 kg",
+    "type": "string"
+   },
+   {
+    "name": "t063",
+    "label": "Titre · Valentin « Chauffe » Marcel",
+    "type": "string"
+   },
+   {
+    "name": "t064",
+    "label": "Texte · Président de Chessboxing Paris · Pionnier de l…",
+    "type": "string"
+   },
+   {
+    "name": "t065",
+    "label": "Texte · Chercheur en intelligence artificielle et fort…",
+    "type": "text"
+   },
+   {
+    "name": "t066",
+    "label": "Texte · Or · Antalya 2022",
+    "type": "string"
+   },
+   {
+    "name": "t067",
+    "label": "Texte · Or · Riccione 2023",
+    "type": "string"
+   },
+   {
+    "name": "t068",
+    "label": "Texte · Or · Erevan 2024",
+    "type": "string"
+   },
+   {
+    "name": "t069",
+    "label": "Texte · Argent · Istanbul 2026",
+    "type": "string"
+   },
+   {
+    "name": "i002",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t070",
+    "label": "Texte · Istanbul 2026 · Finale Or -55 kg© Entropi Prod…",
+    "type": "text"
+   },
+   {
+    "name": "t071",
+    "label": "Texte · Agrandir ↗",
+    "type": "string"
+   },
+   {
+    "name": "t072",
+    "label": "Texte · ★★ 2× Championne du monde",
+    "type": "string"
+   },
+   {
+    "name": "t073",
+    "label": "Texte · Femmes -55 kg",
+    "type": "string"
+   },
+   {
+    "name": "t074",
+    "label": "Titre · Lucille Ballarini",
+    "type": "string"
+   },
+   {
+    "name": "t075",
+    "label": "Texte · Double reine mondiale · Cheffe de file féminine",
+    "type": "string"
+   },
+   {
+    "name": "t076",
+    "label": "Texte · Boxeuse expérimentée de longue date, elle se l…",
+    "type": "text"
+   },
+   {
+    "name": "t077",
+    "label": "Texte · Or · Loznica 2025",
+    "type": "string"
+   },
+   {
+    "name": "t078",
+    "label": "Texte · Or · Istanbul 2026",
+    "type": "string"
+   },
+   {
+    "name": "i003",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t079",
+    "label": "Texte · Istanbul 2026 · Finale Or Masters -79 kg© Entr…",
+    "type": "text"
+   },
+   {
+    "name": "t080",
+    "label": "Texte · Agrandir ↗",
+    "type": "string"
+   },
+   {
+    "name": "t081",
+    "label": "Texte · ★★ 2× Champion du monde",
+    "type": "string"
+   },
+   {
+    "name": "t082",
+    "label": "Texte · Masters -80 / -79 kg",
+    "type": "string"
+   },
+   {
+    "name": "t083",
+    "label": "Titre · Jean-Baptiste Landy",
+    "type": "string"
+   },
+   {
+    "name": "t084",
+    "label": "Texte · Double champion du monde Masters (2025 & 2026)",
+    "type": "string"
+   },
+   {
+    "name": "t085",
+    "label": "Texte · Titré en Serbie à Loznica en septembre 2025 gr…",
+    "type": "text"
+   },
+   {
+    "name": "t086",
+    "label": "Texte · Or · Loznica 2025",
+    "type": "string"
+   },
+   {
+    "name": "t087",
+    "label": "Texte · Or · Istanbul 2026",
+    "type": "string"
+   },
+   {
+    "name": "i004",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t088",
+    "label": "Texte · Istanbul 2026 · Équipe de France© Entropi Prod…",
+    "type": "text"
+   },
+   {
+    "name": "t089",
+    "label": "Texte · Agrandir ↗",
+    "type": "string"
+   },
+   {
+    "name": "t090",
+    "label": "Texte · ★ Champion du monde",
+    "type": "string"
+   },
+   {
+    "name": "t091",
+    "label": "Texte · Hommes -65 kg",
+    "type": "string"
+   },
+   {
+    "name": "t092",
+    "label": "Titre · Paul Sergent",
+    "type": "string"
+   },
+   {
+    "name": "t093",
+    "label": "Texte · Champion du monde 2024 · Premier doublé du club",
+    "type": "string"
+   },
+   {
+    "name": "t094",
+    "label": "Texte · Redoutable stratège sur les 64 cases (~2000 El…",
+    "type": "text"
+   },
+   {
+    "name": "t095",
+    "label": "Texte · Or · Erevan 2024",
+    "type": "text"
+   },
+   {
+    "name": "i005",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t096",
+    "label": "Texte · Istanbul 2026 · Gala Finale -65 kg© Entropi Pr…",
+    "type": "text"
+   },
+   {
+    "name": "t097",
+    "label": "Texte · Agrandir ↗",
+    "type": "string"
+   },
+   {
+    "name": "t098",
+    "label": "Texte · ★ Champion du monde",
+    "type": "string"
+   },
+   {
+    "name": "t099",
+    "label": "Texte · Hommes -65 kg",
+    "type": "string"
+   },
+   {
+    "name": "t100",
+    "label": "Titre · Jean-Yves Marty",
+    "type": "string"
+   },
+   {
+    "name": "t101",
+    "label": "Texte · Champion du monde 2025 · La ceinture -65 kg re…",
+    "type": "string"
+   },
+   {
+    "name": "t102",
+    "label": "Texte · Issu du monde des échecs qu'il pratique depuis…",
+    "type": "text"
+   },
+   {
+    "name": "t103",
+    "label": "Texte · Or · Loznica 2025",
+    "type": "text"
+   },
+   {
+    "name": "i006",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t104",
+    "label": "Texte · Istanbul 2026 · Finale Or -59 kg© Entropi Prod…",
+    "type": "text"
+   },
+   {
+    "name": "t105",
+    "label": "Texte · Agrandir ↗",
+    "type": "string"
+   },
+   {
+    "name": "t106",
+    "label": "Texte · ★ Championne du monde",
+    "type": "string"
+   },
+   {
+    "name": "t107",
+    "label": "Texte · Femmes -59 kg",
+    "type": "string"
+   },
+   {
+    "name": "t108",
+    "label": "Titre · Camille Pionnier",
+    "type": "string"
+   },
+   {
+    "name": "t109",
+    "label": "Texte · Championne du monde 2026 · Doublé féminin en or",
+    "type": "string"
+   },
+   {
+    "name": "t110",
+    "label": "Texte · À Istanbul en novembre 2026, Camille Pionnier…",
+    "type": "text"
+   },
+   {
+    "name": "t111",
+    "label": "Texte · Or · Istanbul 2026",
+    "type": "text"
+   },
+   {
+    "name": "i007",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t112",
+    "label": "Texte · Istanbul 2026 · Finale Or Masters -92 kg© Entr…",
+    "type": "text"
+   },
+   {
+    "name": "t113",
+    "label": "Texte · Agrandir ↗",
+    "type": "string"
+   },
+   {
+    "name": "t114",
+    "label": "Texte · ★ Champion du monde",
+    "type": "string"
+   },
+   {
+    "name": "t115",
+    "label": "Texte · Masters -92 kg",
+    "type": "string"
+   },
+   {
+    "name": "t116",
+    "label": "Titre · Jérémy Marlin",
+    "type": "string"
+   },
+   {
+    "name": "t117",
+    "label": "Texte · Champion du monde 2026 · Pilier des Masters pa…",
+    "type": "string"
+   },
+   {
+    "name": "t118",
+    "label": "Texte · Acteur engagé de la vie et du rayonnement de C…",
+    "type": "text"
+   },
+   {
+    "name": "t119",
+    "label": "Texte · Or · Istanbul 2026",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "name": "s05",
+  "label": "5. D'Antalya à Istanbul : cinq années au sommet",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t120",
+    "label": "Texte · Récit des cinq éditions",
+    "type": "string"
+   },
+   {
+    "name": "t121",
+    "label": "Titre · D'Antalya à Istanbul : cinq années au sommet",
+    "type": "string"
+   },
+   {
+    "name": "t122",
+    "label": "Texte · Année après année, Chessboxing Paris est passé…",
+    "type": "text"
+   },
+   {
+    "name": "t123",
+    "label": "Texte · 2022",
+    "type": "string"
+   },
+   {
+    "name": "t124",
+    "label": "Texte · Antalya, Turquie · 4e Mondiaux WCBO",
+    "type": "string"
+   },
+   {
+    "name": "t125",
+    "label": "Texte · 1 titre mondial",
+    "type": "string"
+   },
+   {
+    "name": "t126",
+    "label": "Titre · L'étincelle fondatrice",
+    "type": "string"
+   },
+   {
+    "name": "t127",
+    "label": "Texte · Trois ans seulement après la création du club,…",
+    "type": "text"
+   },
+   {
+    "name": "t128",
+    "label": "Texte · Or : Valentin Marcel (-85 kg)",
+    "type": "text"
+   },
+   {
+    "name": "t129",
+    "label": "Texte · 2023",
+    "type": "string"
+   },
+   {
+    "name": "t130",
+    "label": "Texte · Riccione, Italie · 5e Mondiaux WCBO",
+    "type": "string"
+   },
+   {
+    "name": "t131",
+    "label": "Texte · 1 titre mondial",
+    "type": "string"
+   },
+   {
+    "name": "t132",
+    "label": "Titre · La confirmation au plus haut niveau",
+    "type": "string"
+   },
+   {
+    "name": "t133",
+    "label": "Texte · Sur la côte adriatique, Valentin Marcel défend…",
+    "type": "text"
+   },
+   {
+    "name": "t134",
+    "label": "Texte · Or : Valentin Marcel (-85 kg)",
+    "type": "text"
+   },
+   {
+    "name": "t135",
+    "label": "Texte · 2024",
+    "type": "string"
+   },
+   {
+    "name": "t136",
+    "label": "Texte · Erevan, Arménie · 6e Mondiaux WCBO",
+    "type": "string"
+   },
+   {
+    "name": "t137",
+    "label": "Texte · 2 titres mondiaux",
+    "type": "string"
+   },
+   {
+    "name": "t138",
+    "label": "Titre · Le triplé et le changement d'échelle",
+    "type": "string"
+   },
+   {
+    "name": "t139",
+    "label": "Texte · L'année 2024 marque un tournant. Après une soi…",
+    "type": "text"
+   },
+   {
+    "name": "t140",
+    "label": "Texte · Or : Valentin Marcel (-85 kg)",
+    "type": "string"
+   },
+   {
+    "name": "t141",
+    "label": "Texte · Or : Paul Sergent (-65 kg)",
+    "type": "string"
+   },
+   {
+    "name": "t142",
+    "label": "Texte · 2025",
+    "type": "string"
+   },
+   {
+    "name": "t143",
+    "label": "Texte · Loznica, Serbie · 7e Mondiaux WCBO",
+    "type": "string"
+   },
+   {
+    "name": "t144",
+    "label": "Texte · 3 titres mondiaux",
+    "type": "string"
+   },
+   {
+    "name": "t145",
+    "label": "Titre · L'explosion collective : Hommes, Femmes et Mas…",
+    "type": "string"
+   },
+   {
+    "name": "t146",
+    "label": "Texte · À Loznica, le club franchit un cap symbolique…",
+    "type": "text"
+   },
+   {
+    "name": "t147",
+    "label": "Texte · Or : Jean-Yves Marty (-65 kg)",
+    "type": "string"
+   },
+   {
+    "name": "t148",
+    "label": "Texte · Or : Lucille Ballarini (-55 kg)",
+    "type": "string"
+   },
+   {
+    "name": "t149",
+    "label": "Texte · Or : Jean-Baptiste Landy (Masters -80 kg)",
+    "type": "string"
+   },
+   {
+    "name": "t150",
+    "label": "Texte · 2026",
+    "type": "string"
+   },
+   {
+    "name": "t151",
+    "label": "Texte · Istanbul, Turquie · 16–21 nov. · 8e Mondiaux W…",
+    "type": "string"
+   },
+   {
+    "name": "t152",
+    "label": "Texte · 4 titres · 9 médailles",
+    "type": "string"
+   },
+   {
+    "name": "t153",
+    "label": "Titre · L'apothéose d'Istanbul",
+    "type": "string"
+   },
+   {
+    "name": "t154",
+    "label": "Texte · Du 16 au 21 novembre 2026, Chessboxing Paris s…",
+    "type": "text"
+   },
+   {
+    "name": "t155",
+    "label": "Texte · Or : Lucille Ballarini (-55 kg)",
+    "type": "string"
+   },
+   {
+    "name": "t156",
+    "label": "Texte · Or : Camille Pionnier (-59 kg)",
+    "type": "string"
+   },
+   {
+    "name": "t157",
+    "label": "Texte · Or : Jean-Baptiste Landy (Masters -79 kg)",
+    "type": "string"
+   },
+   {
+    "name": "t158",
+    "label": "Texte · Or : Jérémy Marlin (Masters -92 kg)",
+    "type": "string"
+   }
+  ]
+ },
+ {
+  "name": "s06",
+  "label": "6. Le palmarès complet du club à Istanbul 2026",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t159",
+    "label": "Texte · Focus · 16 au 21 novembre 2026",
+    "type": "string"
+   },
+   {
+    "name": "t160",
+    "label": "Titre · Le palmarès complet du club à Istanbul 2026",
+    "type": "string"
+   },
+   {
+    "name": "t161",
+    "label": "Texte · Avec quarante adhérents entraînés dans le 9e a…",
+    "type": "text"
+   },
+   {
+    "name": "t162",
+    "label": "Texte · Chessboxing Paris rapporte 9 des 21 médailles…",
+    "type": "text"
+   },
+   {
+    "name": "t163",
+    "label": "Texte · 4 Or",
+    "type": "string"
+   },
+   {
+    "name": "t164",
+    "label": "Texte · 2 Argent",
+    "type": "string"
+   },
+   {
+    "name": "t165",
+    "label": "Texte · 3 Bronze",
+    "type": "string"
+   },
+   {
+    "name": "t166",
+    "label": "Tableau · Médaille",
+    "type": "string"
+   },
+   {
+    "name": "t167",
+    "label": "Tableau · Combattant(e)",
+    "type": "string"
+   },
+   {
+    "name": "t168",
+    "label": "Tableau · Catégorie",
+    "type": "string"
+   },
+   {
+    "name": "t169",
+    "label": "Tableau · Or",
+    "type": "text"
+   },
+   {
+    "name": "t170",
+    "label": "Tableau · Lucille Ballarini",
+    "type": "text"
+   },
+   {
+    "name": "t171",
+    "label": "Tableau · Femmes -55 kg",
+    "type": "string"
+   },
+   {
+    "name": "t172",
+    "label": "Tableau · Or",
+    "type": "text"
+   },
+   {
+    "name": "t173",
+    "label": "Tableau · Camille Pionnier",
+    "type": "text"
+   },
+   {
+    "name": "t174",
+    "label": "Tableau · Femmes -59 kg",
+    "type": "string"
+   },
+   {
+    "name": "t175",
+    "label": "Tableau · Or",
+    "type": "text"
+   },
+   {
+    "name": "t176",
+    "label": "Tableau · Jean-Baptiste Landy",
+    "type": "text"
+   },
+   {
+    "name": "t177",
+    "label": "Tableau · Masters -79 kg",
+    "type": "string"
+   },
+   {
+    "name": "t178",
+    "label": "Tableau · Or",
+    "type": "text"
+   },
+   {
+    "name": "t179",
+    "label": "Tableau · Jérémy Marlin",
+    "type": "text"
+   },
+   {
+    "name": "t180",
+    "label": "Tableau · Masters -92 kg",
+    "type": "string"
+   },
+   {
+    "name": "t181",
+    "label": "Tableau · Argent",
+    "type": "text"
+   },
+   {
+    "name": "t182",
+    "label": "Tableau · Valentin Marcel",
+    "type": "text"
+   },
+   {
+    "name": "t183",
+    "label": "Tableau · Hommes -85 kg",
+    "type": "string"
+   },
+   {
+    "name": "t184",
+    "label": "Tableau · Argent",
+    "type": "text"
+   },
+   {
+    "name": "t185",
+    "label": "Tableau · Timothé Arby",
+    "type": "text"
+   },
+   {
+    "name": "t186",
+    "label": "Tableau · Masters -79 kg",
+    "type": "string"
+   },
+   {
+    "name": "t187",
+    "label": "Tableau · Bronze",
+    "type": "text"
+   },
+   {
+    "name": "t188",
+    "label": "Tableau · François Fugagnoli",
+    "type": "text"
+   },
+   {
+    "name": "t189",
+    "label": "Tableau · Hommes -61 kg",
+    "type": "string"
+   },
+   {
+    "name": "t190",
+    "label": "Tableau · Bronze",
+    "type": "text"
+   },
+   {
+    "name": "t191",
+    "label": "Tableau · Alexandre Johann",
+    "type": "text"
+   },
+   {
+    "name": "t192",
+    "label": "Tableau · Masters -79 kg",
+    "type": "string"
+   },
+   {
+    "name": "t193",
+    "label": "Tableau · Bronze",
+    "type": "text"
+   },
+   {
+    "name": "t194",
+    "label": "Tableau · Jérôme Dargent",
+    "type": "text"
+   },
+   {
+    "name": "t195",
+    "label": "Tableau · Masters -85 kg",
+    "type": "string"
+   },
+   {
+    "name": "t196",
+    "label": "Texte · Un triplé 100 % Chessboxing Paris en Masters -…",
+    "type": "text"
+   },
+   {
+    "name": "t197",
+    "label": "Titre · Istanbul 2026 en images",
+    "type": "string"
+   },
+   {
+    "name": "t198",
+    "label": "Texte · Cliquez sur une photo pour l'ouvrir en plein é…",
+    "type": "string"
+   },
+   {
+    "name": "i008",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t199",
+    "label": "Légende · Istanbul 2026Trophées officiels des 8e Champio…",
+    "type": "text"
+   },
+   {
+    "name": "i009",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t200",
+    "label": "Légende · Lucille Ballarini · Or -55 kgSur la plus haute…",
+    "type": "text"
+   },
+   {
+    "name": "i010",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t201",
+    "label": "Légende · Camille Pionnier · Or -59 kgÀ l'offensive dans…",
+    "type": "text"
+   },
+   {
+    "name": "i011",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t202",
+    "label": "Légende · Jean-Baptiste Landy · Or Masters -79 kgBras le…",
+    "type": "text"
+   },
+   {
+    "name": "i012",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t203",
+    "label": "Légende · Jérémy Marlin · Or Masters -92 kgVictoire en f…",
+    "type": "text"
+   },
+   {
+    "name": "i013",
+    "label": "Photo",
+    "type": "image"
+   },
+   {
+    "name": "t204",
+    "label": "Légende · Valentin Marcel · Gala -85 kgSous les couleurs…",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "name": "s07",
+  "label": "7. Ce que représente un titre mondial",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t205",
+    "label": "Texte · Paroles de champions",
+    "type": "string"
+   },
+   {
+    "name": "t206",
+    "label": "Titre · Ce que représente un titre mondial",
+    "type": "string"
+   },
+   {
+    "name": "t207",
+    "label": "Texte · En sept ans, Chessboxing Paris n'avait jamais…",
+    "type": "text"
+   },
+   {
+    "name": "t208",
+    "label": "Texte · Valentin Marcel",
+    "type": "string"
+   },
+   {
+    "name": "t209",
+    "label": "Texte · Président de Chessboxing Paris · Triple champi…",
+    "type": "string"
+   },
+   {
+    "name": "t210",
+    "label": "Texte · Ce sport m'apporte davantage de confiance en m…",
+    "type": "text"
+   },
+   {
+    "name": "t211",
+    "label": "Texte · Lucille Ballarini",
+    "type": "string"
+   },
+   {
+    "name": "t212",
+    "label": "Texte · Double championne du monde -55 kg (2025 & 2026)",
+    "type": "string"
+   }
+  ]
+ },
+ {
+  "name": "s08",
+  "label": "8. Comment se forgent les champions du gymnase Bu…",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t213",
+    "label": "Texte · Les coulisses de la performance",
+    "type": "string"
+   },
+   {
+    "name": "t214",
+    "label": "Titre · Comment se forgent les champions du gymnase Bu…",
+    "type": "string"
+   },
+   {
+    "name": "t215",
+    "label": "Texte · Derrière ces onze titres mondiaux, il n'y a au…",
+    "type": "text"
+   },
+   {
+    "name": "t216",
+    "label": "Titre · Gymnase Buffault (Paris 9e)",
+    "type": "string"
+   },
+   {
+    "name": "t217",
+    "label": "Texte · Chaque samedi de 18 h à 20 h, les 40 adhérents…",
+    "type": "text"
+   },
+   {
+    "name": "t218",
+    "label": "Titre · Club d'échecs Palamède",
+    "type": "string"
+   },
+   {
+    "name": "t219",
+    "label": "Texte · Partenaire échiquéen de Chessboxing Paris, le…",
+    "type": "text"
+   },
+   {
+    "name": "t220",
+    "label": "Titre · Racing Club de France",
+    "type": "string"
+   },
+   {
+    "name": "t221",
+    "label": "Texte · Grâce au partenariat avec la section boxe angl…",
+    "type": "text"
+   },
+   {
+    "name": "t222",
+    "label": "Texte · Le chessboxing en bref",
+    "type": "string"
+   },
+   {
+    "name": "t223",
+    "label": "Texte · Le chessboxing alterne rounds d'échecs en part…",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "name": "s09",
+  "label": "9. Prêt à écrire la suite au gymnase Buffault ?",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t224",
+    "label": "Texte · Rejoindre le club",
+    "type": "string"
+   },
+   {
+    "name": "t225",
+    "label": "Titre · Prêt à écrire la suite au gymnase Buffault ?",
+    "type": "string"
+   },
+   {
+    "name": "t226",
+    "label": "Texte · Que vous veniez de la boxe, des échecs ou que…",
+    "type": "text"
+   },
+   {
+    "name": "t227",
+    "label": "Texte · Chessboxing Paris · Gymnase Buffault (Paris 9e…",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "name": "s10",
+  "label": "10. Section",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t228",
+    "label": "Bouton · ×",
+    "type": "string"
+   }
+  ]
+ }
+]
