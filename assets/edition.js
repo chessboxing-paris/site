@@ -1,0 +1,75 @@
+/* Mode édition : ouvrir ?edition sur n'importe quelle page du site (et ?edition=0 pour quitter).
+   Un clic sur un texte ou une photo ouvre le bon formulaire dans Pages CMS et indique la section et le champ. */
+(function () {
+  var CMS = "https://app.pagescms.org/github/chessboxing-paris/site/main/";
+  var q = location.search, on = false;
+  try {
+    if (/[?&]edition=0/.test(q)) localStorage.removeItem("cbx-edition");
+    else if (/[?&]edition/.test(q)) localStorage.setItem("cbx-edition", "1");
+    on = localStorage.getItem("cbx-edition") === "1";
+  } catch (e) { on = /[?&]edition(?!=0)/.test(q); }
+  if (!on) return;
+
+  var meta = document.querySelector('meta[name="cms"]');
+  var cible = meta ? meta.getAttribute("content") : null;
+  var carte = {};
+  if (meta && meta.dataset.carte) {
+    fetch(meta.dataset.carte).then(function (r) { return r.json(); }).then(function (d) { carte = d; }).catch(function () {});
+  }
+
+  // Repères <!--c:t001--> -> attribut data-cms sur l'élément qui contient le texte
+  var w = document.createTreeWalker(document.body, NodeFilter.SHOW_COMMENT), n;
+  while ((n = w.nextNode())) {
+    var m = /^c:(t[0-9]+)$/.exec(n.data);
+    if (m && n.parentElement && !n.parentElement.hasAttribute("data-cms")) n.parentElement.setAttribute("data-cms", m[1]);
+  }
+
+  var css = document.createElement("style");
+  css.textContent =
+    "[data-cms]{cursor:pointer}" +
+    "img[data-cms]{pointer-events:auto}[data-cms]:hover{outline:2px dashed #F2B54F!important;outline-offset:3px}" +
+    "#cbx-ed{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;background:#0b0b0c;color:#fff;border:1px solid #F2B54F;border-radius:14px;" +
+    "padding:10px 14px;font:14px/1.4 Roboto,system-ui,sans-serif;display:flex;gap:12px;align-items:center;flex-wrap:wrap;box-shadow:0 6px 30px rgba(0,0,0,.4)}" +
+    "#cbx-ed b{color:#F2B54F}#cbx-ed span{flex:1;min-width:200px}" +
+    "#cbx-ed a{color:#0b0b0c;background:#F2B54F;border-radius:40px;padding:6px 14px;text-decoration:none;font-weight:700;white-space:nowrap}" +
+    "#cbx-ed a.q{background:transparent;color:#fff;border:1px solid #555}";
+  document.head.appendChild(css);
+
+  var bar = document.createElement("div");
+  bar.id = "cbx-ed";
+  var defaut = cible ? "<b>Mode édition</b> · cliquez sur un texte ou une photo." : "<b>Mode édition</b> · cette page n'est pas modifiable dans Pages CMS.";
+  bar.innerHTML = "<span>" + defaut + "</span>" +
+    (cible ? '<a href="' + CMS + cible + '" target="pagescms" rel="noopener">Ouvrir cette page</a>' : "") +
+    '<a class="q" href="?edition=0">Quitter</a>';
+  document.body.appendChild(bar);
+  var msg = bar.querySelector("span");
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+  // Réutilise l'onglet Pages CMS : on ne le recharge que s'il montre une autre page (évite de perdre une saisie)
+  function ouvrir() {
+    var url = CMS + cible, w = window.open("", "pagescms"), vierge = false, dernier = null;
+    if (!w) { location.href = url; return; }
+    try { vierge = w.location.href === "about:blank"; } catch (e) { vierge = false; }
+    try { dernier = sessionStorage.getItem("cbx-cms"); } catch (e) {}
+    if (vierge || dernier !== url) w.location = url;
+    try { sessionStorage.setItem("cbx-cms", url); } catch (e) {}
+    w.focus();
+  }
+
+  document.addEventListener("click", function (ev) {
+    if (!cible || bar.contains(ev.target)) return;
+    var el = ev.target.closest && ev.target.closest("[data-cms]");
+    if (!el && document.elementsFromPoint) {  // photo recouverte par un calque (ex. bandeau avec texte par-dessus)
+      el = document.elementsFromPoint(ev.clientX, ev.clientY).filter(function (x) { return x.tagName === "IMG" && x.hasAttribute("data-cms"); })[0];
+    }
+    if (!el) return;
+    ev.preventDefault();
+    ev.stopPropagation();
+    var c = carte[el.getAttribute("data-cms")];
+    msg.innerHTML = c
+      ? "Dans Pages CMS, ouvrez <b>" + esc(c[0]) + "</b>" + (c[1] ? ", champ <b>" + esc(c[1]) + "</b>" : "") + "."
+      : defaut;
+    ouvrir();
+  }, true);
+})();
