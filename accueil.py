@@ -34,7 +34,7 @@ def btn(b, cls="s-btn"):
 def render(d):
     h, i, s, c, es, f = d["hero"], d["infos"], d["services"], d["champions"], d["essor"], d["formules"]
     out = []
-    out.append(f'''<section class="s-hero">
+    out.append(f'''<section data-cms="hero" class="s-hero">
   <img src="{img(h["image"])}" alt="{e(h["image_alt"])}" fetchpriority="high">
   <div class="s-wrap s-txt">
     <div class="s-kick">{e(h["accroche"])}</div>
@@ -45,22 +45,22 @@ def render(d):
 </section>''')
     pts = "".join(f"<li>{e(p)}</li>" for p in i["points"])
     bts = "".join(btn(b, "s-btn" if k == 0 else "s-btn s-ghost") for k, b in enumerate(i.get("boutons", [])))
-    out.append(f'<section class="s-infos"><div class="s-wrap"><h2>{e(i["titre"])}</h2><ul>{pts}</ul><div class="s-btns">{bts}</div></div></section>')
-    out.append(f'<section class="s-texte"><div class="s-wrap s-col"><h2>{e(d["presentation"]["titre"])}</h2>{rich(d["presentation"]["texte"])}</div></section>')
+    out.append(f'<section data-cms="infos" class="s-infos"><div class="s-wrap"><h2>{e(i["titre"])}</h2><ul>{pts}</ul><div class="s-btns">{bts}</div></div></section>')
+    out.append(f'<section data-cms="presentation" class="s-texte"><div class="s-wrap s-col"><h2>{e(d["presentation"]["titre"])}</h2>{rich(d["presentation"]["texte"])}</div></section>')
     p = d["planning"]
     if p.get("image"):
-        out.append(f'<section class="s-planning"><div class="s-wrap"><img src="{img(p["image"])}" alt="{e(p["image_alt"])}" loading="lazy"></div></section>')
-    out.append(f'<section class="s-texte s-noir"><div class="s-wrap s-col"><h2>{e(d["histoire"]["titre"])}</h2>{rich(d["histoire"]["texte"])}</div></section>')
+        out.append(f'<section data-cms="planning" class="s-planning"><div class="s-wrap"><img src="{img(p["image"])}" alt="{e(p["image_alt"])}" loading="lazy"></div></section>')
+    out.append(f'<section data-cms="histoire" class="s-texte s-noir"><div class="s-wrap s-col"><h2>{e(d["histoire"]["titre"])}</h2>{rich(d["histoire"]["texte"])}</div></section>')
     cards = "".join(
         f'<article><img src="{img(k["image"])}" alt="{e(k["image_alt"])}" loading="lazy"><h3>{e(k["titre"])}</h3><p>{e(k["texte"])}</p>'
         + (f'<p class="s-credit">{e(k["credit"])}</p>' if k.get("credit") else "") + "</article>" for k in s["cartes"])
-    out.append(f'<section class="s-services"><div class="s-wrap"><h2>{e(s["titre"])}</h2><p class="s-intro">{e(s["intro"])}</p><div class="s-cards">{cards}</div></div></section>')
+    out.append(f'<section data-cms="services" class="s-services"><div class="s-wrap"><h2>{e(s["titre"])}</h2><p class="s-intro">{e(s["intro"])}</p><div class="s-cards">{cards}</div></div></section>')
     photos = "".join(f'<img src="{img(ph["image"])}" alt="{e(ph["image_alt"])}" loading="lazy">' for ph in c["photos"])
-    out.append(f'<section class="s-texte"><div class="s-wrap s-col"><h2>{e(c["titre"])}</h2>{rich(c["texte"])}</div><div class="s-galerie" tabindex="0" aria-label="Photos du club">{photos}</div></section>')
+    out.append(f'<section data-cms="champions" class="s-texte"><div class="s-wrap s-col"><h2>{e(c["titre"])}</h2>{rich(c["texte"])}</div><div class="s-galerie" tabindex="0" aria-label="Photos du club">{photos}</div></section>')
     avis = "".join(f'<blockquote><p>{e(a["texte"])}</p><cite>{e(a["auteur"])}</cite></blockquote>' for a in d["avis"])
-    out.append(f'<section class="s-avis"><div class="s-wrap">{avis}</div></section>')
+    out.append(f'<section data-cms="avis" class="s-avis"><div class="s-wrap">{avis}</div></section>')
     ebts = "".join(btn(b, "s-btn" if k == 0 else "s-btn s-ghost") for k, b in enumerate(es.get("boutons", [])))
-    out.append(f'<section class="s-duo"><div class="s-wrap"><img src="{img(es["image"])}" alt="{e(es["image_alt"])}" loading="lazy"><div><h2>{e(es["titre"])}</h2>{rich(es["texte"])}<div class="s-btns">{ebts}</div></div></div></section>')
+    out.append(f'<section data-cms="essor" class="s-duo"><div class="s-wrap"><img src="{img(es["image"])}" alt="{e(es["image_alt"])}" loading="lazy"><div><h2>{e(es["titre"])}</h2>{rich(es["texte"])}<div class="s-btns">{ebts}</div></div></div></section>')
     arts = []
     for fo in f["liste"]:
         top = fo.get("mise_en_avant")
@@ -69,14 +69,14 @@ def render(d):
                     + f'<h3>{e(fo["nom"])}</h3><div class="s-p">{e(fo["prix"])}<span>{e(fo["duree"])}</span></div>'
                     + (f'<p>{e(fo["texte"])}</p>' if fo.get("texte") else "") + f'<ul>{li}</ul>'
                     + f'<a class="s-btn{"" if top else " s-ghost"}" href="{link(fo["lien"])}"{ext(fo["lien"])}>+ d\'infos</a></article>')
-    out.append(f'<section class="s-tarifs" id="formules"><span id="68498da60573f056cf4cf4cf"></span><div class="s-wrap"><h2>{e(f["titre"])}</h2><p class="s-intro">{e(f["intro"])}</p><div class="s-prix">{"".join(arts)}</div></div></section>')
+    out.append(f'<section data-cms="formules" class="s-tarifs" id="formules"><span id="68498da60573f056cf4cf4cf"></span><div class="s-wrap"><h2>{e(f["titre"])}</h2><p class="s-intro">{e(f["intro"])}</p><div class="s-prix">{"".join(arts)}</div></div></section>')
     qs = "".join(f'<details><summary>{e(q["question"])}</summary>{rich(q["reponse"])}</details>' for q in d["faq"]["questions"])
-    out.append(f'<section class="s-faq"><div class="s-wrap s-col"><h2>{e(d["faq"]["titre"])}</h2>{qs}</div></section>')
+    out.append(f'<section data-cms="faq" class="s-faq"><div class="s-wrap s-col"><h2>{e(d["faq"]["titre"])}</h2>{qs}</div></section>')
     ct = d["cta"]
-    out.append(f'<section class="s-cta"><div class="s-wrap"><h2>{e(ct["titre"])}</h2><p>{e(ct["texte"])}</p><a class="s-btn" href="{link(ct["lien"])}"{ext(ct["lien"])}>{e(ct["bouton"])}</a></div></section>')
+    out.append(f'<section data-cms="cta" class="s-cta"><div class="s-wrap"><h2>{e(ct["titre"])}</h2><p>{e(ct["texte"])}</p><a class="s-btn" href="{link(ct["lien"])}"{ext(ct["lien"])}>{e(ct["bouton"])}</a></div></section>')
     bo = d["boutique"]
-    out.append(f'<section class="s-duo"><div class="s-wrap"><img src="{img(bo["image"])}" alt="{e(bo["image_alt"])}" loading="lazy"><div><h2>{e(bo["titre"])}</h2>{rich(bo["texte"])}<a class="s-btn" href="{link(bo["lien"])}"{ext(bo["lien"])}>{e(bo["bouton"])}</a></div></div></section>')
-    out.append(f'''<section class="s-contact" id="contact">
+    out.append(f'<section data-cms="boutique" class="s-duo"><div class="s-wrap"><img src="{img(bo["image"])}" alt="{e(bo["image_alt"])}" loading="lazy"><div><h2>{e(bo["titre"])}</h2>{rich(bo["texte"])}<a class="s-btn" href="{link(bo["lien"])}"{ext(bo["lien"])}>{e(bo["bouton"])}</a></div></div></section>')
+    out.append(f'''<section data-cms="contact" class="s-contact" id="contact">
   <div class="s-wrap s-col">
     <h2>{e(d["contact"]["titre"])}</h2>
     <form action="https://formsubmit.co/contact@chessboxingparis.com" method="POST">

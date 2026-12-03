@@ -39,7 +39,7 @@ for f in sorted((ROOT / "content" / "nouvelles-pages").glob("*.json")):
         continue
     rub = {"Vie du club": ("vie-du-club/", VIE), "Compétitions": ("competitions/", COMP)}.get(d.get("menu"), ("", None))
     path = rub[0] + slug(d.get("adresse") or d["titre"])
-    NOUVELLES.append((path, d))
+    NOUVELLES.append((path, d, f.relative_to(ROOT).as_posix()))
     if rub[1] is not None and not any(h == path for h, _ in rub[1]):
         rub[1].append((path, d["titre"]))
 
@@ -91,7 +91,7 @@ document.querySelectorAll('.s-top nav a').forEach(function(a){{a.addEventListene
 SITEMAP = []
 
 
-def page(path, title, desc, body, css="", keywords="", jsonld=None, index=False, own=True):
+def page(path, title, desc, body, css="", keywords="", jsonld=None, index=False, own=True, cms=None):
     """path = URL sans slash initial ('' = accueil). index=True -> path/index.html (URL path/)."""
     depth = path.count("/") + (1 if index else 0)
     p = "../" * depth
@@ -102,6 +102,9 @@ def page(path, title, desc, body, css="", keywords="", jsonld=None, index=False,
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>\n' if jsonld else ""
     kw = f'<meta name="keywords" content="{keywords}">\n' if keywords else ""
     extra = f'<link rel="stylesheet" href="{p}assets/{css}">\n' if css else ""
+    if cms:  # cms = (adresse dans Pages CMS, fichier de correspondance des champs ou None)
+        extra += f'<meta name="cms" content="{cms[0]}" data-carte="{p + "assets/cms/" + cms[1] + ".json" if cms[1] else ""}">\n'
+    extra += f'<script src="{p}assets/edition.js" defer></script>\n'
     html = f'''<!doctype html>
 <html lang="fr">
 <head>
@@ -140,16 +143,34 @@ def page(path, title, desc, body, css="", keywords="", jsonld=None, index=False,
     print("écrit", out.relative_to(ROOT))
 
 
+CMS_FICHIERS = {"vie-du-club-nos-salles": "nos-salles", "vie-du-club-nos-champions": "nos-champions",
+                "competitions-comp-titions-de-chessboxing": "competitions-de-chessboxing", "competitions-regles": "regles",
+                "competitions-calendrier": "calendrier", "competitions-database": "database", "competitions-wcbo-2026": "wcbo-2026"}
+
+
+def ecrire_carte(stem, carte):
+    d = ROOT / "assets" / "cms"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{stem}.json").write_text(json.dumps(carte, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def textes(name):
     """Modèle src/pages/X.html + textes content/pages/X.json (modifiables dans Pages CMS)."""
     tpl = (SRC / "pages" / name).read_text(encoding="utf-8")
     data = json.loads((ROOT / "content" / "pages" / name.replace(".html", ".json")).read_text(encoding="utf-8"))
     vals = {k: v for sec in data.values() for k, v in sec.items()}
 
+    # Mode édition : repères invisibles pour retrouver chaque champ dans Pages CMS (assets/edition.js)
+    stem = name.replace(".html", "")
+    champs = json.loads((ROOT / "outils" / "champs" / f"{stem}.json").read_text(encoding="utf-8"))
+    carte = {c["name"]: [sec["label"], c["label"]] for sec in champs for c in sec["fields"]}
+    ecrire_carte(stem, carte)
+
     def val(m):
         v = vals.get(m.group(1)) or ""
-        return re.sub(r'&(?![A-Za-z]+;|#[0-9]+;|#x[0-9a-fA-F]+;)', '&amp;', v)
+        return f"<!--c:{m.group(1)}-->" + re.sub(r'&(?![A-Za-z]+;|#[0-9]+;|#x[0-9a-fA-F]+;)', '&amp;', v)
     out = re.sub(r'\{\{T:(t[0-9]+)\}\}', val, tpl)
+    out = re.sub(r'src="\{\{I:(i[0-9]+)\}\}"', lambda m: f'data-cms="{m.group(1)}" src="{{{{P}}}}' + (vals.get(m.group(1)) or "").lstrip("/") + '"', out)
     out = re.sub(r'\{\{I:(i[0-9]+)\}\}', lambda m: "{{P}}" + (vals.get(m.group(1)) or "").lstrip("/"), out)
     return embed(name, out)
 
@@ -202,18 +223,25 @@ insta = ('<section><div class="s-wrap"><div class="s-kick">Instagram</div>'
              for c in INSTA) + '</div></div></section>\n<script async src="https://www.instagram.com/embed.js"></script>')
 
 # --- Pages ---
+try:
+    import yaml  # facultatif : libellés des blocs de l'accueil pour le mode édition
+    _acc = yaml.safe_load((ROOT / ".pages.yml").read_text(encoding="utf-8"))["content"][0]["fields"]
+    ecrire_carte("accueil", {f["name"]: [f.get("label", f["name"]), ""] for f in _acc})
+except Exception:
+    pass
+
 page("", "Chessboxing Paris",
      "Rejoignez le Chessboxing Paris, un club en plein essor qui rassemble vos passions : les échecs, la boxe, et ce sport unique et inédit qui combine les deux. Découvrez le chessboxing, sport inventé par Enki Bilal en 1992.",
-     accueil.render(json.loads((ROOT / "content" / "accueil.json").read_text(encoding="utf-8"))), css="accueil.css", keywords=KEYWORDS, jsonld=ORG)
+     accueil.render(json.loads((ROOT / "content" / "accueil.json").read_text(encoding="utf-8"))), css="accueil.css", keywords=KEYWORDS, jsonld=ORG, cms=("file/accueil", "accueil"))
 
 page("vie-du-club", "Vie du club · Chessboxing Paris", "Salles, champions et actualités du club Chessboxing Paris.",
      hub("Vie du club", VIE), css="accueil.css", index=True)
 page("vie-du-club/nos-salles", "Nos salles · Chessboxing Paris",
      "Où s'entraîner au chessboxing à Paris : le centre sportif Buffault (Paris 9e) le samedi et La Camilienne (Paris 12e) le dimanche matin.",
-     textes("vie-du-club-nos-salles.html"), keywords=KEYWORDS, own=False)
+     textes("vie-du-club-nos-salles.html"), keywords=KEYWORDS, own=False, cms=("file/" + CMS_FICHIERS["vie-du-club-nos-salles"], "vie-du-club-nos-salles"))
 page("vie-du-club/nos-champions", "Nos champions du monde · Chessboxing Paris",
      "Depuis 2022, Chessboxing Paris a formé plusieurs championnes et champions du monde de chessboxing WCBO. Retour en images sur leurs titres.",
-     textes("vie-du-club-nos-champions.html"), keywords=KEYWORDS, own=False)
+     textes("vie-du-club-nos-champions.html"), keywords=KEYWORDS, own=False, cms=("file/" + CMS_FICHIERS["vie-du-club-nos-champions"], "vie-du-club-nos-champions"))
 page("vie-du-club/ig-chessboxingparis", "Notre Instagram · Chessboxing Paris",
      "Suivez la vie du club Chessboxing Paris sur Instagram : entraînements, combats et coulisses.", insta, css="accueil.css")
 
@@ -221,32 +249,33 @@ page("competitions", "Compétitions · Chessboxing Paris", "Compétitions, règl
      hub("Compétitions", COMP), css="accueil.css", index=True)
 page("competitions/comp-titions-de-chessboxing", "Les compétitions de chessboxing · Chessboxing Paris",
      "Galas, interclubs, Intellectual Fight Club, championnats du monde : le parcours des combattants de Chessboxing Paris en compétition.",
-     textes("competitions-comp-titions-de-chessboxing.html"), keywords=KEYWORDS, own=False)
+     textes("competitions-comp-titions-de-chessboxing.html"), keywords=KEYWORDS, own=False, cms=("file/" + CMS_FICHIERS["competitions-comp-titions-de-chessboxing"], "competitions-comp-titions-de-chessboxing"))
 page("competitions/regles", "Règles du chessboxing · Chessboxing Paris",
      "Les règles du chessboxing : rounds d'échecs et de boxe, temps de jeu, catégories, comptes et avertissements.",
-     textes("competitions-regles.html"), keywords=KEYWORDS, own=False)
+     textes("competitions-regles.html"), keywords=KEYWORDS, own=False, cms=("file/" + CMS_FICHIERS["competitions-regles"], "competitions-regles"))
 page("competitions/calendrier", "Calendrier des compétitions 2026-2027 · Chessboxing Paris",
      "Le calendrier 2026-2027 des compétitions de chessboxing : galas, interclubs, Intellectual Fight Club et championnats.",
-     textes("competitions-calendrier.html"), keywords=KEYWORDS, own=False)
+     textes("competitions-calendrier.html"), keywords=KEYWORDS, own=False, cms=("file/" + CMS_FICHIERS["competitions-calendrier"], "competitions-calendrier"))
 page("competitions/database", "Base de données des combattants · Chessboxing Paris",
      "Les combattants de Chessboxing Paris et leurs résultats en compétition de chessboxing.",
-     textes("competitions-database.html"), keywords=KEYWORDS, own=False)
+     textes("competitions-database.html"), keywords=KEYWORDS, own=False, cms=("file/" + CMS_FICHIERS["competitions-database"], "competitions-database"))
 page("competitions/wcbo-2026", "Championnats du monde WCBO 2026 · Chessboxing Paris",
      "Championnats du monde de chessboxing WCBO 2026 à Istanbul : tableaux et résultats.",
-     textes("competitions-wcbo-2026.html"), keywords=KEYWORDS, own=False)
+     textes("competitions-wcbo-2026.html"), keywords=KEYWORDS, own=False, cms=("file/" + CMS_FICHIERS["competitions-wcbo-2026"], "competitions-wcbo-2026"))
 
 GEN = ROOT / "outils" / "pages-generees.txt"
 avant = set(GEN.read_text().split()) if GEN.exists() else set()
 faites = []
-for path, d in NOUVELLES:
+for path, d, fichier in NOUVELLES:
     if (ROOT / (path + ".html")).exists() and path + ".html" not in avant:
         print("ignorée (adresse déjà prise) :", path)
         continue
     photo = f'<img src="{accueil.img(d["photo"])}" alt="" style="width:100%;border-radius:14px;margin:0 0 30px">' if d.get("photo") else ""
     contenu = re.sub(r'(src|href)="/?(img/)', r'\1="{{P}}\2', accueil.rich(d.get("contenu") or ""))
-    corps = (f'<section class="s-texte s-libre"><div class="s-wrap s-col"><div class="s-kick">{accueil.e(d.get("menu") if d.get("menu") in ("Vie du club", "Compétitions") else "Chessboxing Paris")}</div>'
+    corps = (f'<section class="s-texte s-libre" data-cms="page"><div class="s-wrap s-col"><div class="s-kick">{accueil.e(d.get("menu") if d.get("menu") in ("Vie du club", "Compétitions") else "Chessboxing Paris")}</div>'
              f'<h1 style="font-size:clamp(44px,7vw,84px);margin:10px 0 26px">{accueil.e(d["titre"])}</h1>{photo}{contenu}</div></section>')
-    page(path, d["titre"] + " · Chessboxing Paris", accueil.e(d.get("description") or d["titre"]), corps, css="accueil.css", keywords=KEYWORDS)
+    page(path, d["titre"] + " · Chessboxing Paris", accueil.e(d.get("description") or d["titre"]), corps, css="accueil.css", keywords=KEYWORDS,
+         cms=("collection/nouvelles-pages/entry/" + fichier, None))
     faites.append(path + ".html")
 for vieille in avant - set(faites):
     (ROOT / vieille).unlink(missing_ok=True)
@@ -255,7 +284,7 @@ GEN.write_text("".join(x + "\n" for x in sorted(faites)))
 
 page("mentions-legales-2", "Mentions légales · Chessboxing Paris",
      "Mentions légales du site de l'association CHESSBOXING PARIS.",
-     (SRC / "mentions-legales.html").read_text(encoding="utf-8"), css="accueil.css")
+     (SRC / "mentions-legales.html").read_text(encoding="utf-8"), css="accueil.css", cms=("file/mentions", None))
 
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 sm += [f"  <url><loc>{u}</loc></url>" for u in SITEMAP]

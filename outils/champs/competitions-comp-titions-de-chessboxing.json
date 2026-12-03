@@ -6,7 +6,7 @@
   "fields": [
    {
     "name": "i001",
-    "label": "Photo",
+    "label": "Photo · &Eacute;change de coups en finale des Championnats…",
     "type": "image"
    },
    {
@@ -240,7 +240,7 @@
    },
    {
     "name": "i002",
-    "label": "Photo",
+    "label": "Photo · &Eacute;chiquier pendant un round d&rsquo;&eacute;…",
     "type": "image"
    },
    {
@@ -250,7 +250,7 @@
    },
    {
     "name": "i003",
-    "label": "Photo",
+    "label": "Photo · &Eacute;change de coups sur le ring",
     "type": "image"
    },
    {
@@ -909,7 +909,7 @@
    },
    {
     "name": "i004",
-    "label": "Photo",
+    "label": "Photo · Le ring bleu des 8&egrave;mes Championnats du Mond…",
     "type": "image"
    },
    {
@@ -959,22 +959,22 @@
    },
    {
     "name": "i005",
-    "label": "Photo",
+    "label": "Photo · Valentin &amp; C&eacute;dric",
     "type": "image"
    },
    {
     "name": "i006",
-    "label": "Photo",
+    "label": "Photo · Malick &amp; Damien",
     "type": "image"
    },
    {
     "name": "i007",
-    "label": "Photo",
+    "label": "Photo · Matt&eacute;o &amp; Elyes",
     "type": "image"
    },
    {
     "name": "i008",
-    "label": "Photo",
+    "label": "Photo · Damien &amp; S&eacute;bastien",
     "type": "image"
    },
    {
@@ -1204,7 +1204,7 @@
    },
    {
     "name": "i009",
-    "label": "Photo",
+    "label": "Photo · Les combattants parisiens et lillois r&eacute;unis…",
     "type": "image"
    },
    {
@@ -1249,7 +1249,7 @@
    },
    {
     "name": "i010",
-    "label": "Photo",
+    "label": "Photo · Combat sur le ring du Mel Ring &agrave; Lille, l&r…",
     "type": "image"
    },
    {
@@ -1384,7 +1384,7 @@
    },
    {
     "name": "i011",
-    "label": "Photo",
+    "label": "Photo · &Eacute;change de coups au gala international de N…",
     "type": "image"
    },
    {
@@ -1474,7 +1474,7 @@
    },
    {
     "name": "i012",
-    "label": "Photo",
+    "label": "Photo · Face-&agrave;-face &agrave; l&rsquo;&eacute;chiqui…",
     "type": "image"
    },
    {
@@ -1514,7 +1514,7 @@
    },
    {
     "name": "i013",
-    "label": "Photo",
+    "label": "Photo · D&eacute;cision sur le ring bleu lors de l&rsquo;i…",
     "type": "image"
    },
    {
@@ -1649,7 +1649,7 @@
    },
    {
     "name": "i014",
-    "label": "Photo",
+    "label": "Photo · Valentin Marcel face &agrave; Karl Strugnell sur l…",
     "type": "image"
    },
    {
@@ -1984,7 +1984,7 @@
    },
    {
     "name": "i015",
-    "label": "Photo",
+    "label": "Photo · L&rsquo;&eacute;chiquier et la pendule sur le ring…",
     "type": "image"
    },
    {
@@ -2029,7 +2029,7 @@
    },
    {
     "name": "i016",
-    "label": "Photo",
+    "label": "Photo · Mise en place de l&rsquo;&eacute;chiquier au centr…",
     "type": "image"
    },
    {
@@ -2119,7 +2119,7 @@
    },
    {
     "name": "i017",
-    "label": "Photo",
+    "label": "Photo · Vue large de la salle comble et du ring du Cabaret…",
     "type": "image"
    },
    {
@@ -2304,7 +2304,7 @@
    },
    {
     "name": "i018",
-    "label": "Photo",
+    "label": "Photo · Vue en plong&eacute;e du ring illumin&eacute; au C…",
     "type": "image"
    },
    {
@@ -2359,7 +2359,7 @@
    },
    {
     "name": "i019",
-    "label": "Photo",
+    "label": "Photo · Mondiaux Istanbul",
     "type": "image"
    },
    {
@@ -2374,7 +2374,7 @@
    },
    {
     "name": "i020",
-    "label": "Photo",
+    "label": "Photo · D&eacute;tection Lyon",
     "type": "image"
    },
    {
@@ -2389,7 +2389,7 @@
    },
    {
     "name": "i021",
-    "label": "Photo",
+    "label": "Photo · Interclub Paris &times; Lille",
     "type": "image"
    },
    {
@@ -2404,7 +2404,7 @@
    },
    {
     "name": "i022",
-    "label": "Photo",
+    "label": "Photo · Interclub Lille (Mel Ring)",
     "type": "image"
    },
    {
@@ -2419,7 +2419,7 @@
    },
    {
     "name": "i023",
-    "label": "Photo",
+    "label": "Photo · Gala Nancy",
     "type": "image"
    },
    {
@@ -2434,7 +2434,7 @@
    },
    {
     "name": "i024",
-    "label": "Photo",
+    "label": "Photo · Interclub Lille D&eacute;cathlon",
     "type": "image"
    },
    {
@@ -2449,7 +2449,7 @@
    },
    {
     "name": "i025",
-    "label": "Photo",
+    "label": "Photo · Interclub Nantes",
     "type": "image"
    },
    {
@@ -2464,7 +2464,7 @@
    },
    {
     "name": "i026",
-    "label": "Photo",
+    "label": "Photo · IFC #6 &middot; L&rsquo;Olympia",
     "type": "image"
    },
    {
@@ -2479,7 +2479,7 @@
    },
    {
     "name": "i027",
-    "label": "Photo",
+    "label": "Photo · IFC #4 &middot; S&egrave;te",
     "type": "image"
    },
    {
@@ -2494,7 +2494,7 @@
    },
    {
     "name": "i028",
-    "label": "Photo",
+    "label": "Photo · IFC #3 &middot; Cabaret Sauvage",
     "type": "image"
    },
    {
@@ -2509,7 +2509,7 @@
    },
    {
     "name": "i029",
-    "label": "Photo",
+    "label": "Photo · IFC #2 &middot; Cabaret Sauvage",
     "type": "image"
    },
    {
@@ -2524,7 +2524,7 @@
    },
    {
     "name": "i030",
-    "label": "Photo",
+    "label": "Photo · IFC #1 &middot; Cabaret Sauvage",
     "type": "image"
    },
    {
@@ -3236,7 +3236,7 @@
    },
    {
     "name": "i032",
-    "label": "Photo",
+    "label": "Photo · Le ring des Championnats du Monde d&rsquo;Istanbul…",
     "type": "image"
    },
    {
@@ -3246,7 +3246,7 @@
    },
    {
     "name": "i033",
-    "label": "Photo",
+    "label": "Photo · Mialy Rozec et Camille Pionnier bras lev&eacute;s …",
     "type": "image"
    },
    {
@@ -3278,7 +3278,7 @@
    },
    {
     "name": "i034",
-    "label": "Photo",
+    "label": "Photo · Enki Bilal pose la couronne IFC sur la t&ecirc;te …",
     "type": "image"
    },
    {
@@ -3288,7 +3288,7 @@
    },
    {
     "name": "i035",
-    "label": "Photo",
+    "label": "Photo · La couronne officielle de l&rsquo;Intellectual Fig…",
     "type": "image"
    },
    {
@@ -3298,7 +3298,7 @@
    },
    {
     "name": "i036",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3323,7 +3323,7 @@
    },
    {
     "name": "i037",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3368,7 +3368,7 @@
    },
    {
     "name": "i038",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3413,7 +3413,7 @@
    },
    {
     "name": "i039",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3443,7 +3443,7 @@
    },
    {
     "name": "i040",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3518,7 +3518,7 @@
    },
    {
     "name": "i041",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3533,7 +3533,7 @@
    },
    {
     "name": "i042",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3548,7 +3548,7 @@
    },
    {
     "name": "i043",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3598,7 +3598,7 @@
    },
    {
     "name": "i044",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3628,7 +3628,7 @@
    },
    {
     "name": "i045",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3678,7 +3678,7 @@
    },
    {
     "name": "i046",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3708,7 +3708,7 @@
    },
    {
     "name": "i047",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3723,7 +3723,7 @@
    },
    {
     "name": "i048",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    },
    {
@@ -3748,7 +3748,7 @@
    },
    {
     "name": "i049",
-    "label": "Photo",
+    "label": "Photo · Chessboxing Paris",
     "type": "image"
    }
   ]
