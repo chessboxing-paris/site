@@ -193,6 +193,7 @@ content:
               - { name: titre, label: Titre, type: string }
               - { name: qui, label: "Qui (club, membres)", type: string }
               - { name: lien, label: Lien, type: string }
+              - { name: image, label: "Image (facultatif, automatique pour YouTube)", type: image }
       - name: pages-vie-du-club
         label: Autres pages (Vie du club)
         type: collection
