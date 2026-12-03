@@ -1,0 +1,38 @@
+name: Audit Lighthouse
+
+# Après chaque reconstruction du site, mesure la vitesse, l'accessibilité,
+# les bonnes pratiques et le SEO des pages principales (version mobile).
+# Les scores sont dans le résumé de l'exécution (onglet Actions) ; jamais bloquant.
+on:
+  workflow_run:
+    workflows: ["Construire le site"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - ".lighthouserc.json"
+      - ".github/workflows/lighthouse.yml"
+      - "outils/lighthouse_resume.js"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lighthouse
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Lancer Lighthouse
+        run: npx --yes @lhci/cli@0.15.1 autorun || true
+      - name: Résumer les scores
+        run: node outils/lighthouse_resume.js

@@ -1,0 +1,19 @@
+{
+  "ci": {
+    "collect": {
+      "staticDistDir": ".",
+      "numberOfRuns": 1,
+      "url": [
+        "http://localhost/index.html",
+        "http://localhost/vie-du-club/nos-salles.html",
+        "http://localhost/vie-du-club/nos-champions.html",
+        "http://localhost/vie-du-club/l-equipe.html",
+        "http://localhost/competitions/comp-titions-de-chessboxing.html",
+        "http://localhost/competitions/regles.html",
+        "http://localhost/competitions/calendrier.html",
+        "http://localhost/competitions/wcbo-2026.html"
+      ]
+    },
+    "upload": { "target": "temporary-public-storage" }
+  }
+}
