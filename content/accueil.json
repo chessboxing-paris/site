@@ -1,0 +1,243 @@
+{
+  "hero": {
+    "accroche": "Mens Sana in Corpore Sano",
+    "titre": "Bienvenue au Chessboxing Paris",
+    "texte": "Un esprit sain dans un corps sain.\nC'est la devise du premier club de France.",
+    "bouton": "Rejoignez-nous",
+    "image": "img/accueil/hero.jpg",
+    "image_alt": "Deux joueurs d'échecs en gants et bandes de boxe jouent une partie au temps pendant un entraînement de chessboxing."
+  },
+  "infos": {
+    "titre": "Informations importantes",
+    "points": [
+      "Les réductions abonnements mi-saison jan-juin 2027 arrivent bientôt.",
+      "Profitez de nos packs « Chauffe » pour découvrir le CHESSBOXING : 5 séances à tarif réduit pour venir tester nos activités.",
+      "Séances découvertes uniquement sur parrainage.",
+      "Inscription obligatoire : tous les participants doivent être inscrits sur SportEasy avant chaque séance."
+    ],
+    "boutons": [
+      {
+        "texte": "Offre saison 2026-2027",
+        "lien": "https://canva.link/ls45twz1hxmd35r"
+      },
+      {
+        "texte": "J'ai une question",
+        "lien": "https://chat.whatsapp.com/HmdaGqhkMjO8ZLsoGLKDnB"
+      }
+    ]
+  },
+  "presentation": {
+    "titre": "Connaissez-vous le chessboxing ?",
+    "texte": "<p>Imaginé en bande dessinée par Enki Bilal en 1992, le chessboxing connaît aujourd’hui un véritable essor. Compétitions, médias, combat à l’Olympia en juillet 2024 dans le cadre de l’Olympiade Culturelle de Paris : la discipline séduit un public toujours plus large.</p><p>La <a href=\"https://www.chessboxingfrance.fr/\">Fédération Chessboxing France</a> compte désormais près de 2 000 adhérents et une vingtaine de clubs actifs dans les plus grandes villes de France.</p><p>Fondé en 2019, Chessboxing Paris fait partie des pionniers. Le club fédère aujourd’hui une communauté d’environ 200 membres, portée par une quarantaine d’adhérents assidus.</p><p>Que vous soyez <strong>compétiteur</strong>, <strong>loisir</strong> ou <strong>débutant</strong> dans l'une ou même les deux disciplines, nous vous accueillerons avec un grand sourire, un gambit et un touche-épaule. Notre force est notre communauté bienveillante, alors rassurez-vous...</p><p>Nous sommes des joueurs d'échecs après tout 😈</p>"
+  },
+  "planning": {
+    "image": "img/accueil/planning-2026-2027.png",
+    "image_alt": "Planning de la saison 2026-2027 : séances d'échecs, de boxe et de chessboxing du lundi au dimanche."
+  },
+  "histoire": {
+    "titre": "Déjà 7 ans d’existence",
+    "texte": "<p>Créé en 2019, Chessboxing Paris est un des pionniers du sport français.</p><p>Ce qui n’était que quelques copains qui s’entraînaient dans un parc est aujourd’hui le club le plus développé de France, avec +50 adhérents par an et une communauté privée de +180 personnes curieuses et passionnées.</p>"
+  },
+  "services": {
+    "titre": "Devenez le chessboxer de demain",
+    "intro": "Nous proposons un accompagnement complet. Échecs, boxe, sparring et tournois, pour progresser sur tous les fronts, rapidement.",
+    "cartes": [
+      {
+        "titre": "Cours de boxe exclusifs",
+        "texte": "2 fois par semaine, rendez-vous au Racing Club de France, une institution du sport et du monde de la boxe, pour vous entraîner avec leurs meilleurs coachs.",
+        "image": "img/accueil/boxe-racing.jpg",
+        "image_alt": "Sparring en plein air entre deux membres du club",
+        "credit": ""
+      },
+      {
+        "titre": "Entraînements de chessboxing",
+        "texte": "Le week-end, rejoignez les cours de 2 heures pour travailler votre cardio, condition physique, boxe technique, et mise en situation.",
+        "image": "img/accueil/entrainement.jpg",
+        "image_alt": "Entraînement de chessboxing en salle, parties d'échecs en gants",
+        "credit": ""
+      },
+      {
+        "titre": "Montez sur le ring",
+        "texte": "Tous les mois, faites un ou plusieurs sparring contre un chessboxer du club pour vous entraîner et vous dépasser sur le ring.",
+        "image": "img/accueil/ring-ifc.jpg",
+        "image_alt": "Entrée d'un combattant dans la salle lors d'un Intellectual Fight Club",
+        "credit": "Crédit photo : Intellectual Fight Club - Yann Castanier"
+      },
+      {
+        "titre": "Cours & tournois d'échecs",
+        "texte": "Chaque semaine, participez aux cours par niveaux ou aux tournois organisés avec notre partenaire le Blitz Society.",
+        "image": "img/accueil/echecs.jpg",
+        "image_alt": "Pièces d'échecs blanches sur l'échiquier",
+        "credit": ""
+      }
+    ]
+  },
+  "champions": {
+    "titre": "Créer des champions",
+    "texte": "<p>Nous poussons nos chessboxers à aller toujours plus loin. Transformer nos adhérents en champions, c’est une de nos missions.</p><p>Chaque année, notre club fournit la plus grande partie des combattants de l'équipe de France de CHESSBOXING pour combattre aux championnats du monde... Et nous ramenons de l'or tous les ans depuis 2022 !</p>",
+    "photos": [
+      {
+        "image": "img/accueil/carrousel-01.jpg",
+        "image_alt": "Sparring dans une rue de Paris"
+      },
+      {
+        "image": "img/accueil/carrousel-02.jpg",
+        "image_alt": "Un joueur concentré, la tête entre les mains"
+      },
+      {
+        "image": "img/accueil/boxe-racing.jpg",
+        "image_alt": "Sparring en plein air"
+      },
+      {
+        "image": "img/accueil/carrousel-04.jpg",
+        "image_alt": "Partie d'échecs en gants au soleil"
+      },
+      {
+        "image": "img/accueil/carrousel-05.jpg",
+        "image_alt": "Partie d'échecs pendant une soirée"
+      },
+      {
+        "image": "img/accueil/carrousel-06.jpg",
+        "image_alt": "Échiquiers vus du dessus"
+      },
+      {
+        "image": "img/accueil/carrousel-07.jpg",
+        "image_alt": "Sparring sur un ring en plein air"
+      },
+      {
+        "image": "img/accueil/carrousel-08.jpg",
+        "image_alt": "Un combattant réfléchit devant l'échiquier"
+      },
+      {
+        "image": "img/accueil/carrousel-09.jpg",
+        "image_alt": "Partie d'échecs au casque anti-bruit"
+      },
+      {
+        "image": "img/accueil/carrousel-10.jpg",
+        "image_alt": "Sparring devant un café parisien"
+      }
+    ]
+  },
+  "avis": [
+    {
+      "texte": "Le chessboxing m’a appris à rester lucide même quand je suis essoufflé. C’est un sport complet, exigeant, mais super stimulant. Et ici, on apprend dans une super ambiance. C’est vraiment unique.",
+      "auteur": "Thibault, membre actif depuis 2021"
+    },
+    {
+      "texte": "Ce club m’a apporté bien plus qu’un entraînement physique. J’y ai trouvé un cadre bienveillant, des coachs à l’écoute, et un vrai esprit de groupe. J’ai appris à me dépasser, à boxer… et à jouer aux échecs !",
+      "auteur": "Inès, première année au club"
+    },
+    {
+      "texte": "Je ne pensais pas progresser aussi vite, que ce soit sur le ring ou devant l’échiquier. Le mélange des deux disciplines m’a vraiment appris à mieux gérer la pression et à rester concentré dans l’effort.",
+      "auteur": "Nicolas, membre depuis 2022"
+    }
+  ],
+  "essor": {
+    "titre": "Un sport en plein essor",
+    "texte": "<p>La France est un des pays où le chessboxing se développe le plus rapidement. Les pratiquants se multiplient, les clubs émergent dans tout le pays, des évènements de rencontres s'organisent. Entre IFC et Fédération Chessboxing France, découvrez la progression du sport dans tout le pays.</p>",
+    "image": "img/accueil/essor.jpg",
+    "image_alt": "Membres du club pendant une séance d'échecs en gants",
+    "boutons": [
+      {
+        "texte": "Découvrir",
+        "lien": "https://www.youtube.com/@ifc_tv/videos"
+      },
+      {
+        "texte": "Les compétitions",
+        "lien": "competitions/comp-titions-de-chessboxing"
+      }
+    ]
+  },
+  "formules": {
+    "titre": "Rejoignez le Club Chessboxing Paris",
+    "intro": "Que vous soyez novices et curieux ou aspirez à devenir champion du monde, nous vous proposons des options différentes et adaptées.",
+    "liste": [
+      {
+        "nom": "Formule Chauffe Marcel",
+        "prix": "50 €",
+        "duree": "une fois seulement",
+        "texte": "Une affiliation symbolique pour soutenir le club et rester impliqué dans la communauté.",
+        "points": [
+          "5 séances cours & sparring",
+          "Affiliation à la Fédération",
+          "Valable pour la séance du samedi et du dimanche"
+        ],
+        "lien": "https://chessboxing-paris.sporteasy.net/collections/53993/checkout/",
+        "mise_en_avant": false
+      },
+      {
+        "nom": "Formule Chessboxer",
+        "prix": "400 €",
+        "duree": "de janvier 2025 à juin 2026",
+        "texte": "Un accompagnement global aux échecs et en boxe, pour progresser quand on débute.",
+        "points": [
+          "Cours d'échecs hebdomadaires",
+          "Tournois & masterclass d'échecs hebdomadaires",
+          "1 cours de chessboxing (week-end)",
+          "Sparring (tous les samedis)",
+          "Prix réduit couples, femmes, étudiants, chercheurs d'emploi"
+        ],
+        "lien": "https://chessboxing-paris.sporteasy.net/collections/53993/checkout/",
+        "mise_en_avant": true
+      },
+      {
+        "nom": "Formule Ultimate",
+        "prix": "650 €",
+        "duree": "par an",
+        "texte": "",
+        "points": [
+          "Toute la Formule Chessboxer",
+          "2 cours de boxe / semaine au Racing Club de France"
+        ],
+        "lien": "https://chessboxing-paris.sporteasy.net/collections/53993/checkout/",
+        "mise_en_avant": false
+      }
+    ]
+  },
+  "faq": {
+    "titre": "Questions fréquentes",
+    "questions": [
+      {
+        "question": "C'est quoi le chessboxing ?",
+        "reponse": "<p>Le chessboxing c'est une succession de rounds de 3 minutes alternant le jeu d’échecs et la boxe anglaise entre deux adversaires. Les combattants ont 1 minute de pause entre chaque round.</p><p><strong>Les échecs</strong><br>Le combat commence toujours par un round d’échecs. Les règles standard des échecs sont pratiquées. Un combat de chessboxing = une seule et même partie d’échecs.</p><p><strong>La boxe</strong><br>Ensuite, c'est un round de boxe anglaise, où les règles sont les mêmes que celles de la boxe anglaise, à la différence qu'on ne compte pas les points.</p>"
+      },
+      {
+        "question": "Est-ce que je peux essayer même si je suis débutant.e ?",
+        "reponse": "<p>Absolument. Nos cours sont ouverts à tout le monde, peu importe votre niveau de boxe ou d'échecs. Vous êtes là pour apprendre et nous vous accompagnons tout au long du processus.</p>"
+      },
+      {
+        "question": "Proposez-vous un cours d'essai gratuit ?",
+        "reponse": "<p>Les cours d'essai sont accessibles par cooptation de nos membres mais nous avons créé la formule « Chauffe Marcel » à 50 € pour 5 cours de 2h pendant les créneaux du week-end. Parfait pour venir découvrir l'atmosphère et vous immerger dans le chessboxing.</p>"
+      },
+      {
+        "question": "Puis-je prendre un abonnement mensuel ?",
+        "reponse": "<p>Non, nous ne proposons pas d'abonnement mensuel. Vous pouvez prendre une formule « Chauffe Marcel », ou un abonnement annuel dont le tarif est dégressif au fil de l'année. La formule « Chauffe Marcel » peut être partagée par deux personnes.</p>"
+      },
+      {
+        "question": "Est-ce que je peux m'abonner en milieu d'année, et si oui, combien ça coûte ?",
+        "reponse": "<p>Oui, il est possible de s'abonner tout au long de l'année. Le tarif est mis à jour pour la rentrée du 1er janvier de chaque année.</p>"
+      },
+      {
+        "question": "Est-ce que je risque de me blesser pendant les cours ?",
+        "reponse": "<p>Bien qu'il n'y ait pas de risque zéro, il est peu probable de vous blesser gravement pendant les cours. Bien sûr, ce sont des cours de boxe, mais tout est à la touche et sous l'œil vigilant des coachs.</p>"
+      }
+    ]
+  },
+  "cta": {
+    "titre": "Venez découvrir le chessboxing",
+    "texte": "Avec la formule « Chauffe Marcel » à 50 € vous bénéficiez de 5 cours de 2h pendant les créneaux du week-end.",
+    "bouton": "Je veux la formule « Chauffe Marcel »",
+    "lien": "https://chessboxing-paris.sporteasy.net/collections/32271/"
+  },
+  "boutique": {
+    "titre": "La boutique",
+    "texte": "Soutenez le club en achetant des articles aux couleurs du club.",
+    "image": "img/accueil/boutique.jpg",
+    "image_alt": "Sweats et t-shirts aux couleurs de Chessboxing Paris",
+    "bouton": "Boutique",
+    "lien": "https://www.equipements-clubs.com/product-category/boutique-clubs-amateurs-ultra-petita/chessboxing-paris/"
+  },
+  "contact": {
+    "titre": "Nous écrire"
+  }
+}

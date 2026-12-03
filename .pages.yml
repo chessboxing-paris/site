@@ -1,0 +1,170 @@
+# Configuration de Pages CMS (https://app.pagescms.org) : ce que les bénévoles peuvent modifier en ligne.
+media:
+  input: img
+  output: img
+
+content:
+  - name: accueil
+    label: Page d'accueil
+    icon: home-01
+    type: file
+    path: content/accueil.json
+    fields:
+      - name: hero
+        label: En-tête
+        type: object
+        fields:
+          - { name: accroche, label: Petite phrase au-dessus, type: string }
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: text }
+          - { name: bouton, label: Texte du bouton, type: string }
+          - { name: image, label: Photo, type: image }
+          - { name: image_alt, label: Description de la photo, type: string }
+      - name: infos
+        label: Informations importantes
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: points, label: Points, type: text, list: true }
+          - name: boutons
+            label: Boutons
+            type: object
+            list: true
+            fields:
+              - { name: texte, label: Texte, type: string }
+              - { name: lien, label: Lien, type: string }
+      - name: presentation
+        label: Connaissez-vous le chessboxing ?
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: rich-text, options: { format: html, media: false } }
+      - name: planning
+        label: Planning
+        type: object
+        fields:
+          - { name: image, label: Image du planning, type: image }
+          - { name: image_alt, label: Description, type: string }
+      - name: histoire
+        label: Histoire du club
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: rich-text, options: { format: html, media: false } }
+      - name: services
+        label: Ce que propose le club
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - name: cartes
+            label: Cartes
+            type: object
+            list: true
+            fields:
+              - { name: titre, label: Titre, type: string }
+              - { name: texte, label: Texte, type: text }
+              - { name: image, label: Photo, type: image }
+              - { name: image_alt, label: Description de la photo, type: string }
+              - { name: credit, label: Crédit photo, type: string }
+      - name: champions
+        label: Créer des champions (texte et photos)
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: rich-text, options: { format: html, media: false } }
+          - name: photos
+            label: Photos qui défilent
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Photo, type: image }
+              - { name: image_alt, label: Description, type: string }
+      - name: avis
+        label: Témoignages
+        type: object
+        list: true
+        fields:
+          - { name: texte, label: Témoignage, type: text }
+          - { name: auteur, label: Auteur, type: string }
+      - name: essor
+        label: Un sport en plein essor
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: rich-text, options: { format: html, media: false } }
+          - { name: image, label: Photo, type: image }
+          - { name: image_alt, label: Description de la photo, type: string }
+          - name: boutons
+            label: Boutons
+            type: object
+            list: true
+            fields:
+              - { name: texte, label: Texte, type: string }
+              - { name: lien, label: Lien, type: string }
+      - name: formules
+        label: Formules et tarifs
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - name: liste
+            label: Formules
+            type: object
+            list: true
+            fields:
+              - { name: nom, label: Nom, type: string }
+              - { name: prix, label: Prix, type: string }
+              - { name: duree, label: Sous le prix (durée), type: string }
+              - { name: texte, label: Description, type: text }
+              - { name: points, label: Ce qui est inclus, type: string, list: true }
+              - { name: lien, label: Lien d'inscription, type: string }
+              - { name: mise_en_avant, label: Mise en avant (Populaire), type: boolean }
+      - name: faq
+        label: Questions fréquentes
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - name: questions
+            label: Questions
+            type: object
+            list: true
+            fields:
+              - { name: question, label: Question, type: string }
+              - { name: reponse, label: Réponse, type: rich-text, options: { format: html, media: false } }
+      - name: cta
+        label: Bandeau jaune
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: text }
+          - { name: bouton, label: Texte du bouton, type: string }
+          - { name: lien, label: Lien du bouton, type: string }
+      - name: boutique
+        label: Boutique
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: text }
+          - { name: image, label: Photo, type: image }
+          - { name: image_alt, label: Description de la photo, type: string }
+          - { name: bouton, label: Texte du bouton, type: string }
+          - { name: lien, label: Lien, type: string }
+      - name: contact
+        label: Formulaire de contact
+        type: object
+        fields:
+          - { name: titre, label: Titre, type: string }
+
+  - name: blocs
+    label: Autres pages (HTML, pour les avancés)
+    type: group
+    items:
+      - { name: nos-salles, label: Nos salles, type: file, path: src/embeds/vie-du-club-nos-salles.html }
+      - { name: nos-champions, label: Nos champions, type: file, path: src/embeds/vie-du-club-nos-champions.html }
+      - { name: competitions, label: Compétitions, type: file, path: src/embeds/competitions-comp-titions-de-chessboxing.html }
+      - { name: regles, label: Règles, type: file, path: src/embeds/competitions-regles.html }
+      - { name: calendrier, label: Calendrier, type: file, path: src/embeds/competitions-calendrier.html }
+      - { name: database, label: Base de données, type: file, path: src/embeds/competitions-database.html }
+      - { name: wcbo-2026, label: Worlds WCBO 2026, type: file, path: src/embeds/competitions-wcbo-2026.html }
+      - { name: mentions, label: Mentions légales, type: file, path: src/mentions-legales.html }

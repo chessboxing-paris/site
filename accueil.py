@@ -1,0 +1,94 @@
+"""Construit le HTML de l'accueil à partir de content/accueil.json (édité dans Pages CMS)."""
+import html as H
+
+
+def e(s):
+    return H.escape(s or "", quote=True)
+
+
+def rich(s):
+    """Texte riche : HTML tel quel ; texte simple -> paragraphes."""
+    s = (s or "").strip()
+    if "<" in s:
+        return s
+    return "".join(f"<p>{e(par).replace(chr(10), '<br>')}</p>" for par in s.split("\n\n") if par.strip())
+
+
+def img(path):
+    return "{{P}}" + (path or "").lstrip("/")
+
+
+def link(url):
+    url = url or "#"
+    return url if url.startswith(("http", "mailto:", "#", "tel:")) else "{{P}}" + url.lstrip("/")
+
+
+def ext(url):
+    return ' target="_blank" rel="noopener"' if (url or "").startswith("http") else ""
+
+
+def btn(b, cls="s-btn"):
+    return f'<a class="{cls}" href="{link(b["lien"])}"{ext(b["lien"])}>{e(b["texte"])}</a>'
+
+
+def render(d):
+    h, i, s, c, es, f = d["hero"], d["infos"], d["services"], d["champions"], d["essor"], d["formules"]
+    out = []
+    out.append(f'''<section class="s-hero">
+  <img src="{img(h["image"])}" alt="{e(h["image_alt"])}" fetchpriority="high">
+  <div class="s-wrap s-txt">
+    <div class="s-kick">{e(h["accroche"])}</div>
+    <h1>{e(h["titre"])}</h1>
+    <p>{e(h["texte"]).replace(chr(10), "<br>")}</p>
+    <a class="s-btn" href="#formules">{e(h["bouton"])}</a>
+  </div>
+</section>''')
+    pts = "".join(f"<li>{e(p)}</li>" for p in i["points"])
+    bts = "".join(btn(b, "s-btn" if k == 0 else "s-btn s-ghost") for k, b in enumerate(i.get("boutons", [])))
+    out.append(f'<section class="s-infos"><div class="s-wrap"><h2>{e(i["titre"])}</h2><ul>{pts}</ul><div class="s-btns">{bts}</div></div></section>')
+    out.append(f'<section class="s-texte"><div class="s-wrap s-col"><h2>{e(d["presentation"]["titre"])}</h2>{rich(d["presentation"]["texte"])}</div></section>')
+    p = d["planning"]
+    if p.get("image"):
+        out.append(f'<section class="s-planning"><div class="s-wrap"><img src="{img(p["image"])}" alt="{e(p["image_alt"])}" loading="lazy"></div></section>')
+    out.append(f'<section class="s-texte s-noir"><div class="s-wrap s-col"><h2>{e(d["histoire"]["titre"])}</h2>{rich(d["histoire"]["texte"])}</div></section>')
+    cards = "".join(
+        f'<article><img src="{img(k["image"])}" alt="{e(k["image_alt"])}" loading="lazy"><h3>{e(k["titre"])}</h3><p>{e(k["texte"])}</p>'
+        + (f'<p class="s-credit">{e(k["credit"])}</p>' if k.get("credit") else "") + "</article>" for k in s["cartes"])
+    out.append(f'<section class="s-services"><div class="s-wrap"><h2>{e(s["titre"])}</h2><p class="s-intro">{e(s["intro"])}</p><div class="s-cards">{cards}</div></div></section>')
+    photos = "".join(f'<img src="{img(ph["image"])}" alt="{e(ph["image_alt"])}" loading="lazy">' for ph in c["photos"])
+    out.append(f'<section class="s-texte"><div class="s-wrap s-col"><h2>{e(c["titre"])}</h2>{rich(c["texte"])}</div><div class="s-galerie" tabindex="0" aria-label="Photos du club">{photos}</div></section>')
+    avis = "".join(f'<blockquote><p>{e(a["texte"])}</p><cite>{e(a["auteur"])}</cite></blockquote>' for a in d["avis"])
+    out.append(f'<section class="s-avis"><div class="s-wrap">{avis}</div></section>')
+    ebts = "".join(btn(b, "s-btn" if k == 0 else "s-btn s-ghost") for k, b in enumerate(es.get("boutons", [])))
+    out.append(f'<section class="s-duo"><div class="s-wrap"><img src="{img(es["image"])}" alt="{e(es["image_alt"])}" loading="lazy"><div><h2>{e(es["titre"])}</h2>{rich(es["texte"])}<div class="s-btns">{ebts}</div></div></div></section>')
+    arts = []
+    for fo in f["liste"]:
+        top = fo.get("mise_en_avant")
+        li = "".join(f"<li>{e(x)}</li>" for x in fo.get("points", []))
+        arts.append(f'<article{" class=\"s-top-choix\"" if top else ""}>' + ('<div class="s-badge">Populaire</div>' if top else "")
+                    + f'<h3>{e(fo["nom"])}</h3><div class="s-p">{e(fo["prix"])}<span>{e(fo["duree"])}</span></div>'
+                    + (f'<p>{e(fo["texte"])}</p>' if fo.get("texte") else "") + f'<ul>{li}</ul>'
+                    + f'<a class="s-btn{"" if top else " s-ghost"}" href="{link(fo["lien"])}"{ext(fo["lien"])}>+ d\'infos</a></article>')
+    out.append(f'<section class="s-tarifs" id="formules"><span id="68498da60573f056cf4cf4cf"></span><div class="s-wrap"><h2>{e(f["titre"])}</h2><p class="s-intro">{e(f["intro"])}</p><div class="s-prix">{"".join(arts)}</div></div></section>')
+    qs = "".join(f'<details><summary>{e(q["question"])}</summary>{rich(q["reponse"])}</details>' for q in d["faq"]["questions"])
+    out.append(f'<section class="s-faq"><div class="s-wrap s-col"><h2>{e(d["faq"]["titre"])}</h2>{qs}</div></section>')
+    ct = d["cta"]
+    out.append(f'<section class="s-cta"><div class="s-wrap"><h2>{e(ct["titre"])}</h2><p>{e(ct["texte"])}</p><a class="s-btn" href="{link(ct["lien"])}"{ext(ct["lien"])}>{e(ct["bouton"])}</a></div></section>')
+    bo = d["boutique"]
+    out.append(f'<section class="s-duo"><div class="s-wrap"><img src="{img(bo["image"])}" alt="{e(bo["image_alt"])}" loading="lazy"><div><h2>{e(bo["titre"])}</h2>{rich(bo["texte"])}<a class="s-btn" href="{link(bo["lien"])}"{ext(bo["lien"])}>{e(bo["bouton"])}</a></div></div></section>')
+    out.append(f'''<section class="s-contact" id="contact">
+  <div class="s-wrap s-col">
+    <h2>{e(d["contact"]["titre"])}</h2>
+    <form action="https://formsubmit.co/contact@chessboxingparis.com" method="POST">
+      <input type="hidden" name="_subject" value="Message depuis chessboxingparis.com">
+      <input type="hidden" name="_template" value="box">
+      <input type="text" name="_honey" class="s-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Nom<input name="nom" required autocomplete="name"></label>
+      <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="s-btn" type="submit">Envoyer</button>
+    </form>
+    <p class="s-alt">Ou directement : <a href="mailto:contact@chessboxingparis.com">contact@chessboxingparis.com</a></p>
+  </div>
+</section>''')
+    return "\n\n".join(out)
