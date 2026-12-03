@@ -209,6 +209,7 @@ content:
           - { name: titre, label: Titre de la page, type: string, required: true, description: "Donne aussi l'adresse de la page (ex. Stage d'été -> /vie-du-club/stage-d-ete)." }
           - { name: description, label: Résumé pour Google (1 à 2 phrases), type: text }
           - { name: photo, label: Grande photo en haut (facultatif), type: image }
+          - { name: fond_noir, label: Fond noir, type: boolean, description: "Coche pour afficher la page sur fond noir (utile si la photo a des bords noirs)." }
           - { name: contenu, label: Contenu, type: rich-text, options: { format: html } }
           - { name: html, label: Bloc HTML (facultatif), type: code, options: { format: html }, description: "Pour une page faite d'un bloc HTML complet (comme les blocs embed de Durable). S'il est rempli, il remplace la photo et le contenu ci-dessus ; le titre sert pour l'adresse et le menu." }
   - name: competitions
@@ -260,6 +261,7 @@ content:
           - { name: titre, label: Titre de la page, type: string, required: true, description: "Donne aussi l'adresse de la page (ex. Gala de Lyon -> /competitions/gala-de-lyon)." }
           - { name: description, label: Résumé pour Google (1 à 2 phrases), type: text }
           - { name: photo, label: Grande photo en haut (facultatif), type: image }
+          - { name: fond_noir, label: Fond noir, type: boolean, description: "Coche pour afficher la page sur fond noir (utile si la photo a des bords noirs)." }
           - { name: contenu, label: Contenu, type: rich-text, options: { format: html } }
           - { name: html, label: Bloc HTML (facultatif), type: code, options: { format: html }, description: "Pour une page faite d'un bloc HTML complet (comme les blocs embed de Durable). S'il est rempli, il remplace la photo et le contenu ci-dessus ; le titre sert pour l'adresse et le menu." }
   - name: pages-hors-menu
@@ -277,6 +279,7 @@ content:
       - { name: titre, label: Titre de la page, type: string, required: true, description: "Donne aussi l'adresse de la page (lien direct seulement, ex. /stage-d-ete)." }
       - { name: description, label: Résumé pour Google (1 à 2 phrases), type: text }
       - { name: photo, label: Grande photo en haut (facultatif), type: image }
+      - { name: fond_noir, label: Fond noir, type: boolean, description: "Coche pour afficher la page sur fond noir (utile si la photo a des bords noirs)." }
       - { name: contenu, label: Contenu, type: rich-text, options: { format: html } }
       - { name: html, label: Bloc HTML (facultatif), type: code, options: { format: html }, description: "Pour une page faite d'un bloc HTML complet (comme les blocs embed de Durable). S'il est rempli, il remplace la photo et le contenu ci-dessus ; le titre sert pour l'adresse et le menu." }
   - name: gabarits
