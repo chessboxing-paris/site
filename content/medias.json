@@ -1,0 +1,279 @@
+{
+  "titre": "Médias",
+  "description": "Articles, vidéos et podcasts qui parlent de Chessboxing Paris et de ses combattants.",
+  "intro": "Ils parlent de nous : articles, vidéos et podcasts sur le club et ses combattants.",
+  "liens": [
+    {
+      "type": "Presse",
+      "date": "2026-11-05",
+      "media": "Sportmag",
+      "titre": "Chessboxing : et si la France montait sur le toit du monde ?",
+      "qui": "Val, Lucille, Paul Sergent",
+      "lien": "https://www.sportmag.fr/chessboxing-et-si-la-france-montait-sur-le-toit-du-monde/"
+    },
+    {
+      "type": "Presse",
+      "date": "2026-06-19",
+      "media": "Le Cercle Boxing",
+      "titre": "Chessboxing : une tête bien faite dans un corps bien fait",
+      "qui": "Le club, Val",
+      "lien": "https://www.lecercle-boxing.com/en/chessboxing/"
+    },
+    {
+      "type": "Presse",
+      "date": "2026-05-05",
+      "media": "L'Essentiel",
+      "titre": "« Paris est un endroit idéal pour pratiquer le chessboxing »",
+      "qui": "Lucille, Paul Sergent",
+      "lien": "https://www.lessentiel.fr/paris/idees-sorties/2026-05-05/paris-est-un-endroit-ideal-pour-pratiquer-le-chessboxing-20854"
+    },
+    {
+      "type": "Presse",
+      "date": "2026-04-08",
+      "media": "Affiches Parisiennes",
+      "titre": "Chessboxing à Paris : nouvelle édition IFC au Théâtre de la Renaissance",
+      "qui": "Lucille, Paul Sergent",
+      "lien": "https://mesinfos.fr/75000-paris/chessboxing-a-paris-l-ifc-organise-une-nouvelle-edition-en-mai-au-theatre-de-la-renaissance-243722.html"
+    },
+    {
+      "type": "Presse",
+      "date": "2026-04-01",
+      "media": "Sortiraparis",
+      "titre": "Des combats de chessboxing au Théâtre de la Renaissance",
+      "qui": "Lucille, Paul Sergent",
+      "lien": "https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/281500-chessboxing-bouts-at-the-theatre-de-la-renaissance-where-boxing-meets-chess"
+    },
+    {
+      "type": "Presse",
+      "date": "2025-11-27",
+      "media": "AirZen Radio",
+      "titre": "On a rencontré deux champions du monde de chessboxing",
+      "qui": "Lucille",
+      "lien": "https://www.airzen.fr/on-a-rencontre-deux-champions-du-monde-de-chessboxing/"
+    },
+    {
+      "type": "Presse",
+      "date": "2025-06-01",
+      "media": "Échecs & Stratégie",
+      "titre": "Le chessboxing mêle échecs et boxe pour tous les niveaux",
+      "qui": "Val",
+      "lien": "https://echecs-et-strategie.com/2025/06/chessboxing-mele-echecs-et-boxe/"
+    },
+    {
+      "type": "Presse",
+      "date": "2024-10-17",
+      "media": "ChessBase India",
+      "titre": "IFC 6 : le chessboxing à l'Olympia",
+      "qui": "Val",
+      "lien": "https://chessbase.in/news/Sneha-Waykar-clinches-the-title-in-Cultural-Olympia-IFC-6-Chessboxing-fight"
+    },
+    {
+      "type": "Presse",
+      "date": "2024-08-01",
+      "media": "SPQR News",
+      "titre": "Le chessboxing à l'Olympiade culturelle, reportage photo et vidéo",
+      "qui": "Val",
+      "lien": "https://www.spqrnews.com/chessboxing-at-the-cultural-olympiad-in-paris-a-great-step-in-the-development-of-the-sport-photo-video-reportage/"
+    },
+    {
+      "type": "Presse",
+      "date": "2023-02-04",
+      "media": "Dexerto",
+      "titre": "Sardoche s'illustre lors de son premier combat de chessboxing",
+      "qui": "Léo Guirlet",
+      "lien": "https://www.dexerto.fr/divertissement/sardoche-sillustre-lors-de-son-premier-combat-de-chessboxing-1497033/"
+    },
+    {
+      "type": "Presse",
+      "date": "2023-01-29",
+      "media": "France 3 Paris Île-de-France",
+      "titre": "Le chessboxing, « un sport à part entière », est de retour à Paris",
+      "qui": "Kevin Guedj",
+      "lien": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/le-chessboxing-un-sport-a-part-entiere-entre-boxe-et-echecs-est-de-retour-a-paris-2700550.html"
+    },
+    {
+      "type": "Presse",
+      "date": "2019-11-20",
+      "media": "ChessBase",
+      "titre": "Cheers galore as chessboxing kicks off in France",
+      "qui": "Kevin Guedj",
+      "lien": "https://en.chessbase.com/post/cheers-galore-as-chessboxing-kicks-off-in-france"
+    },
+    {
+      "type": "Presse",
+      "date": "2019-11-15",
+      "media": "Le Bonbon",
+      "titre": "Échec et droites : le premier combat de chessboxing de France",
+      "qui": "Kevin Guedj",
+      "lien": "https://www.lebonbon.fr/paris/news-nuit/echec-droites-retour-images-premier-combat-chessboxing-france-report/"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2026-11-29",
+      "media": "GONG",
+      "titre": "Le Dernier Round #2 : le GOAT du chessboxing",
+      "qui": "Val",
+      "lien": "https://www.youtube.com/watch?v=Eju3RDwZEYk"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2026-04-16",
+      "media": "CBX Chessboxing Czechia",
+      "titre": "Martin Houška vs Jérémy Marlin, Kralupy 2026",
+      "qui": "Jérémy",
+      "lien": "https://www.youtube.com/watch?v=bhFpCydMai4"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2025-10-15",
+      "media": "CBX Narbonne",
+      "titre": "Lucille Ballarini aux championnats du monde, Loznica 2025",
+      "qui": "Lucille",
+      "lien": "https://www.youtube.com/watch?v=GnV_fcmM1w4"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2025-07-07",
+      "media": "Sardoche",
+      "titre": "Chessboxing Invitational Nancy : Sardoche vs Paul Sergent",
+      "qui": "Paul Sergent",
+      "lien": "https://www.youtube.com/watch?v=GKEoxGJTWss"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2025-07-06",
+      "media": "Julien Song",
+      "titre": "J'affronte un champion du monde de chessboxing !!",
+      "qui": "Val",
+      "lien": "https://www.youtube.com/watch?v=4Xo9ek3MeO8"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2025-02-07",
+      "media": "United Chessboxing",
+      "titre": "Finale des Mondiaux 2024 : Baklitski vs Valentin Marcel",
+      "qui": "Val",
+      "lien": "https://www.youtube.com/watch?v=zqnRNCIHL_4"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2024-10-30",
+      "media": "Paris 360°",
+      "titre": "Le chessboxing, le sport issu d'une bande dessinée",
+      "qui": "Le club",
+      "lien": "https://www.youtube.com/watch?v=uaum25P8DiQ"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2024-10-08",
+      "media": "IFC TV",
+      "titre": "IFC 6 : Valentin vs Carl, une nuit à l'Olympia",
+      "qui": "Val",
+      "lien": "https://www.youtube.com/watch?v=UPc9OY6fxSs"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2024-10-02",
+      "media": "Fédération Chessboxing France",
+      "titre": "Journey of the French Chessboxing Team",
+      "qui": "Val, Paul Sergent, Pierre Gabriel",
+      "lien": "https://www.youtube.com/watch?v=KZq2VncMuwI"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2024-08-02",
+      "media": "IFC TV",
+      "titre": "IFC 6 : la soirée complète à l'Olympia",
+      "qui": "Val",
+      "lien": "https://www.youtube.com/watch?v=RZnkm_deE9c"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2024-08-02",
+      "media": "IFC TV",
+      "titre": "IFC 5 : Paul Sergent vs Tony Infantino",
+      "qui": "Paul Sergent",
+      "lien": "https://www.youtube.com/watch?v=mbloATVzCNo"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2023-11-15",
+      "media": "SPQR News",
+      "titre": "Finale des Mondiaux 2023 : Shvedchikov vs Valentin Marcel",
+      "qui": "Val",
+      "lien": "https://www.youtube.com/watch?v=5o2G97vEd78"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2023-02-06",
+      "media": "IFC TV",
+      "titre": "IFC 3 : Jules-Aloïs Julien vs Valentin « Chauffe » Marcel",
+      "qui": "Val",
+      "lien": "https://www.youtube.com/watch?v=sm1uADes1ys"
+    },
+    {
+      "type": "Vidéo",
+      "date": "2023-02-04",
+      "media": "Sardoche",
+      "titre": "Premier combat : Sardoche vs Léo Guirlet, IFC 3",
+      "qui": "Léo Guirlet",
+      "lien": "https://www.youtube.com/watch?v=-DTdhTuMbnM"
+    },
+    {
+      "type": "Podcast",
+      "date": "2025-10-27",
+      "media": "Entre Athlètes",
+      "titre": "Le chessboxing, un sport « complètement insolite »",
+      "qui": "Val",
+      "lien": "https://shows.acast.com/cross-run/episodes/le-chessboxing-un-sport-completement-insolite-avec-valentin"
+    },
+    {
+      "type": "Podcast",
+      "date": "2025-10-20",
+      "media": "Investir le Ring",
+      "titre": "Le Chessboxing Club de Paris, avec Mona Malca",
+      "qui": "Le club",
+      "lien": "https://podcast.ausha.co/investir-le-ring/7-melanger-boxe-echecs-le-chessboxing-club-de-paris"
+    },
+    {
+      "type": "Podcast",
+      "date": "2025-04-28",
+      "media": "Le podcast du chessboxing",
+      "titre": "De chercheur en burn-out à champion du monde",
+      "qui": "Val",
+      "lien": "https://podcast.fr/episode/10-de-chercheur-en-burn-out-a-champion-du-monde-quand-un-sport-te-change-la-vie-rencontre-avec-valentin-marcel/"
+    },
+    {
+      "type": "Podcast",
+      "date": "2024-11-11",
+      "media": "Le podcast du chessboxing",
+      "titre": "Les Mondiaux avec l'équipe de France (partie 2)",
+      "qui": "Léo Guirlet",
+      "lien": "https://podcast.fr/episode/3-comment-cetait-les-championnats-du-monde-rencontre-avec-lequipe-de-france-pt-2/"
+    },
+    {
+      "type": "Instagram",
+      "date": "2026-02-07",
+      "media": "Investir le Ring",
+      "titre": "Mona Malca, manager de Chessboxing Paris",
+      "qui": "Le club",
+      "lien": "https://www.instagram.com/p/DUd0l6tjSl0/"
+    },
+    {
+      "type": "Instagram",
+      "date": "2025-06-24",
+      "media": "Blitz Society",
+      "titre": "Chessboxing à Paris : retour en images",
+      "qui": "Le club",
+      "lien": "https://www.instagram.com/reel/DLRxYY-MQNg/"
+    },
+    {
+      "type": "Instagram",
+      "date": "2025-04-24",
+      "media": "Capbreton Boxing Club",
+      "titre": "Initiation au chessboxing avec Chessboxing Paris",
+      "qui": "Jérémy",
+      "lien": "https://www.instagram.com/reel/DI25giuqcwZ/"
+    }
+  ]
+}
