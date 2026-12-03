@@ -280,8 +280,13 @@ for path, d, fichier in NOUVELLES:
     contenu = re.sub(r'(src|href)="/?(img/)', r'\1="{{P}}\2', accueil.rich(d.get("contenu") or ""))
     corps = (f'<section class="s-texte s-libre" data-cms="page"><div class="s-wrap s-col"><div class="s-kick">{accueil.e(d.get("menu") if d.get("menu") in ("Vie du club", "Compétitions") else "Chessboxing Paris")}</div>'
              f'<h1 style="font-size:clamp(44px,7vw,84px);margin:10px 0 26px">{accueil.e(d["titre"])}</h1>{photo}{contenu}</div></section>')
+    bloc = (d.get("html") or "").strip()
+    if bloc:  # page faite d'un bloc HTML complet (embed) : affiché tel quel, sans titre ajouté
+        bloc = re.sub(r'(src|href)="/?(img/)', r'\1="{{P}}\2', bloc)
+        bloc = re.sub(r'https://(www\.)?chessboxingparis\.com/([^"\'\s#)]*)', lambda m: '{{P}}' + (m.group(2) or './'), bloc)
+        corps = f'<div data-cms="page">{bloc}</div>'
     page(path, d["titre"] + " · Chessboxing Paris", accueil.e(d.get("description") or d["titre"]), corps, css="accueil.css", keywords=KEYWORDS,
-         cms=("collection/" + d["_collection"] + "/entry/" + fichier, None))
+         cms=("collection/" + d["_collection"] + "/entry/" + fichier, None), own=not bloc)
     faites.append(path + ".html")
 for vieille in avant - set(faites):
     (ROOT / vieille).unlink(missing_ok=True)

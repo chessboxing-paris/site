@@ -190,6 +190,7 @@ content:
           - { name: description, label: Résumé pour Google (1 à 2 phrases), type: text }
           - { name: photo, label: Grande photo en haut (facultatif), type: image }
           - { name: contenu, label: Contenu, type: rich-text, options: { format: html } }
+          - { name: html, label: Bloc HTML (facultatif), type: code, options: { format: html }, description: "Pour une page faite d'un bloc HTML complet (comme les blocs embed de Durable). S'il est rempli, il remplace la photo et le contenu ci-dessus ; le titre sert pour l'adresse et le menu." }
   - name: competitions
     label: Compétitions
     type: group
@@ -240,6 +241,7 @@ content:
           - { name: description, label: Résumé pour Google (1 à 2 phrases), type: text }
           - { name: photo, label: Grande photo en haut (facultatif), type: image }
           - { name: contenu, label: Contenu, type: rich-text, options: { format: html } }
+          - { name: html, label: Bloc HTML (facultatif), type: code, options: { format: html }, description: "Pour une page faite d'un bloc HTML complet (comme les blocs embed de Durable). S'il est rempli, il remplace la photo et le contenu ci-dessus ; le titre sert pour l'adresse et le menu." }
   - name: pages-hors-menu
     label: Pages hors menu
     type: collection
@@ -256,6 +258,7 @@ content:
       - { name: description, label: Résumé pour Google (1 à 2 phrases), type: text }
       - { name: photo, label: Grande photo en haut (facultatif), type: image }
       - { name: contenu, label: Contenu, type: rich-text, options: { format: html } }
+      - { name: html, label: Bloc HTML (facultatif), type: code, options: { format: html }, description: "Pour une page faite d'un bloc HTML complet (comme les blocs embed de Durable). S'il est rempli, il remplace la photo et le contenu ci-dessus ; le titre sert pour l'adresse et le menu." }
   - name: gabarits
     label: Mise en page (HTML, pour les avancés)
     type: group
