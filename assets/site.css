@@ -2,6 +2,7 @@
 :root{--or:#F2B54F;--ink:#111827;--noir:#0b0b0c;--os:#f6f1e7;--gris:#6b6459;--trait:#e5dfd3}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+[id]{scroll-margin-top:90px}
 body{margin:0;font-family:Roboto,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
 .s-c img,.s-top img,.s-foot img{max-width:100%;display:block}
 .s-c a,.s-top a,.s-foot a{color:inherit}

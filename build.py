@@ -90,6 +90,7 @@ def footer(p):
 <script>
 document.querySelector('.s-burger').onclick=function(){{var t=document.querySelector('.s-top');var o=t.classList.toggle('s-open');this.setAttribute('aria-expanded',o)}};
 document.querySelectorAll('.s-top nav a').forEach(function(a){{a.addEventListener('click',function(){{document.querySelector('.s-top').classList.remove('s-open')}})}});
+(function(){{var h=location.hash,stop=false;if(!h||h.length<2)return;function go(){{if(stop)return;var t=document.getElementById(decodeURIComponent(h.slice(1)));if(t)t.scrollIntoView()}}['wheel','touchstart','keydown'].forEach(function(e){{addEventListener(e,function(){{stop=true}},{{once:true,passive:true}})}});addEventListener('load',function(){{go();setTimeout(go,400);setTimeout(go,1200)}})}})();
 </script>'''
 
 
