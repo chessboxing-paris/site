@@ -29,6 +29,21 @@ for gkey, glabel, items in MENU:
               c["label"] = re.sub(r"<[^>]+>", "", c["label"])
       out.append(f"      - name: {key}\n        label: {j(label)}\n        type: file\n        path: content/pages/{f}.json\n"
                  f"        format: json\n        fields: {j(champs)}")
+out.append("""  - name: nouvelles-pages
+    label: Nouvelles pages
+    type: collection
+    path: content/nouvelles-pages
+    format: json
+    filename: "{primary}.json"
+    view:
+      primary: titre
+      fields: [titre, menu]
+    fields:
+      - { name: titre, label: Titre de la page, type: string, required: true, description: "Donne aussi l'adresse de la page (ex. Stage d'été -> /vie-du-club/stage-d-ete)." }
+      - { name: menu, label: Dans le menu, type: select, default: Vie du club, options: { values: ["Vie du club", "Compétitions", "Aucun (lien direct seulement)"] } }
+      - { name: description, label: Résumé pour Google (1 à 2 phrases), type: text }
+      - { name: photo, label: Grande photo en haut (facultatif), type: image }
+      - { name: contenu, label: Contenu, type: rich-text, options: { format: html } }""")
 out += ["  - name: gabarits", "    label: Mise en page (HTML, pour les avancés)", "    type: group", "    items:"]
 for key, label, f in PAGES:
     out.append(f"      - {{ name: gabarit-{key}, label: {j(label)}, type: file, path: src/pages/{f}.html }}")

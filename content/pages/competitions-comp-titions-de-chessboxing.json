@@ -4,7 +4,8 @@
   "t002": "Les compétitions",
   "t003": "Trois minutes pour penser.<br><span>Trois minutes pour encaisser.</span>",
   "t004": "Interclubs, stages, galas internationaux, Mondiaux WCBO, et le sommet : <strong>l’Intellectual Fight Club</strong>.",
-  "t005": "Finale des Mondiaux · Istanbul 2026 · © Entropi Production"
+  "t005": "Finale des Mondiaux · Istanbul 2026 · © Entropi Production",
+  "i001": "img/competitions/istanbul-finale-ring.jpg"
  },
  "s02": {
   "t006": "5 à 11",
@@ -48,7 +49,9 @@
   "t042": "Catégories d’âge et de poids WCBO, gants, casque, pesée, certificat médical, cascade de départage et déclinaisons officielles : tout est détaillé sur notre page dédiée.",
   "t043": "Consulter les règles officielles →",
   "t044": "Le round d’échecs<small>© Entropi Production</small>",
-  "t045": "Le round de boxe<small>© Entropi Production</small>"
+  "t045": "Le round de boxe<small>© Entropi Production</small>",
+  "i002": "img/competitions/istanbul-finale-echiquier.jpg",
+  "i003": "img/competitions/istanbul-finale-coups.jpg"
  },
  "s04": {
   "t046": "Du club au ring · France entière",
@@ -572,7 +575,34 @@
   "t562": "Paris · Post-IFC #1",
   "t563": "9 nov. 2019",
   "t564": "IFC #1 — Premier Fight Club en France <span class=\"ix-ph\" title=\"Avec photo\">●</span>",
-  "t565": "Paris · Cabaret Sauvage"
+  "t565": "Paris · Cabaret Sauvage",
+  "i004": "img/competitions/istanbul-ring-ouverture.jpg",
+  "i005": "img/drive/1Lp6NOzUV9a82OIO8kmluN8uqDAP1b-Ay.jpg",
+  "i006": "img/drive/1LE-vRfwZsKGYjkeKbq1DXH_n9g-fVJjp.jpg",
+  "i007": "img/drive/1bhSPGQ9IX3y_nKxogTEUh4Tqnjo9TIVM.jpg",
+  "i008": "img/drive/1MC2ERscqVcjpAf0ytPNNlbj8I5in3PVv.jpg",
+  "i009": "img/competitions/paris-lille-2026.jpg",
+  "i010": "img/competitions/lille-ring.jpg",
+  "i011": "img/competitions/nancy-gala.jpg",
+  "i012": "img/competitions/lille-decathlon-2024.jpg",
+  "i013": "img/competitions/nantes-2024.jpg",
+  "i014": "img/drive/15x1Hhaea5rqCPNB2cLbofcQNKPCSawpi.jpg",
+  "i015": "img/drive/docs-1.jpg",
+  "i016": "img/competitions/ifc-cabaret-echiquier.jpg",
+  "i017": "img/drive/16mrWSFcjP7dLzl7HlMebBJyw_eRoXNxi.jpg",
+  "i018": "img/drive/1siVAdJQ4-eLY5vqBdITlkBPPRpSJuii9.jpg",
+  "i019": "img/competitions/istanbul-ring-ouverture.jpg",
+  "i020": "img/drive/1Lp6NOzUV9a82OIO8kmluN8uqDAP1b-Ay.jpg",
+  "i021": "img/competitions/paris-lille-2026.jpg",
+  "i022": "img/competitions/lille-ring.jpg",
+  "i023": "img/competitions/nancy-gala.jpg",
+  "i024": "img/competitions/lille-decathlon-2024.jpg",
+  "i025": "img/competitions/nantes-2024.jpg",
+  "i026": "img/drive/15x1Hhaea5rqCPNB2cLbofcQNKPCSawpi.jpg",
+  "i027": "img/drive/docs-1.jpg",
+  "i028": "img/competitions/ifc-cabaret-echiquier.jpg",
+  "i029": "img/drive/16mrWSFcjP7dLzl7HlMebBJyw_eRoXNxi.jpg",
+  "i030": "img/drive/1siVAdJQ4-eLY5vqBdITlkBPPRpSJuii9.jpg"
  },
  "s06": {
   "t566": "Les Mondiaux",
@@ -619,7 +649,10 @@
   "t607": "Championnats d’Europe · Printemps 2026",
   "t608": "<strong>Chessboxing Euro 2026 (Istanbul, 27 avr. – 3 mai 2026) :</strong> peu de Français engagés sur cette édition continentale, mais la France ramène l’or grâce au titre européen remporté par <strong>Eduardo Arzul</strong>.",
   "t609": "Istanbul 2026 · l’ouverture<small>© Entropi Production</small>",
-  "t610": "Istanbul 2026 · Mialy Rozec & Camille Pionnier<small>© Entropi Production</small>"
+  "t610": "Istanbul 2026 · Mialy Rozec & Camille Pionnier<small>© Entropi Production</small>",
+  "i031": "img/logo-gant.png",
+  "i032": "img/competitions/istanbul-ring-ouverture.jpg",
+  "i033": "img/drive/1uacOSQf7IgJ8OMTujtjSXGWVHlgzVZ8B.jpg"
  },
  "s07": {
   "t611": "Le sommet du spectacle · 7 éditions depuis 2019",
@@ -703,7 +736,23 @@
   "t689": "Paul Sergent",
   "t690": "Victoire de Jean-Yves Marty par échec et mat dans ce duel 100 % parisien entre les deux champions du monde français des −65 kg (2024 et 2025).",
   "t691": "Entre deux rounds, l’échiquier entre sur le ring. Au Cabaret Sauvage, le public est à deux mètres.",
-  "t692": "© Intellectual Fight Club"
+  "t692": "© Intellectual Fight Club",
+  "i034": "img/competitions/ifc6-couronnement.jpg",
+  "i035": "img/competitions/ifc-couronne.jpg",
+  "i036": "img/logo-gant.png",
+  "i037": "img/logo-gant.png",
+  "i038": "img/logo-gant.png",
+  "i039": "img/logo-gant.png",
+  "i040": "img/logo-gant.png",
+  "i041": "img/logo-gant.png",
+  "i042": "img/logo-gant.png",
+  "i043": "img/logo-gant.png",
+  "i044": "img/logo-gant.png",
+  "i045": "img/logo-gant.png",
+  "i046": "img/logo-gant.png",
+  "i047": "img/logo-gant.png",
+  "i048": "img/logo-gant.png",
+  "i049": "img/logo-gant.png"
  },
  "s08": {
   "t693": "Découverte & pratique sans plein contact",

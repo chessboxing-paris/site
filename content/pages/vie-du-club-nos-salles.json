@@ -1,43 +1,53 @@
 {
-  "s01": {
-    "t001": "Chessboxing Paris",
-    "t002": "Nos salles",
-    "t003": "Notre ring, c’est l’échiquier.<br><span>Nos échiquiers sont nos rings.</span>",
-    "t004": "Le chessboxing est économe : <strong>un peu de bois, un peu de cuir</strong>. Mais Paris réclame le meilleur. Depuis 2019, nous avons noué <strong>de magnifiques partenariats</strong>, et vous pouvez maintenant en profiter."
-  },
-  "s02": {
-    "t005": "Le samedi en fin d’après-midi",
-    "t006": "Buffault",
-    "t007": "18h–20h",
-    "t008": "Samedi<br>Chessboxing",
-    "t009": "24 rue Buffault · Paris 9e ↗",
-    "t010": "<strong>Une salle mythique.</strong> En 1985, José Chacon, boxeur amateur venu de Cadix, arrache à la Mairie une salle de boxe en plein 9e. « La plus belle salle de Paris », disait-il. Il y fonde le BAC 9, qui y donne toujours ses cours de boxe, savate et muay-thaï ; Souleymane Cissokho, futur médaillé olympique, y a fait ses gammes.",
-    "t011": "Depuis 2024, nous y avons installé nos échiquiers à trois pas des cordes. À la cloche, on n’a plus qu’à enjamber les cordes, descendre les quatre marches, pousser une grande expiration… et retrouver la concentration absolue qui rend ce sport si spécial.",
-    "t012": "Ring",
-    "t013": "Sacs",
-    "t014": "Échiquiers",
-    "t015": "Sparring",
-    "t016": "Le ring",
-    "t017": "Le sac",
-    "t018": "Le coin échecs",
-    "t019": "La bande"
-  },
-  "s03": {
-    "t020": "Faire du chessboxing, c’est devenir <span style=\"white-space:nowrap\"><span>« maître des coups »</span></span>"
-  },
-  "s04": {
-    "t021": "Le dimanche matin",
-    "t022": "La Camilienne",
-    "t023": "Le dimanche, on revient aux bases : appuis, garde, enchaînements. Encadré par notre coach, l’un des plus bienveillants du marché. Entre deux séries, on enlève les gants et on reprend une partie, pour travailler la concentration après l’effort.",
-    "t024": "Au Chessboxing Paris, il y a toujours un échiquier !",
-    "t025": "10h–12h",
-    "t026": "Dimanche<br>Boxe technique",
-    "t027": "La Camilienne · Paris 12e ↗"
-  },
-  "s05": {
-    "t028": "Séance découverte sur parrainage",
-    "t029": "Venez voir par vous-même",
-    "t030": "Voir nos formules",
-    "t031": "Nous écrire"
-  }
+ "s01": {
+  "t001": "Chessboxing Paris",
+  "t002": "Nos salles",
+  "t003": "Notre ring, c’est l’échiquier.<br><span>Nos échiquiers sont nos rings.</span>",
+  "t004": "Le chessboxing est économe : <strong>un peu de bois, un peu de cuir</strong>. Mais Paris réclame le meilleur. Depuis 2019, nous avons noué <strong>de magnifiques partenariats</strong>, et vous pouvez maintenant en profiter.",
+  "i001": "img/salles/buffault-salle.jpg"
+ },
+ "s02": {
+  "t005": "Le samedi en fin d’après-midi",
+  "t006": "Buffault",
+  "t007": "18h–20h",
+  "t008": "Samedi<br>Chessboxing",
+  "t009": "24 rue Buffault · Paris 9e ↗",
+  "t010": "<strong>Une salle mythique.</strong> En 1985, José Chacon, boxeur amateur venu de Cadix, arrache à la Mairie une salle de boxe en plein 9e. « La plus belle salle de Paris », disait-il. Il y fonde le BAC 9, qui y donne toujours ses cours de boxe, savate et muay-thaï ; Souleymane Cissokho, futur médaillé olympique, y a fait ses gammes.",
+  "t011": "Depuis 2024, nous y avons installé nos échiquiers à trois pas des cordes. À la cloche, on n’a plus qu’à enjamber les cordes, descendre les quatre marches, pousser une grande expiration… et retrouver la concentration absolue qui rend ce sport si spécial.",
+  "t012": "Ring",
+  "t013": "Sacs",
+  "t014": "Échiquiers",
+  "t015": "Sparring",
+  "t016": "Le ring",
+  "t017": "Le sac",
+  "t018": "Le coin échecs",
+  "t019": "La bande",
+  "i002": "img/salles/buffault-ring.jpg",
+  "i003": "img/salles/buffault-sac.jpg",
+  "i004": "img/salles/buffault-roi.jpg",
+  "i005": "img/salles/buffault-gants-echecs.jpg",
+  "i006": "img/salles/buffault-entrainement.jpg",
+  "i007": "img/salles/buffault-echiquiers.jpg",
+  "i008": "img/salles/buffault-groupe.jpg"
+ },
+ "s03": {
+  "t020": "Faire du chessboxing, c’est devenir <span style=\"white-space:nowrap\"><span>« maître des coups »</span></span>"
+ },
+ "s04": {
+  "t021": "Le dimanche matin",
+  "t022": "La Camilienne",
+  "t023": "Le dimanche, on revient aux bases : appuis, garde, enchaînements. Encadré par notre coach, l’un des plus bienveillants du marché. Entre deux séries, on enlève les gants et on reprend une partie, pour travailler la concentration après l’effort.",
+  "t024": "Au Chessboxing Paris, il y a toujours un échiquier !",
+  "t025": "10h–12h",
+  "t026": "Dimanche<br>Boxe technique",
+  "t027": "La Camilienne · Paris 12e ↗",
+  "i009": "img/salles/camilienne-partie.jpg",
+  "i010": "img/salles/camilienne-pendule.jpg"
+ },
+ "s05": {
+  "t028": "Séance découverte sur parrainage",
+  "t029": "Venez voir par vous-même",
+  "t030": "Voir nos formules",
+  "t031": "Nous écrire"
+ }
 }

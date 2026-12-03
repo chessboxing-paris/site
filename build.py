@@ -23,6 +23,26 @@ COMP = [("competitions/comp-titions-de-chessboxing", "Compétitions de chessboxi
         ("competitions/calendrier", "Calendrier 2026-2027"), ("competitions/database", "Base de données"),
         ("competitions/wcbo-2026", "Worlds WCBO 2026")]
 
+# Pages créées dans Pages CMS (content/nouvelles-pages/*.json), ajoutées au menu choisi
+import unicodedata
+
+
+def slug(t):
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-") or "page"
+
+
+NOUVELLES = []
+for f in sorted((ROOT / "content" / "nouvelles-pages").glob("*.json")):
+    d = json.loads(f.read_text(encoding="utf-8"))
+    if not d.get("titre"):
+        continue
+    rub = {"Vie du club": ("vie-du-club/", VIE), "Compétitions": ("competitions/", COMP)}.get(d.get("menu"), ("", None))
+    path = rub[0] + slug(d.get("adresse") or d["titre"])
+    NOUVELLES.append((path, d))
+    if rub[1] is not None and not any(h == path for h, _ in rub[1]):
+        rub[1].append((path, d["titre"]))
+
 
 def header(current, p):
     def grp(label, items):
@@ -130,6 +150,7 @@ def textes(name):
         v = vals.get(m.group(1)) or ""
         return re.sub(r'&(?![A-Za-z]+;|#[0-9]+;|#x[0-9a-fA-F]+;)', '&amp;', v)
     out = re.sub(r'\{\{T:(t[0-9]+)\}\}', val, tpl)
+    out = re.sub(r'\{\{I:(i[0-9]+)\}\}', lambda m: "{{P}}" + (vals.get(m.group(1)) or "").lstrip("/"), out)
     return embed(name, out)
 
 
@@ -213,6 +234,24 @@ page("competitions/database", "Base de données des combattants · Chessboxing P
 page("competitions/wcbo-2026", "Championnats du monde WCBO 2026 · Chessboxing Paris",
      "Championnats du monde de chessboxing WCBO 2026 à Istanbul : tableaux et résultats.",
      textes("competitions-wcbo-2026.html"), keywords=KEYWORDS, own=False)
+
+GEN = ROOT / "outils" / "pages-generees.txt"
+avant = set(GEN.read_text().split()) if GEN.exists() else set()
+faites = []
+for path, d in NOUVELLES:
+    if (ROOT / (path + ".html")).exists() and path + ".html" not in avant:
+        print("ignorée (adresse déjà prise) :", path)
+        continue
+    photo = f'<img src="{accueil.img(d["photo"])}" alt="" style="width:100%;border-radius:14px;margin:0 0 30px">' if d.get("photo") else ""
+    contenu = re.sub(r'(src|href)="/?(img/)', r'\1="{{P}}\2', accueil.rich(d.get("contenu") or ""))
+    corps = (f'<section class="s-texte s-libre"><div class="s-wrap s-col"><div class="s-kick">{accueil.e(d.get("menu") if d.get("menu") in ("Vie du club", "Compétitions") else "Chessboxing Paris")}</div>'
+             f'<h1 style="font-size:clamp(44px,7vw,84px);margin:10px 0 26px">{accueil.e(d["titre"])}</h1>{photo}{contenu}</div></section>')
+    page(path, d["titre"] + " · Chessboxing Paris", accueil.e(d.get("description") or d["titre"]), corps, css="accueil.css", keywords=KEYWORDS)
+    faites.append(path + ".html")
+for vieille in avant - set(faites):
+    (ROOT / vieille).unlink(missing_ok=True)
+    print("supprimée", vieille)
+GEN.write_text("".join(x + "\n" for x in sorted(faites)))
 
 page("mentions-legales-2", "Mentions légales · Chessboxing Paris",
      "Mentions légales du site de l'association CHESSBOXING PARIS.",
