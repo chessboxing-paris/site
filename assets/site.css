@@ -1,0 +1,43 @@
+/* CHESSBOXING PARIS · styles communs */
+:root{--or:#F2B54F;--ink:#111827;--noir:#0b0b0c;--os:#f6f1e7;--gris:#6b6459;--trait:#e5dfd3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Roboto,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Passion One",Impact,sans-serif;font-weight:700;line-height:.95;letter-spacing:.01em;margin:0}
+p{margin:0 0 1em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.kick{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
+.btn{display:inline-block;background:var(--or);color:var(--noir);text-decoration:none;font-weight:700;border-radius:40px;padding:13px 26px;font-size:16px;border:2px solid var(--or);transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;z-index:99;background:#fff;padding:8px}
+
+/* En-tête */
+.top{background:var(--noir);color:#fff;position:sticky;top:0;z-index:50}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:80px}
+.top .logo img{height:60px;width:auto}
+.top nav{display:flex;align-items:center;gap:26px}
+.top nav a{text-decoration:none;font-weight:500;font-size:15px}
+.top nav a:hover,.top nav a[aria-current]{color:var(--or)}
+.top nav .btn{padding:8px 18px;font-size:14px;color:var(--noir)}
+.top .soc{display:flex;gap:14px}
+.top .soc svg{width:22px;height:22px;fill:currentColor}
+.burger{display:none;background:none;border:0;color:#fff;padding:8px;cursor:pointer}
+.burger svg{width:26px;height:26px;fill:currentColor}
+@media (max-width:900px){
+  .burger{display:block}
+  .top nav{display:none;position:absolute;left:0;right:0;top:80px;background:var(--noir);flex-direction:column;align-items:flex-start;gap:18px;padding:20px 20px 28px;border-top:1px solid #222}
+  .top.open nav{display:flex}
+}
+
+/* Pied de page */
+.foot{background:var(--noir);color:#d9d3c7;padding:56px 0 40px;font-size:14px}
+.foot .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:start}
+.foot img{height:110px;width:auto}
+.foot a{color:#fff}
+.foot .links{display:flex;flex-direction:column;gap:8px;text-align:right}
+.foot .small{color:#8f887c;margin-top:10px}
+@media (max-width:760px){.foot .wrap{grid-template-columns:1fr}.foot .links{text-align:left}}
