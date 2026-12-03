@@ -1,0 +1,76 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+<style id="cbp-db-styles">
+#cbp-db{--or:#F2B54F;--ink:#111827;--noir:#0b0b0c;--os:#f6f1e7;--gris:#6b6459;--trait:#e5dfd3;
+  font-family:Roboto,system-ui,-apple-system,sans-serif;color:#fff;background-color:#0b0b0c !important;line-height:1.5;-webkit-font-smoothing:antialiased;text-align:left;overflow-x:clip}
+#cbp-db *,#cbp-db *::before,#cbp-db *::after{box-sizing:border-box}
+#cbp-db h1,#cbp-db p{margin:0}
+#cbp-db .wrap{max-width:1320px;margin:0 auto;padding:28px 20px 36px}
+#cbp-db .bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px;margin-bottom:18px}
+#cbp-db .kick{font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
+#cbp-db h1{font-family:"Passion One",Impact,sans-serif;font-weight:700;font-size:clamp(34px,5vw,56px);line-height:.95;color:#fff !important;margin-top:6px}
+#cbp-db .sub{font-size:15px;color:#d9d3c7 !important;margin-top:6px;max-width:640px}
+#cbp-db .acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#cbp-db .btn{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:9px 18px;font-family:Roboto,sans-serif;font-size:13.5px;font-weight:700;cursor:pointer;text-decoration:none !important;transition:transform .18s,background .18s,color .18s,border-color .18s;border:1.5px solid transparent}
+#cbp-db .btn:hover{transform:translateY(-1px)}
+#cbp-db .btn.gold{background-color:#F2B54F !important;color:#111827 !important}
+#cbp-db .btn.ghost{background-color:#16161a !important;color:#fff !important;border-color:#2f2e2c}
+#cbp-db .btn.ghost:hover{border-color:var(--or);color:var(--or) !important}
+#cbp-db .frame-box{position:relative;width:100%;height:min(84vh,920px);min-height:640px;border-radius:16px;overflow:hidden;border:1.5px solid #2c2b29;background-color:#141418 !important;box-shadow:0 20px 50px rgba(0,0,0,.45);transition:height .25s ease}
+#cbp-db .frame-box.is-tall{height:1200px}
+#cbp-db .frame-box iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+#cbp-db .loader{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(11,11,12,.92);color:#e6e0d4;font-size:14.5px;transition:opacity .3s ease;pointer-events:none}
+#cbp-db .loader.is-done{opacity:0;visibility:hidden}
+#cbp-db .spin{width:34px;height:34px;border-radius:50%;border:3px solid rgba(242,181,79,.22);border-top-color:#F2B54F;animation:cbpDbSpin .8s linear infinite}
+@keyframes cbpDbSpin{to{transform:rotate(360deg)}}
+#cbp-db .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;margin-top:14px;font-size:13px;color:#a39b8c}
+#cbp-db .foot a{color:var(--or) !important;font-weight:700;text-decoration:none}
+#cbp-db .foot a:hover{text-decoration:underline}
+@media (max-width:640px){
+  #cbp-db .wrap{padding:20px 12px 28px}
+  #cbp-db .frame-box{height:76vh;min-height:520px;border-radius:12px}
+  #cbp-db .btn{padding:8px 14px;font-size:13px}
+}
+</style>
+<div id="cbp-db" lang="fr">
+  <div class="wrap">
+    <div class="bar">
+      <div>
+        <div class="kick">Base de donn&eacute;es internationale &middot; chessboxing.info</div>
+        <h1>Les combattants</h1>
+        <p class="sub">Recherchez les palmar&egrave;s, combats et profils des chessboxeurs recens&eacute;s dans la base internationale.</p>
+      </div>
+      <div class="acts">
+        <button type="button" class="btn ghost" id="cbp-db-size" aria-pressed="false">Agrandir la vue</button>
+        <a class="btn gold" href="https://www.chessboxing.info/fighters/" target="_blank" rel="noopener">Ouvrir chessboxing.info &#x2197;</a>
+      </div>
+    </div>
+    <div class="frame-box" id="cbp-db-box">
+      <div class="loader" id="cbp-db-load" aria-live="polite">
+        <span class="spin" aria-hidden="true"></span>
+        <span>Chargement de la base de donn&eacute;es chessboxing.info&hellip;</span>
+      </div>
+      <iframe id="cbp-db-if" src="https://www.chessboxing.info/fighters/" title="Base de donn&eacute;es des combattants de chessboxing &mdash; chessboxing.info" loading="eager" referrerpolicy="no-referrer-when-downgrade" allow="fullscreen"></iframe>
+    </div>
+    <div class="foot">
+      <span>Source : <strong>chessboxing.info</strong> &mdash; Base de donn&eacute;es internationale du chessboxing.</span>
+      <span>Probl&egrave;me d&rsquo;affichage ? <a href="https://www.chessboxing.info/fighters/" target="_blank" rel="noopener">Ouvrir la page en plein &eacute;cran &#x2197;</a></span>
+    </div>
+  </div>
+</div>
+<script>(function(){
+"use strict";
+var box=document.getElementById("cbp-db-box"),fr=document.getElementById("cbp-db-if"),ld=document.getElementById("cbp-db-load"),bt=document.getElementById("cbp-db-size");
+if(!box||!fr)return;
+function done(){if(ld)ld.classList.add("is-done");}
+fr.addEventListener("load",done);
+setTimeout(done,6000);
+if(bt){
+  bt.addEventListener("click",function(){
+    var tall=box.classList.toggle("is-tall");
+    bt.setAttribute("aria-pressed",tall?"true":"false");
+    bt.textContent=tall?"Hauteur standard":"Agrandir la vue";
+  });
+}
+})();</script>
