@@ -78,3 +78,6 @@ section h2{font-size:clamp(40px,6vw,68px);margin-bottom:22px}
 .contact .btn{justify-self:start;cursor:pointer}
 .contact .hp{display:none}
 .contact .alt{margin-top:22px;color:var(--gris)}
+
+.insta{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:30px;align-items:start}
+.insta .instagram-media{min-width:0!important;width:100%!important;margin:0!important}

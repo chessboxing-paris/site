@@ -15,20 +15,28 @@ IG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4
 WA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>'
 BURGER = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75zM2 10a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 10zm0 5.25a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75z"/></svg>'
 
-NAV = [("nos-salles", "Nos salles"), ("comp-titions-de-chessboxing", "Compétitions"),
-       ("./#formules", "Formules"), ("./#contact", "Contact")]
+VIE = [("vie-du-club/nos-salles", "Nos salles"), ("vie-du-club/nos-champions", "Nos champions"),
+       ("vie-du-club/ig-chessboxingparis", "Notre Instagram")]
+COMP = [("competitions/comp-titions-de-chessboxing", "Compétitions de chessboxing"), ("competitions/regles", "Règles"),
+        ("competitions/calendrier", "Calendrier 2026-2027"), ("competitions/database", "Base de données"),
+        ("competitions/wcbo-2026", "Worlds WCBO 2026")]
 
 
-def header(current):
-    links = "".join(
-        f'<a href="{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in NAV)
+def header(current, p):
+    def grp(label, items):
+        sub = "".join(f'<a href="{p}{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in items)
+        on = " on" if any(h == current for h, _ in items) else ""
+        return f'<div class="grp{on}"><span class="gl" tabindex="0">{label}</span><div class="sub">{sub}</div></div>'
     return f'''<a class="skip" href="#main">Aller au contenu</a>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="./"><img src="img/logo.png" alt="Chessboxing Paris" width="150" height="60"></a>
+    <a class="logo" href="{p}./"><img src="{p}img/logo.png" alt="Chessboxing Paris" width="150" height="60"></a>
     <button class="burger" aria-label="Menu" aria-expanded="false">{BURGER}</button>
     <nav>
-      {links}
+      {grp("Vie du club", VIE)}
+      {grp("Compétitions", COMP)}
+      <a href="{p}./#formules">Formules</a>
+      <a href="{p}./#contact">Contact</a>
       <span class="soc"><a href="https://instagram.com/chessboxingparis" target="_blank" rel="noopener" aria-label="Instagram">{IG}</a><a href="https://chat.whatsapp.com/HmdaGqhkMjO8ZLsoGLKDnB" target="_blank" rel="noopener" aria-label="WhatsApp">{WA}</a></span>
       <a class="btn" href="https://pendule.chessboxingparis.com/" target="_blank" rel="noopener">Teste notre pendule</a>
     </nav>
@@ -36,9 +44,10 @@ def header(current):
 </header>'''
 
 
-FOOTER = f'''<footer class="foot">
+def footer(p):
+    return f'''<footer class="foot">
   <div class="wrap">
-    <img src="img/logo-carre.jpg" alt="Chessboxing Paris" width="110" height="110" loading="lazy">
+    <img src="{p}img/logo-carre.jpg" alt="Chessboxing Paris" width="110" height="110" loading="lazy">
     <div>
       <p>CHESSBOXING PARIS · Association loi 1901 · RNA W942010328<br>54 rue Jean‑Baptiste Pigalle, 75009 Paris</p>
       <p class="small">© 2019-2026 Chessboxing Paris. Tous droits réservés.</p>
@@ -47,7 +56,7 @@ FOOTER = f'''<footer class="foot">
       <a href="mailto:{EMAIL}">{EMAIL}</a>
       <a href="https://instagram.com/chessboxingparis" target="_blank" rel="noopener">Instagram</a>
       <a href="https://leaderboard.chessboxingparis.com/" target="_blank" rel="noopener">Classement échecs</a>
-      <a href="mentions-legales-2">Mentions légales</a>
+      <a href="{p}mentions-legales-2">Mentions légales</a>
     </div>
   </div>
 </footer>
@@ -57,11 +66,18 @@ document.querySelectorAll('.top nav a').forEach(function(a){{a.addEventListener(
 </script>'''
 
 
-def page(slug, title, desc, body, css="", keywords="", jsonld=None, nav=None, og_type="website"):
-    url = DOMAIN + ("/" + slug if slug else "/")
+SITEMAP = []
+
+
+def page(path, title, desc, body, css="", keywords="", jsonld=None, index=False):
+    """path = URL sans slash initial ('' = accueil). index=True -> path/index.html (URL path/)."""
+    depth = path.count("/") + (1 if index else 0)
+    p = "../" * depth
+    body = body.replace("{{P}}", p)
+    url = DOMAIN + "/" + path + ("/" if index and path else "")
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>\n' if jsonld else ""
     kw = f'<meta name="keywords" content="{keywords}">\n' if keywords else ""
-    extra = f'<link rel="stylesheet" href="assets/{css}">\n' if css else ""
+    extra = f'<link rel="stylesheet" href="{p}assets/{css}">\n' if css else ""
     html = f'''<!doctype html>
 <html lang="fr">
 <head>
@@ -70,7 +86,7 @@ def page(slug, title, desc, body, css="", keywords="", jsonld=None, nav=None, og
 <title>{title}</title>
 <meta name="description" content="{desc}">
 {kw}<link rel="canonical" href="{url}">
-<meta property="og:type" content="{og_type}">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="Chessboxing Paris">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="{title}">
@@ -79,36 +95,43 @@ def page(slug, title, desc, body, css="", keywords="", jsonld=None, nav=None, og
 <meta property="og:image" content="{DOMAIN}/img/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0b0c">
-<link rel="icon" href="img/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" href="{p}img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="{p}img/apple-touch-icon.png">
 {FONTS}
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="{p}assets/site.css">
 {extra}{ld}</head>
 <body>
-{header(nav)}
+{header(path, p)}
 <main id="main">
 {body}
 </main>
-{FOOTER}
+{footer(p)}
 </body>
 </html>
 '''
-    out = ROOT / ((slug or "index") + ".html")
+    out = ROOT / (path + "/index.html" if index and path else (path or "index") + ".html")
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")
-    print("écrit", out.name)
+    SITEMAP.append(url)
+    print("écrit", out.relative_to(ROOT))
 
 
 def embed(name):
-    """Bloc HTML fait pour Durable -> contenu de page (images locales, liens internes)."""
-    s = (SRC / name).read_text(encoding="utf-8")
-    s = re.sub(r'<!--.*?-->\s*', '', s, count=1, flags=re.S)
+    """Bloc HTML collé dans Durable -> contenu de page (images locales, liens relatifs)."""
+    s = (SRC / "embeds" / name).read_text(encoding="utf-8")
     s = re.sub(r'<link [^>]*fonts\.(googleapis|gstatic)\.com[^>]*>\s*', '', s)
-    s = re.sub(r'https://cdn\.jsdelivr\.net/gh/Lassolas/chessboxing_pendule@[0-9a-f]+/site/salles/', 'img/salles/', s)
-    s = re.sub(r'https://cdn\.jsdelivr\.net/gh/Lassolas/chessboxing_pendule@[0-9a-f]+/site/competitions/', 'img/competitions/', s)
-    s = re.sub(r'https://cdn\.jsdelivr\.net/gh/Lassolas/chessboxing_pendule@[0-9a-f]+/logo-glove\.png', 'img/logo-gant.png', s)
-    s = s.replace('https://chessboxingparis.com/#68498da60573f056cf4cf4cf" target="_top"', './#formules"')
+    s = re.sub(r'https://cdn\.jsdelivr\.net/gh/Lassolas/chessboxing_pendule@[0-9a-f]+/site/(salles|competitions)/', r'{{P}}img/\1/', s)
+    s = re.sub(r'https://cdn\.jsdelivr\.net/gh/Lassolas/chessboxing_pendule@[0-9a-f]+/logo-glove\.png', '{{P}}img/logo-gant.png', s)
+    s = re.sub(r'https://lh3\.googleusercontent\.com/d/([A-Za-z0-9_-]+)(=[a-z0-9-]+)?', r'{{P}}img/drive/\1.jpg', s)
+    s = re.sub(r'https://drive\.google\.com/thumbnail\?id=([A-Za-z0-9_-]+)(&(amp;)?sz=[a-z0-9-]+)?', r'{{P}}img/drive/\1.jpg', s)
+    s = s.replace('https://lh7-rt.googleusercontent.com/docsz/AD_4nXcuQJWKFOfSh1Kzyk9MllFmCC_9mSVOHNA5KosUb7HrdZVOvPkSGbYGV5esWquXvHHwxYhQuW8sTchad6kobu0cmJvJojO8iufS60d2ufajoN2_aSQ8TFRx0csc-23cyXy9F8n8cNeF6TAK-9MPuA=s1200?key=c0ZYO3j-QTgBTQJUoOaFFQ', '{{P}}img/drive/docs-1.jpg')
+    s = s.replace('https://lh7-rt.googleusercontent.com/docsz/AD_4nXd376Mga9Jnu64GtYuV_lBKsgI4vRnHMsZpD_u5c-EORbUa6c_pS4ZXbZrBvXl8DU56cvOP_lliqy2XVdH9nTR3He02v9iE6MV_x7U9d9jyaM9AszTcYr71s7pGdoToOaCryHyGshDMAkPi_VEJIFk=s1200?key=c0ZYO3j-QTgBTQJUoOaFFQ', '{{P}}img/drive/docs-2.jpg')
+    s = s.replace('https://chessboxingparis.com/#68498da60573f056cf4cf4cf', '{{P}}./#formules')
+    s = re.sub(r'https://(www\.)?chessboxingparis\.com/([^"\'\s#)]*)', lambda m: '{{P}}' + (m.group(2) or './'), s)
+    s = s.replace(' target="_top"', '')
     s = s.replace('mailto:chessboxingparis@gmail.com', 'mailto:' + EMAIL)
-    assert 'jsdelivr' not in s and '_top' not in s, name
+    for bad in (r'jsdelivr', r'googleusercontent\.com/d', r'thumbnail\?id=[A-Za-z0-9]', r'chessboxingparis\.com/'):
+        assert not re.search(bad, s), (name, bad)
     return s
 
 
@@ -125,27 +148,60 @@ ORG = {
     "sameAs": ["https://instagram.com/chessboxingparis", "https://www.youtube.com/@ifc_tv"],
 }
 
+
+def hub(title, items):
+    links = "".join(f'<a class="btn ghost" href="{{{{P}}}}{h}">{t}</a>' for h, t in items)
+    return f'<section><div class="wrap"><h1 style="font-size:clamp(48px,8vw,96px);margin-bottom:30px">{title}</h1><div class="btns">{links}</div></div></section>'
+
+
+INSTA = ["DgBxs0eop31", "Dco3VckN-U9", "DcGhNyChSfr", "DbprEt3NckY", "DbV0cu9NyF9", "Dazqix5tEJd"]
+insta = ('<section><div class="wrap"><div class="kick">Instagram</div>'
+         '<h1 style="font-size:clamp(48px,8vw,96px);margin:10px 0 20px">Suivez la vie du club</h1>'
+         '<p><a class="btn" href="https://www.instagram.com/chessboxingparis/" target="_blank" rel="noopener">@chessboxingparis</a></p>'
+         '<div class="insta">' + "".join(
+             f'<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/{c}/" data-instgrm-version="14"><a href="https://www.instagram.com/p/{c}/" target="_blank" rel="noopener">Voir la publication sur Instagram</a></blockquote>'
+             for c in INSTA) + '</div></div></section>\n<script async src="https://www.instagram.com/embed.js"></script>')
+
+# --- Pages ---
 page("", "Chessboxing Paris",
      "Rejoignez le Chessboxing Paris, un club en plein essor qui rassemble vos passions : les échecs, la boxe, et ce sport unique et inédit qui combine les deux. Découvrez le chessboxing, sport inventé par Enki Bilal en 1992.",
      (SRC / "accueil.html").read_text(encoding="utf-8"), css="accueil.css", keywords=KEYWORDS, jsonld=ORG)
 
-page("nos-salles", "Nos salles · Chessboxing Paris",
+page("vie-du-club", "Vie du club · Chessboxing Paris", "Salles, champions et actualités du club Chessboxing Paris.",
+     hub("Vie du club", VIE), css="accueil.css", index=True)
+page("vie-du-club/nos-salles", "Nos salles · Chessboxing Paris",
      "Où s'entraîner au chessboxing à Paris : le centre sportif Buffault (Paris 9e) le samedi et La Camilienne (Paris 12e) le dimanche matin.",
-     embed("nos-salles.html"), keywords=KEYWORDS, nav="nos-salles")
+     embed("vie-du-club-nos-salles.html"), keywords=KEYWORDS)
+page("vie-du-club/nos-champions", "Nos champions du monde · Chessboxing Paris",
+     "Depuis 2022, Chessboxing Paris a formé plusieurs championnes et champions du monde de chessboxing WCBO. Retour en images sur leurs titres.",
+     embed("vie-du-club-nos-champions.html"), keywords=KEYWORDS)
+page("vie-du-club/ig-chessboxingparis", "Notre Instagram · Chessboxing Paris",
+     "Suivez la vie du club Chessboxing Paris sur Instagram : entraînements, combats et coulisses.", insta, css="accueil.css")
 
-page("comp-titions-de-chessboxing", "Les compétitions de chessboxing · Chessboxing Paris",
-     "Galas, interclubs, Intellectual Fight Club, championnats du monde : les règles et le parcours des combattants de Chessboxing Paris en compétition.",
-     embed("competitions.html"), keywords=KEYWORDS, nav="comp-titions-de-chessboxing")
+page("competitions", "Compétitions · Chessboxing Paris", "Compétitions, règles, calendrier et résultats du chessboxing pour les combattants de Chessboxing Paris.",
+     hub("Compétitions", COMP), css="accueil.css", index=True)
+page("competitions/comp-titions-de-chessboxing", "Les compétitions de chessboxing · Chessboxing Paris",
+     "Galas, interclubs, Intellectual Fight Club, championnats du monde : le parcours des combattants de Chessboxing Paris en compétition.",
+     embed("competitions-comp-titions-de-chessboxing.html"), keywords=KEYWORDS)
+page("competitions/regles", "Règles du chessboxing · Chessboxing Paris",
+     "Les règles du chessboxing : rounds d'échecs et de boxe, temps de jeu, catégories, comptes et avertissements.",
+     embed("competitions-regles.html"), keywords=KEYWORDS)
+page("competitions/calendrier", "Calendrier des compétitions 2026-2027 · Chessboxing Paris",
+     "Le calendrier 2026-2027 des compétitions de chessboxing : galas, interclubs, Intellectual Fight Club et championnats.",
+     embed("competitions-calendrier.html"), keywords=KEYWORDS)
+page("competitions/database", "Base de données des combattants · Chessboxing Paris",
+     "Les combattants de Chessboxing Paris et leurs résultats en compétition de chessboxing.",
+     embed("competitions-database.html"), keywords=KEYWORDS)
+page("competitions/wcbo-2026", "Championnats du monde WCBO 2026 · Chessboxing Paris",
+     "Championnats du monde de chessboxing WCBO 2026 à Istanbul : tableaux et résultats.",
+     embed("competitions-wcbo-2026.html"), keywords=KEYWORDS)
 
 page("mentions-legales-2", "Mentions légales · Chessboxing Paris",
      "Mentions légales du site de l'association CHESSBOXING PARIS.",
      (SRC / "mentions-legales.html").read_text(encoding="utf-8"), css="accueil.css")
 
-# Sitemap
-pages = ["", "nos-salles", "comp-titions-de-chessboxing", "mentions-legales-2"]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-for p in pages:
-    sm.append(f"  <url><loc>{DOMAIN}/{p}</loc></url>")
+sm += [f"  <url><loc>{u}</loc></url>" for u in SITEMAP]
 sm.append("</urlset>\n")
 (ROOT / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
 print("écrit sitemap.xml")
