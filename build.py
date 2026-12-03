@@ -316,18 +316,30 @@ def medias_html():
         cartes = ""
         for x in items:
             v = yt(x.get("lien"))
-            vign = (f'<img src="https://i.ytimg.com/vi/{v}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">' if v else "")
-            cartes += (f'<a class="m-c{" m-v" if v else ""}" href="{e(x.get("lien"))}" target="_blank" rel="noopener">{vign}<span class="m-t">'
+            src = f"https://i.ytimg.com/vi/{v}/hqdefault.jpg" if v else (x.get("image") or "")
+            if src and not src.startswith("http"):
+                src = accueil.img(src)
+            # repli : le nom du média sur fond sombre, visible si l'image manque ou ne charge pas
+            vign = (f'<span class="m-i m-{typ[:3].lower()}"><span class="m-f">{e(x.get("media"))}</span>'
+                    + (f'<img src="{e(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' if src else "")
+                    + ("<span class=\"m-p\" aria-hidden=\"true\">&#9654;</span>" if v else "") + "</span>")
+            cartes += (f'<a class="m-c" href="{e(x.get("lien"))}" target="_blank" rel="noopener">{vign}<span class="m-t">'
                        f'<span class="m-o">{e(x.get("media"))} · {quand(x)}</span><strong>{e(x.get("titre"))}</strong>'
                        f'<span class="m-q">{e(x.get("qui"))}</span></span></a>')
         blocs += f'<h2>{titre} <span class="m-n">{len(items)}</span></h2><div class="m-g">{cartes}</div>'
-    style = ("<style>.m-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:0 0 40px}"
-             ".m-c{display:flex;flex-direction:column;background:#fff;border:1px solid var(--trait);border-radius:14px;overflow:hidden;color:var(--ink);text-decoration:none;transition:transform .15s,border-color .15s}"
-             ".m-c:hover{transform:translateY(-2px);border-color:var(--or)}.m-c img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:0;display:block}"
-             ".m-t{display:flex;flex-direction:column;gap:6px;padding:16px 18px 18px}.m-t strong{font-size:17px;line-height:1.3}"
-             ".m-o{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gris)}"
-             ".m-q{font-size:14px;color:var(--gris)}.m-n{font-size:.5em;color:var(--or);vertical-align:middle}</style>")
-    return (f'<section class="s-texte s-libre" data-cms="page"><div class="s-wrap"><div><div class="s-kick">Vie du club</div>'
+    style = ("<style>.m-s{background:var(--noir);color:#f3efe7}.m-s h1,.m-s h2{color:#fff}.m-s p{color:#cfc7b8}"
+             ".m-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin:0 0 44px}"
+             ".m-c{display:flex;flex-direction:column;background:#161618;border:1px solid #2a2a2d;border-radius:14px;overflow:hidden;color:#f3efe7!important;text-decoration:none!important;transition:transform .15s,border-color .15s}"
+             ".m-c:hover{transform:translateY(-3px);border-color:var(--or)}"
+             ".m-i{position:relative;display:block;aspect-ratio:16/9;background:linear-gradient(135deg,#25221d,#0f0f10);overflow:hidden}"
+             ".m-ins{background:linear-gradient(135deg,#833ab4,#c13584 45%,#f77737)}.m-pod{background:linear-gradient(135deg,#3a2a10,#0f0f10)}"
+             ".m-f{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:16px;text-align:center;font-family:\"Passion One\",Impact,sans-serif;font-size:28px;line-height:1.05;color:var(--or)}"
+             ".m-ins .m-f{color:#fff}.m-i img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:0}"
+             ".m-p{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(11,11,12,.75);color:var(--or);display:flex;align-items:center;justify-content:center;font-size:20px;padding-left:4px}"
+             ".m-t{display:flex;flex-direction:column;gap:6px;padding:16px 18px 18px}.m-t strong{font-size:17px;line-height:1.3;color:#fff}"
+             ".m-o{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--or)}"
+             ".m-q{font-size:14px;color:#a39d92}.m-n{font-size:.5em;color:var(--or);vertical-align:middle}</style>")
+    return (f'<section class="s-texte s-libre m-s" data-cms="page"><div class="s-wrap"><div><div class="s-kick">Vie du club</div>'
             f'<h1 style="font-size:clamp(44px,7vw,84px);margin:10px 0 18px">{e(d.get("titre") or "Médias")}</h1>'
             f'<p style="margin:0 0 30px">{e(d.get("intro"))}</p>{style}{blocs}</div></div></section>')
 
