@@ -25,34 +25,34 @@ COMP = [("competitions/comp-titions-de-chessboxing", "Compétitions de chessboxi
 def header(current, p):
     def grp(label, items):
         sub = "".join(f'<a href="{p}{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in items)
-        on = " on" if any(h == current for h, _ in items) else ""
-        return f'<div class="grp{on}"><span class="gl" tabindex="0">{label}</span><div class="sub">{sub}</div></div>'
-    return f'''<a class="skip" href="#main">Aller au contenu</a>
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="{p}./"><img src="{p}img/logo.png" alt="Chessboxing Paris" width="150" height="60"></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false">{BURGER}</button>
+        on = " s-on" if any(h == current for h, _ in items) else ""
+        return f'<div class="s-grp{on}"><span class="s-gl" tabindex="0">{label}</span><div class="s-sub">{sub}</div></div>'
+    return f'''<a class="s-skip" href="#main">Aller au contenu</a>
+<header class="s-top">
+  <div class="s-wrap">
+    <a class="s-logo" href="{p}./"><img src="{p}img/logo.png" alt="Chessboxing Paris" width="150" height="60"></a>
+    <button class="s-burger" aria-label="Menu" aria-expanded="false">{BURGER}</button>
     <nav>
       {grp("Vie du club", VIE)}
       {grp("Compétitions", COMP)}
       <a href="{p}./#formules">Formules</a>
       <a href="{p}./#contact">Contact</a>
-      <span class="soc"><a href="https://instagram.com/chessboxingparis" target="_blank" rel="noopener" aria-label="Instagram">{IG}</a><a href="https://chat.whatsapp.com/HmdaGqhkMjO8ZLsoGLKDnB" target="_blank" rel="noopener" aria-label="WhatsApp">{WA}</a></span>
-      <a class="btn" href="https://pendule.chessboxingparis.com/" target="_blank" rel="noopener">Teste notre pendule</a>
+      <span class="s-soc"><a href="https://instagram.com/chessboxingparis" target="_blank" rel="noopener" aria-label="Instagram">{IG}</a><a href="https://chat.whatsapp.com/HmdaGqhkMjO8ZLsoGLKDnB" target="_blank" rel="noopener" aria-label="WhatsApp">{WA}</a></span>
+      <a class="s-btn" href="https://pendule.chessboxingparis.com/" target="_blank" rel="noopener">Teste notre pendule</a>
     </nav>
   </div>
 </header>'''
 
 
 def footer(p):
-    return f'''<footer class="foot">
-  <div class="wrap">
+    return f'''<footer class="s-foot">
+  <div class="s-wrap">
     <img src="{p}img/logo-carre.jpg" alt="Chessboxing Paris" width="110" height="110" loading="lazy">
     <div>
       <p>CHESSBOXING PARIS · Association loi 1901 · RNA W942010328<br>54 rue Jean‑Baptiste Pigalle, 75009 Paris</p>
-      <p class="small">© 2019-2026 Chessboxing Paris. Tous droits réservés.</p>
+      <p class="s-small">© 2019-2026 Chessboxing Paris. Tous droits réservés.</p>
     </div>
-    <div class="links">
+    <div class="s-links">
       <a href="mailto:{EMAIL}">{EMAIL}</a>
       <a href="https://instagram.com/chessboxingparis" target="_blank" rel="noopener">Instagram</a>
       <a href="https://leaderboard.chessboxingparis.com/" target="_blank" rel="noopener">Classement échecs</a>
@@ -61,19 +61,21 @@ def footer(p):
   </div>
 </footer>
 <script>
-document.querySelector('.burger').onclick=function(){{var t=document.querySelector('.top');var o=t.classList.toggle('open');this.setAttribute('aria-expanded',o)}};
-document.querySelectorAll('.top nav a').forEach(function(a){{a.addEventListener('click',function(){{document.querySelector('.top').classList.remove('open')}})}});
+document.querySelector('.s-burger').onclick=function(){{var t=document.querySelector('.s-top');var o=t.classList.toggle('s-open');this.setAttribute('aria-expanded',o)}};
+document.querySelectorAll('.s-top nav a').forEach(function(a){{a.addEventListener('click',function(){{document.querySelector('.s-top').classList.remove('s-open')}})}});
 </script>'''
 
 
 SITEMAP = []
 
 
-def page(path, title, desc, body, css="", keywords="", jsonld=None, index=False):
+def page(path, title, desc, body, css="", keywords="", jsonld=None, index=False, own=True):
     """path = URL sans slash initial ('' = accueil). index=True -> path/index.html (URL path/)."""
     depth = path.count("/") + (1 if index else 0)
     p = "../" * depth
     body = body.replace("{{P}}", p)
+    if own:
+        body = f'<div class="s-c">\n{body}\n</div>'
     url = DOMAIN + "/" + path + ("/" if index and path else "")
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>\n' if jsonld else ""
     kw = f'<meta name="keywords" content="{keywords}">\n' if keywords else ""
@@ -150,15 +152,15 @@ ORG = {
 
 
 def hub(title, items):
-    links = "".join(f'<a class="btn ghost" href="{{{{P}}}}{h}">{t}</a>' for h, t in items)
-    return f'<section><div class="wrap"><h1 style="font-size:clamp(48px,8vw,96px);margin-bottom:30px">{title}</h1><div class="btns">{links}</div></div></section>'
+    links = "".join(f'<a class="s-btn s-ghost" href="{{{{P}}}}{h}">{t}</a>' for h, t in items)
+    return f'<section><div class="s-wrap"><h1 style="font-size:clamp(48px,8vw,96px);margin-bottom:30px">{title}</h1><div class="s-btns">{links}</div></div></section>'
 
 
 INSTA = ["DgBxs0eop31", "Dco3VckN-U9", "DcGhNyChSfr", "DbprEt3NckY", "DbV0cu9NyF9", "Dazqix5tEJd"]
-insta = ('<section><div class="wrap"><div class="kick">Instagram</div>'
+insta = ('<section><div class="s-wrap"><div class="s-kick">Instagram</div>'
          '<h1 style="font-size:clamp(48px,8vw,96px);margin:10px 0 20px">Suivez la vie du club</h1>'
-         '<p><a class="btn" href="https://www.instagram.com/chessboxingparis/" target="_blank" rel="noopener">@chessboxingparis</a></p>'
-         '<div class="insta">' + "".join(
+         '<p><a class="s-btn" href="https://www.instagram.com/chessboxingparis/" target="_blank" rel="noopener">@chessboxingparis</a></p>'
+         '<div class="s-insta">' + "".join(
              f'<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/{c}/" data-instgrm-version="14"><a href="https://www.instagram.com/p/{c}/" target="_blank" rel="noopener">Voir la publication sur Instagram</a></blockquote>'
              for c in INSTA) + '</div></div></section>\n<script async src="https://www.instagram.com/embed.js"></script>')
 
@@ -171,10 +173,10 @@ page("vie-du-club", "Vie du club · Chessboxing Paris", "Salles, champions et ac
      hub("Vie du club", VIE), css="accueil.css", index=True)
 page("vie-du-club/nos-salles", "Nos salles · Chessboxing Paris",
      "Où s'entraîner au chessboxing à Paris : le centre sportif Buffault (Paris 9e) le samedi et La Camilienne (Paris 12e) le dimanche matin.",
-     embed("vie-du-club-nos-salles.html"), keywords=KEYWORDS)
+     embed("vie-du-club-nos-salles.html"), keywords=KEYWORDS, own=False)
 page("vie-du-club/nos-champions", "Nos champions du monde · Chessboxing Paris",
      "Depuis 2022, Chessboxing Paris a formé plusieurs championnes et champions du monde de chessboxing WCBO. Retour en images sur leurs titres.",
-     embed("vie-du-club-nos-champions.html"), keywords=KEYWORDS)
+     embed("vie-du-club-nos-champions.html"), keywords=KEYWORDS, own=False)
 page("vie-du-club/ig-chessboxingparis", "Notre Instagram · Chessboxing Paris",
      "Suivez la vie du club Chessboxing Paris sur Instagram : entraînements, combats et coulisses.", insta, css="accueil.css")
 
@@ -182,19 +184,19 @@ page("competitions", "Compétitions · Chessboxing Paris", "Compétitions, règl
      hub("Compétitions", COMP), css="accueil.css", index=True)
 page("competitions/comp-titions-de-chessboxing", "Les compétitions de chessboxing · Chessboxing Paris",
      "Galas, interclubs, Intellectual Fight Club, championnats du monde : le parcours des combattants de Chessboxing Paris en compétition.",
-     embed("competitions-comp-titions-de-chessboxing.html"), keywords=KEYWORDS)
+     embed("competitions-comp-titions-de-chessboxing.html"), keywords=KEYWORDS, own=False)
 page("competitions/regles", "Règles du chessboxing · Chessboxing Paris",
      "Les règles du chessboxing : rounds d'échecs et de boxe, temps de jeu, catégories, comptes et avertissements.",
-     embed("competitions-regles.html"), keywords=KEYWORDS)
+     embed("competitions-regles.html"), keywords=KEYWORDS, own=False)
 page("competitions/calendrier", "Calendrier des compétitions 2026-2027 · Chessboxing Paris",
      "Le calendrier 2026-2027 des compétitions de chessboxing : galas, interclubs, Intellectual Fight Club et championnats.",
-     embed("competitions-calendrier.html"), keywords=KEYWORDS)
+     embed("competitions-calendrier.html"), keywords=KEYWORDS, own=False)
 page("competitions/database", "Base de données des combattants · Chessboxing Paris",
      "Les combattants de Chessboxing Paris et leurs résultats en compétition de chessboxing.",
-     embed("competitions-database.html"), keywords=KEYWORDS)
+     embed("competitions-database.html"), keywords=KEYWORDS, own=False)
 page("competitions/wcbo-2026", "Championnats du monde WCBO 2026 · Chessboxing Paris",
      "Championnats du monde de chessboxing WCBO 2026 à Istanbul : tableaux et résultats.",
-     embed("competitions-wcbo-2026.html"), keywords=KEYWORDS)
+     embed("competitions-wcbo-2026.html"), keywords=KEYWORDS, own=False)
 
 page("mentions-legales-2", "Mentions légales · Chessboxing Paris",
      "Mentions légales du site de l'association CHESSBOXING PARIS.",
