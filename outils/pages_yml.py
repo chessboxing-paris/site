@@ -24,6 +24,29 @@ def j(x):
     return json.dumps(x, ensure_ascii=False)
 
 
+def collection(name, label, path, ind, exemple):
+    """Pages créées dans Pages CMS : le dossier décide de la rubrique du menu (voir build.py)."""
+    return f"""{ind}- name: {name}
+{ind}  label: {label}
+{ind}  type: collection
+{ind}  path: {path}
+{ind}  subfolders: false
+{ind}  format: json
+{ind}  filename: "{{primary}}.json"
+{ind}  create: {{ label: Ajouter une page }}
+{ind}  view:
+{ind}    primary: titre
+{ind}    fields: [titre]
+{ind}  fields:
+{ind}    - {{ name: titre, label: Titre de la page, type: string, required: true, description: "Donne aussi l'adresse de la page ({exemple})." }}
+{ind}    - {{ name: description, label: Résumé pour Google (1 à 2 phrases), type: text }}
+{ind}    - {{ name: photo, label: Grande photo en haut (facultatif), type: image }}
+{ind}    - {{ name: contenu, label: Contenu, type: rich-text, options: {{ format: html }} }}"""
+
+
+NOUV = {"vie-du-club": ("pages-vie-du-club", "Autres pages (Vie du club)", "ex. Stage d'été -> /vie-du-club/stage-d-ete"),
+        "competitions": ("pages-competitions", "Autres pages (Compétitions)", "ex. Gala de Lyon -> /competitions/gala-de-lyon")}
+
 out = []
 for gkey, glabel, items in MENU:
     out += [f"  - name: {gkey}", f"    label: {glabel}", "    type: group", "    items:"]
@@ -34,21 +57,9 @@ for gkey, glabel, items in MENU:
               c["label"] = code(c["name"]) + " · " + re.sub(r"<[^>]+>", "", c["label"])
       out.append(f"      - name: {key}\n        label: {j(label)}\n        type: file\n        path: content/pages/{f}.json\n"
                  f"        format: json\n        fields: {j(champs)}")
-out.append("""  - name: nouvelles-pages
-    label: Nouvelles pages
-    type: collection
-    path: content/nouvelles-pages
-    format: json
-    filename: "{primary}.json"
-    view:
-      primary: titre
-      fields: [titre, menu]
-    fields:
-      - { name: titre, label: Titre de la page, type: string, required: true, description: "Donne aussi l'adresse de la page (ex. Stage d'été -> /vie-du-club/stage-d-ete)." }
-      - { name: menu, label: Dans le menu, type: select, default: Vie du club, options: { values: ["Vie du club", "Compétitions", "Aucun (lien direct seulement)"] } }
-      - { name: description, label: Résumé pour Google (1 à 2 phrases), type: text }
-      - { name: photo, label: Grande photo en haut (facultatif), type: image }
-      - { name: contenu, label: Contenu, type: rich-text, options: { format: html } }""")
+    n, l, ex = NOUV[gkey]
+    out.append(collection(n, l, f"content/nouvelles-pages/{gkey}", "      ", ex))
+out.append(collection("pages-hors-menu", "Pages hors menu", "content/nouvelles-pages", "  ", "lien direct seulement, ex. /stage-d-ete"))
 out += ["  - name: gabarits", "    label: Mise en page (HTML, pour les avancés)", "    type: group", "    items:"]
 for key, label, f in PAGES:
     out.append(f"      - {{ name: gabarit-{key}, label: {j(label)}, type: file, path: src/pages/{f}.html }}")
