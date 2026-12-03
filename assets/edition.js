@@ -32,7 +32,8 @@
     "padding:10px 14px;font:14px/1.4 Roboto,system-ui,sans-serif;display:flex;gap:12px;align-items:center;flex-wrap:wrap;box-shadow:0 6px 30px rgba(0,0,0,.4)}" +
     "#cbx-ed b{color:#F2B54F}#cbx-ed span{flex:1;min-width:200px}" +
     "#cbx-ed a{color:#0b0b0c;background:#F2B54F;border-radius:40px;padding:6px 14px;text-decoration:none;font-weight:700;white-space:nowrap}" +
-    "#cbx-ed a.q{background:transparent;color:#fff;border:1px solid #555}";
+    "#cbx-ed a.q{background:transparent;color:#fff;border:1px solid #555}" +
+    "#cbx-tag{position:absolute;z-index:9998;background:#F2B54F;color:#0b0b0c;font:700 12px/1 Roboto,system-ui,sans-serif;padding:4px 7px;border-radius:6px;pointer-events:none;display:none}";
   document.head.appendChild(css);
 
   var bar = document.createElement("div");
@@ -44,15 +45,33 @@
   document.body.appendChild(bar);
   var msg = bar.querySelector("span");
 
+  // Étiquette avec le code du champ (T042, P007…) au survol ; le même code est écrit dans Pages CMS
+  var tag = document.createElement("div");
+  tag.id = "cbx-tag";
+  document.body.appendChild(tag);
+  function code(k) { var c = carte[k]; return c && c[2] ? c[2] : ""; }
+  document.addEventListener("mouseover", function (ev) {
+    var el = ev.target.closest && ev.target.closest("[data-cms]");
+    var k = el && code(el.getAttribute("data-cms"));
+    if (!k) { tag.style.display = "none"; return; }
+    var r = el.getBoundingClientRect();
+    tag.textContent = k;
+    tag.style.left = (r.left + scrollX) + "px";
+    tag.style.top = Math.max(0, r.top + scrollY - 22) + "px";
+    tag.style.display = "block";
+  });
+
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
   // Réutilise l'onglet Pages CMS : on ne le recharge que s'il montre une autre page (évite de perdre une saisie)
-  function ouvrir() {
+  // À l'ouverture, #:~:text=CODE demande au navigateur (Chrome, Edge, Safari) de défiler jusqu'au code.
+  function ouvrir(k) {
     var url = CMS + cible, w = window.open("", "pagescms"), vierge = false, dernier = null;
-    if (!w) { location.href = url; return; }
+    var frag = k ? "#:~:text=" + encodeURIComponent(k) : "";
+    if (!w) { location.href = url + frag; return; }
     try { vierge = w.location.href === "about:blank"; } catch (e) { vierge = false; }
     try { dernier = sessionStorage.getItem("cbx-cms"); } catch (e) {}
-    if (vierge || dernier !== url) w.location = url;
+    if (vierge || dernier !== url) w.location = url + frag;
     try { sessionStorage.setItem("cbx-cms", url); } catch (e) {}
     w.focus();
   }
@@ -66,10 +85,11 @@
     if (!el) return;
     ev.preventDefault();
     ev.stopPropagation();
-    var c = carte[el.getAttribute("data-cms")];
-    msg.innerHTML = c
-      ? "Dans Pages CMS, ouvrez <b>" + esc(c[0]) + "</b>" + (c[1] ? ", champ <b>" + esc(c[1]) + "</b>" : "") + "."
-      : defaut;
-    ouvrir();
+    var c = carte[el.getAttribute("data-cms")], k = code(el.getAttribute("data-cms"));
+    if (k && navigator.clipboard) navigator.clipboard.writeText(k).catch(function () {});
+    msg.innerHTML = !c ? defaut : k
+      ? "Code <b>" + esc(k) + "</b> copié · section <b>" + esc(c[0]) + "</b>. Dans Pages CMS : Ctrl+F (⌘F sur Mac) puis coller."
+      : "Dans Pages CMS, ouvrez <b>" + esc(c[0]) + "</b>.";
+    ouvrir(k);
   }, true);
 })();

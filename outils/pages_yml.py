@@ -15,6 +15,11 @@ MENU = [("vie-du-club", "Vie du club", [("nos-salles", "Nos salles", "vie-du-clu
 PAGES = [x for _, _, items in MENU for x in items]
 
 
+def code(k):
+    """Code court affiché dans Pages CMS et sur le site en mode édition : t042 -> T042, i007 -> P007 (photo)."""
+    return ("P" + k[1:]) if k.startswith("i") else k.upper()
+
+
 def j(x):
     return json.dumps(x, ensure_ascii=False)
 
@@ -26,7 +31,7 @@ for gkey, glabel, items in MENU:
       champs = json.loads((ROOT / "outils" / "champs" / f"{f}.json").read_text(encoding="utf-8"))
       for sec in champs:
           for c in sec["fields"]:
-              c["label"] = re.sub(r"<[^>]+>", "", c["label"])
+              c["label"] = code(c["name"]) + " · " + re.sub(r"<[^>]+>", "", c["label"])
       out.append(f"      - name: {key}\n        label: {j(label)}\n        type: file\n        path: content/pages/{f}.json\n"
                  f"        format: json\n        fields: {j(champs)}")
 out.append("""  - name: nouvelles-pages
