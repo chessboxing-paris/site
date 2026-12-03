@@ -120,9 +120,23 @@ def page(path, title, desc, body, css="", keywords="", jsonld=None, index=False,
     print("écrit", out.relative_to(ROOT))
 
 
-def embed(name):
+def textes(name):
+    """Modèle src/pages/X.html + textes content/pages/X.json (modifiables dans Pages CMS)."""
+    tpl = (SRC / "pages" / name).read_text(encoding="utf-8")
+    data = json.loads((ROOT / "content" / "pages" / name.replace(".html", ".json")).read_text(encoding="utf-8"))
+    vals = {k: v for sec in data.values() for k, v in sec.items()}
+
+    def val(m):
+        v = vals.get(m.group(1)) or ""
+        return re.sub(r'&(?![A-Za-z]+;|#[0-9]+;|#x[0-9a-fA-F]+;)', '&amp;', v)
+    out = re.sub(r'\{\{T:(t[0-9]+)\}\}', val, tpl)
+    return embed(name, out)
+
+
+def embed(name, s=None):
     """Bloc HTML collé dans Durable -> contenu de page (images locales, liens relatifs)."""
-    s = (SRC / "embeds" / name).read_text(encoding="utf-8")
+    if s is None:
+        s = (SRC / "embeds" / name).read_text(encoding="utf-8")
     s = re.sub(r'<link [^>]*fonts\.(googleapis|gstatic)\.com[^>]*>\s*', '', s)
     s = re.sub(r'https://cdn\.jsdelivr\.net/gh/Lassolas/chessboxing_pendule@[0-9a-f]+/site/(salles|competitions)/', r'{{P}}img/\1/', s)
     s = re.sub(r'https://cdn\.jsdelivr\.net/gh/Lassolas/chessboxing_pendule@[0-9a-f]+/logo-glove\.png', '{{P}}img/logo-gant.png', s)
@@ -175,10 +189,10 @@ page("vie-du-club", "Vie du club · Chessboxing Paris", "Salles, champions et ac
      hub("Vie du club", VIE), css="accueil.css", index=True)
 page("vie-du-club/nos-salles", "Nos salles · Chessboxing Paris",
      "Où s'entraîner au chessboxing à Paris : le centre sportif Buffault (Paris 9e) le samedi et La Camilienne (Paris 12e) le dimanche matin.",
-     embed("vie-du-club-nos-salles.html"), keywords=KEYWORDS, own=False)
+     textes("vie-du-club-nos-salles.html"), keywords=KEYWORDS, own=False)
 page("vie-du-club/nos-champions", "Nos champions du monde · Chessboxing Paris",
      "Depuis 2022, Chessboxing Paris a formé plusieurs championnes et champions du monde de chessboxing WCBO. Retour en images sur leurs titres.",
-     embed("vie-du-club-nos-champions.html"), keywords=KEYWORDS, own=False)
+     textes("vie-du-club-nos-champions.html"), keywords=KEYWORDS, own=False)
 page("vie-du-club/ig-chessboxingparis", "Notre Instagram · Chessboxing Paris",
      "Suivez la vie du club Chessboxing Paris sur Instagram : entraînements, combats et coulisses.", insta, css="accueil.css")
 
@@ -186,19 +200,19 @@ page("competitions", "Compétitions · Chessboxing Paris", "Compétitions, règl
      hub("Compétitions", COMP), css="accueil.css", index=True)
 page("competitions/comp-titions-de-chessboxing", "Les compétitions de chessboxing · Chessboxing Paris",
      "Galas, interclubs, Intellectual Fight Club, championnats du monde : le parcours des combattants de Chessboxing Paris en compétition.",
-     embed("competitions-comp-titions-de-chessboxing.html"), keywords=KEYWORDS, own=False)
+     textes("competitions-comp-titions-de-chessboxing.html"), keywords=KEYWORDS, own=False)
 page("competitions/regles", "Règles du chessboxing · Chessboxing Paris",
      "Les règles du chessboxing : rounds d'échecs et de boxe, temps de jeu, catégories, comptes et avertissements.",
-     embed("competitions-regles.html"), keywords=KEYWORDS, own=False)
+     textes("competitions-regles.html"), keywords=KEYWORDS, own=False)
 page("competitions/calendrier", "Calendrier des compétitions 2026-2027 · Chessboxing Paris",
      "Le calendrier 2026-2027 des compétitions de chessboxing : galas, interclubs, Intellectual Fight Club et championnats.",
-     embed("competitions-calendrier.html"), keywords=KEYWORDS, own=False)
+     textes("competitions-calendrier.html"), keywords=KEYWORDS, own=False)
 page("competitions/database", "Base de données des combattants · Chessboxing Paris",
      "Les combattants de Chessboxing Paris et leurs résultats en compétition de chessboxing.",
-     embed("competitions-database.html"), keywords=KEYWORDS, own=False)
+     textes("competitions-database.html"), keywords=KEYWORDS, own=False)
 page("competitions/wcbo-2026", "Championnats du monde WCBO 2026 · Chessboxing Paris",
      "Championnats du monde de chessboxing WCBO 2026 à Istanbul : tableaux et résultats.",
-     embed("competitions-wcbo-2026.html"), keywords=KEYWORDS, own=False)
+     textes("competitions-wcbo-2026.html"), keywords=KEYWORDS, own=False)
 
 page("mentions-legales-2", "Mentions légales · Chessboxing Paris",
      "Mentions légales du site de l'association CHESSBOXING PARIS.",
