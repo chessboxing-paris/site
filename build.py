@@ -18,7 +18,7 @@ WA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6
 BURGER = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75zM2 10a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 10zm0 5.25a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75z"/></svg>'
 
 VIE = [("vie-du-club/nos-salles", "Nos salles"), ("vie-du-club/nos-champions", "Nos champions"),
-       ("vie-du-club/ig-chessboxingparis", "Notre Instagram")]
+       ("vie-du-club/ig-chessboxingparis", "Notre Instagram"), ("vie-du-club/medias", "Médias")]
 COMP = [("competitions/comp-titions-de-chessboxing", "Compétitions de chessboxing"), ("competitions/regles", "Règles"),
         ("competitions/calendrier", "Calendrier 2026-2027"), ("competitions/database", "Base de données"),
         ("competitions/wcbo-2026", "Worlds WCBO 2026")]
@@ -293,6 +293,47 @@ for vieille in avant - set(faites):
     (ROOT / vieille).unlink(missing_ok=True)
     print("supprimée", vieille)
 GEN.write_text("".join(x + "\n" for x in sorted(faites)))
+
+# Page Médias (content/medias.json, éditée dans Pages CMS)
+MOIS = "janv. févr. mars avr. mai juin juil. août sept. oct. nov. déc.".split()
+
+
+def medias_html():
+    d = json.loads((ROOT / "content" / "medias.json").read_text(encoding="utf-8"))
+    e = accueil.e
+    liens = sorted(d.get("liens") or [], key=lambda x: x.get("date") or "", reverse=True)
+    def quand(x):
+        y, m = (x.get("date") or "0000-00")[:7].split("-")
+        return f"{MOIS[int(m) - 1]} {y}" if m != "00" else y
+    def yt(u):
+        m = re.search(r"(?:v=|youtu\.be/|shorts/)([A-Za-z0-9_-]{11})", u or "")
+        return m.group(1) if m else None
+    blocs = ""
+    for typ, titre in (("Presse", "Presse"), ("Vidéo", "Vidéos"), ("Podcast", "Podcasts"), ("Instagram", "Instagram")):
+        items = [x for x in liens if x.get("type") == typ]
+        if not items:
+            continue
+        cartes = ""
+        for x in items:
+            v = yt(x.get("lien"))
+            vign = (f'<img src="https://i.ytimg.com/vi/{v}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">' if v else "")
+            cartes += (f'<a class="m-c{" m-v" if v else ""}" href="{e(x.get("lien"))}" target="_blank" rel="noopener">{vign}<span class="m-t">'
+                       f'<span class="m-o">{e(x.get("media"))} · {quand(x)}</span><strong>{e(x.get("titre"))}</strong>'
+                       f'<span class="m-q">{e(x.get("qui"))}</span></span></a>')
+        blocs += f'<h2>{titre} <span class="m-n">{len(items)}</span></h2><div class="m-g">{cartes}</div>'
+    style = ("<style>.m-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:0 0 40px}"
+             ".m-c{display:flex;flex-direction:column;background:#fff;border:1px solid var(--trait);border-radius:14px;overflow:hidden;color:var(--ink);text-decoration:none;transition:transform .15s,border-color .15s}"
+             ".m-c:hover{transform:translateY(-2px);border-color:var(--or)}.m-c img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:0;display:block}"
+             ".m-t{display:flex;flex-direction:column;gap:6px;padding:16px 18px 18px}.m-t strong{font-size:17px;line-height:1.3}"
+             ".m-o{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gris)}"
+             ".m-q{font-size:14px;color:var(--gris)}.m-n{font-size:.5em;color:var(--or);vertical-align:middle}</style>")
+    return (f'<section class="s-texte s-libre" data-cms="page"><div class="s-wrap"><div><div class="s-kick">Vie du club</div>'
+            f'<h1 style="font-size:clamp(44px,7vw,84px);margin:10px 0 18px">{e(d.get("titre") or "Médias")}</h1>'
+            f'<p style="margin:0 0 30px">{e(d.get("intro"))}</p>{style}{blocs}</div></div></section>')
+
+
+page("vie-du-club/medias", "Médias · Chessboxing Paris", accueil.e(json.loads((ROOT / "content" / "medias.json").read_text(encoding="utf-8")).get("description") or "Médias"),
+     medias_html(), css="accueil.css", keywords=KEYWORDS, cms=("file/medias", None))
 
 page("mentions-legales-2", "Mentions légales · Chessboxing Paris",
      "Mentions légales du site de l'association CHESSBOXING PARIS.",
