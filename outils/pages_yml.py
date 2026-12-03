@@ -41,7 +41,8 @@ def collection(name, label, path, ind, exemple):
 {ind}    - {{ name: titre, label: Titre de la page, type: string, required: true, description: "Donne aussi l'adresse de la page ({exemple})." }}
 {ind}    - {{ name: description, label: Résumé pour Google (1 à 2 phrases), type: text }}
 {ind}    - {{ name: photo, label: Grande photo en haut (facultatif), type: image }}
-{ind}    - {{ name: contenu, label: Contenu, type: rich-text, options: {{ format: html }} }}"""
+{ind}    - {{ name: contenu, label: Contenu, type: rich-text, options: {{ format: html }} }}
+{ind}    - {{ name: html, label: Bloc HTML (facultatif), type: code, options: {{ format: html }}, description: "Pour une page faite d'un bloc HTML complet (comme les blocs embed de Durable). S'il est rempli, il remplace la photo et le contenu ci-dessus ; le titre sert pour l'adresse et le menu." }}"""
 
 
 NOUV = {"vie-du-club": ("pages-vie-du-club", "Autres pages (Vie du club)", "ex. Stage d'été -> /vie-du-club/stage-d-ete"),
