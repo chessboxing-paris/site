@@ -1005,6 +1005,21 @@
     "type": "string"
    },
    {
+    "name": "t229",
+    "label": "Tableau · Bronze",
+    "type": "text"
+   },
+   {
+    "name": "t230",
+    "label": "Tableau · Gwendal Le Floch",
+    "type": "text"
+   },
+   {
+    "name": "t231",
+    "label": "Tableau · Hommes -57 kg",
+    "type": "string"
+   },
+   {
     "name": "t187",
     "label": "Tableau · Bronze",
     "type": "text"
