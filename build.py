@@ -53,7 +53,7 @@ def header(current, p):
     def grp(label, items):
         sub = "".join(f'<a href="{p}{h}"{" aria-current=\"page\"" if h == current else ""}>{t}</a>' for h, t in items)
         on = " s-on" if any(h == current for h, _ in items) else ""
-        return f'<div class="s-grp{on}"><span class="s-gl" tabindex="0">{label}</span><div class="s-sub">{sub}</div></div>'
+        return f'<div class="s-grp{on}"><button type="button" class="s-gl" aria-expanded="false">{label}</button><div class="s-sub">{sub}</div></div>'
     return f'''<a class="s-skip" href="#main">Aller au contenu</a>
 <header class="s-top">
   <div class="s-wrap">
@@ -89,7 +89,8 @@ def footer(p):
 </footer>
 <script>
 document.querySelector('.s-burger').onclick=function(){{var t=document.querySelector('.s-top');var o=t.classList.toggle('s-open');this.setAttribute('aria-expanded',o)}};
-document.querySelectorAll('.s-top nav a').forEach(function(a){{a.addEventListener('click',function(){{document.querySelector('.s-top').classList.remove('s-open')}})}});
+document.querySelectorAll('.s-top nav a').forEach(function(a){{a.addEventListener('click',function(){{document.querySelector('.s-top').classList.remove('s-open');document.querySelectorAll('.s-grp.s-open').forEach(function(g){{g.classList.remove('s-open');var b=g.querySelector('.s-gl');if(b)b.setAttribute('aria-expanded','false')}})}})}});
+(function(){{var gs=document.querySelectorAll('.s-grp');function closeAll(except){{gs.forEach(function(g){{if(g===except)return;g.classList.remove('s-open');var b=g.querySelector('.s-gl');if(b)b.setAttribute('aria-expanded','false')}})}}gs.forEach(function(g){{var b=g.querySelector('.s-gl');if(!b)return;b.addEventListener('click',function(e){{e.stopPropagation();var o=g.classList.toggle('s-open');b.setAttribute('aria-expanded',o);if(o)closeAll(g)}})}});document.addEventListener('click',function(e){{if(!e.target.closest('.s-grp'))closeAll()}});document.addEventListener('keydown',function(e){{if(e.key==='Escape'){{closeAll();var t=document.querySelector('.s-top');if(t&&t.classList.contains('s-open')){{t.classList.remove('s-open');var bg=document.querySelector('.s-burger');if(bg)bg.setAttribute('aria-expanded','false')}}}}}})}})();
 (function(){{var h=location.hash,stop=false;if(!h||h.length<2)return;function go(){{if(stop)return;var t=document.getElementById(decodeURIComponent(h.slice(1)));if(t)t.scrollIntoView()}}['wheel','touchstart','keydown'].forEach(function(e){{addEventListener(e,function(){{stop=true}},{{once:true,passive:true}})}});addEventListener('load',function(){{go();setTimeout(go,400);setTimeout(go,1200)}})}})();
 </script>'''
 
@@ -329,7 +330,7 @@ def medias_html():
                        f'<span class="m-q">{e(x.get("qui"))}</span></span></a>')
         blocs += f'<h2>{titre} <span class="m-n">{len(items)}</span></h2><div class="m-g">{cartes}</div>'
     style = ("<style>.m-s{background:var(--noir);color:#f3efe7}.m-s h1,.m-s h2{color:#fff}.m-s p{color:#cfc7b8}"
-             ".m-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin:0 0 44px}"
+             ".m-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px;margin:0 0 44px}"
              ".m-c{display:flex;flex-direction:column;background:#161618;border:1px solid #2a2a2d;border-radius:14px;overflow:hidden;color:#f3efe7!important;text-decoration:none!important;transition:transform .15s,border-color .15s}"
              ".m-c:hover{transform:translateY(-3px);border-color:var(--or)}"
              ".m-i{position:relative;display:block;aspect-ratio:16/9;background:linear-gradient(135deg,#25221d,#0f0f10);overflow:hidden}"

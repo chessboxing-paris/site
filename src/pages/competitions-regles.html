@@ -39,6 +39,9 @@
 #cbp-rg .sbox.dk{background:#111318;border-color:#262932;color:#fff}
 #cbp-rg .sbox-t{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 #cbp-rg .sbox.dk .sbox-t{color:#f2b54f}
+#cbp-rg .sbox-scroll{width:100%}
+#cbp-rg .sbox-hint{display:none;font-size:11.5px;font-weight:600;color:var(--gris);margin-top:8px;text-align:right}
+#cbp-rg .sbox.dk .sbox-hint{color:#cbd5e1}
 #cbp-rg .sbox svg{display:block;width:100%;height:auto}
 
 /* Grilles de cartes compactes */
@@ -56,7 +59,7 @@
 #cbp-rg .card li{margin-bottom:4px}
 
 /* Tables propres */
-#cbp-rg .twrap{overflow-x:auto;border:1.5px solid var(--trait);border-radius:12px;background:#fff;margin-bottom:18px}
+#cbp-rg .twrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1.5px solid var(--trait);border-radius:12px;background:#fff;margin-bottom:18px}
 #cbp-rg table.rtbl{width:100%;border-collapse:collapse;font-size:13.8px;min-width:560px}
 #cbp-rg table.rtbl th{background:#111318;color:#fff;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:11px 13px}
 #cbp-rg table.rtbl td{padding:10px 13px;border-top:1px solid var(--trait);vertical-align:top;color:#222630}
@@ -85,6 +88,11 @@
   #cbp-rg .head{grid-template-columns:1fr}
   #cbp-rg .g4{grid-template-columns:repeat(2,1fr)}
   #cbp-rg .g3{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  #cbp-rg .sbox-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+  #cbp-rg .sbox-scroll svg{min-width:680px}
+  #cbp-rg .sbox-hint{display:block}
 }
 @media(max-width:600px){
   #cbp-rg section.sec{padding:40px 0}
@@ -131,7 +139,7 @@
 
       <div class="sbox dk">
         <div class="sbox-t"><span>{{T:t018}}</span><span>{{T:t019}}</span></div>
-        <svg viewBox="0 0 960 198" role="img" aria-label="D&#233;roul&#233; d'un combat de Chessboxing Classic">
+        <div class="sbox-scroll"><svg viewBox="0 0 960 198" role="img" aria-label="D&#233;roul&#233; d'un combat de Chessboxing Classic">
   <rect x="0" y="0" width="960" height="198" rx="10" fill="#111318"/>
   <!-- R1 Echecs -->
   <rect x="16" y="20" width="118" height="64" rx="8" fill="#f6f1e7"/>
@@ -197,12 +205,13 @@
 
   <line x1="16" y1="170" x2="946" y2="170" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
   <text x="481" y="186" text-anchor="middle" font-family="Roboto,Arial,sans-serif" font-size="11.5" fill="#cbd5e1">9 &#224; 11 ROUNDS &#183; Soir&#233;es IFC &amp; combats professionnels &#183; Pendule 7&#8242;30 &#224; 9&#8242; / joueur &#183; Pause 1&#8242; (coaching &#233;checs interdit)</text>
-</svg>
+</svg></div>
+        <div class="sbox-hint" aria-hidden="true">&#8592; Glisser le sch&#233;ma &#8594;</div>
       </div>
 
       <div class="sbox">
         <div class="sbox-t"><span>{{T:t020}}</span><span>{{T:t021}}</span></div>
-        <svg viewBox="0 0 960 228" role="img" aria-label="Comment on gagne et cascade de d&#233;partage en Chessboxing Classic">
+        <div class="sbox-scroll"><svg viewBox="0 0 960 228" role="img" aria-label="Comment on gagne et cascade de d&#233;partage en Chessboxing Classic">
   <rect x="0" y="0" width="960" height="228" rx="10" fill="#faf7f1"/>
   <!-- Colonne 1: Victoires directes -->
   <rect x="14" y="16" width="290" height="92" rx="9" fill="#111827"/>
@@ -258,7 +267,8 @@
   <text x="628" y="193" text-anchor="middle" font-family="Passion One,sans-serif" font-size="19" fill="#111827">3</text>
   <text x="652" y="185" font-family="Roboto,sans-serif" font-size="13.5" font-weight="700" fill="#F2B54F">Victoire aux pi&#232;ces noires</text>
   <text x="652" y="201" font-family="Roboto,sans-serif" font-size="12" fill="#d1d5db">Compensation du trait initial des Blancs</text>
-</svg>
+</svg></div>
+        <div class="sbox-hint" aria-hidden="true">&#8592; Glisser le sch&#233;ma &#8594;</div>
       </div>
 
       <div class="g2">
@@ -374,7 +384,7 @@
 
       <div class="sbox">
         <div class="sbox-t"><span>{{T:t124}}</span><span>{{T:t125}}</span></div>
-        <svg viewBox="0 0 960 250" role="img" aria-label="D&#233;roul&#233; et bar&#232;me des points en Chessboxing Light">
+        <div class="sbox-scroll"><svg viewBox="0 0 960 250" role="img" aria-label="D&#233;roul&#233; et bar&#232;me des points en Chessboxing Light">
   <rect x="0" y="0" width="960" height="250" rx="10" fill="#faf7f1"/>
   <!-- Ligne 1 : Ordre des 6 rounds (COMMENCE PAR LA BOXE) -->
   <text x="18" y="25" font-family="Roboto,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#78350f">ORDRE DES ROUNDS (CONTRAIREMENT AU CLASSIC, ON COMMENCE PAR LA BOXE !)</text>
@@ -455,7 +465,8 @@
   <text x="498" y="193" font-family="Roboto,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#fff">TKO aux 15 touches :</text>
   <text x="498" y="208" font-family="Roboto,Arial,sans-serif" font-size="10.5" fill="#cbd5e1">d&#232;s le R3 (2&#232;me boxe), +15 touches</text>
   <text x="498" y="222" font-family="Roboto,Arial,sans-serif" font-size="10.5" fill="#cbd5e1">valides = arr&#234;t imm&#233;diat.</text>
-</svg>
+</svg></div>
+        <div class="sbox-hint" aria-hidden="true">&#8592; Glisser le sch&#233;ma &#8594;</div>
       </div>
 
       <div class="g2">
@@ -531,7 +542,7 @@
 
       <div class="sbox">
         <div class="sbox-t"><span>{{T:t182}}</span><span>{{T:t183}}</span></div>
-        <svg viewBox="0 0 960 228" role="img" aria-label="D&#233;roul&#233; et calcul du coefficient RS en Chessboxing Fit">
+        <div class="sbox-scroll"><svg viewBox="0 0 960 228" role="img" aria-label="D&#233;roul&#233; et calcul du coefficient RS en Chessboxing Fit">
   <rect x="0" y="0" width="960" height="228" rx="10" fill="#faf7f1"/>
   <rect x="18" y="18" width="212" height="74" rx="9" fill="#F2B54F"/>
   <text x="34" y="38" font-family="Roboto,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#451a03">ROUND 1 &#183; BOXE AU SAC</text>
@@ -583,7 +594,8 @@
   <text x="722" y="178" font-family="Roboto,Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">&#215; 0,25</text>
   <text x="796" y="168" font-family="Roboto,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#fff">Non conforme</text>
   <text x="796" y="184" font-family="Roboto,Arial,sans-serif" font-size="10.5" fill="#fecaca">Majorit&#233; hors boxe</text>
-</svg>
+</svg></div>
+        <div class="sbox-hint" aria-hidden="true">&#8592; Glisser le sch&#233;ma &#8594;</div>
       </div>
 
       <div class="g2">

@@ -32,8 +32,8 @@
     <a class="s-logo" href=".././"><img src="../img/logo.png" alt="Chessboxing Paris" width="150" height="60"></a>
     <button class="s-burger" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75zM2 10a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 10zm0 5.25a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75z"/></svg></button>
     <nav>
-      <div class="s-grp"><span class="s-gl" tabindex="0">Vie du club</span><div class="s-sub"><a href="../vie-du-club/nos-salles">Nos salles</a><a href="../vie-du-club/nos-champions">Nos champions</a><a href="../vie-du-club/ig-chessboxingparis">Notre Instagram</a><a href="../vie-du-club/medias">Médias</a><a href="../vie-du-club/l-equipe">L'Équipe</a></div></div>
-      <div class="s-grp s-on"><span class="s-gl" tabindex="0">Compétitions</span><div class="s-sub"><a href="../competitions/comp-titions-de-chessboxing">Compétitions de chessboxing</a><a href="../competitions/regles" aria-current="page">Règles</a><a href="../competitions/calendrier">Calendrier 2026-2027</a><a href="../competitions/database">Base de données</a><a href="../competitions/wcbo-2026">Worlds WCBO 2026</a></div></div>
+      <div class="s-grp"><button type="button" class="s-gl" aria-expanded="false">Vie du club</button><div class="s-sub"><a href="../vie-du-club/nos-salles">Nos salles</a><a href="../vie-du-club/nos-champions">Nos champions</a><a href="../vie-du-club/ig-chessboxingparis">Notre Instagram</a><a href="../vie-du-club/medias">Médias</a><a href="../vie-du-club/l-equipe">L'Équipe</a></div></div>
+      <div class="s-grp s-on"><button type="button" class="s-gl" aria-expanded="false">Compétitions</button><div class="s-sub"><a href="../competitions/comp-titions-de-chessboxing">Compétitions de chessboxing</a><a href="../competitions/regles" aria-current="page">Règles</a><a href="../competitions/calendrier">Calendrier 2026-2027</a><a href="../competitions/database">Base de données</a><a href="../competitions/wcbo-2026">Worlds WCBO 2026</a></div></div>
       <a href=".././#formules">Formules</a>
       <a href=".././#contact">Contact</a>
       <span class="s-soc"><a href="https://instagram.com/chessboxingparis" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://chat.whatsapp.com/HmdaGqhkMjO8ZLsoGLKDnB" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a></span>
@@ -83,6 +83,9 @@
 #cbp-rg .sbox.dk{background:#111318;border-color:#262932;color:#fff}
 #cbp-rg .sbox-t{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 #cbp-rg .sbox.dk .sbox-t{color:#f2b54f}
+#cbp-rg .sbox-scroll{width:100%}
+#cbp-rg .sbox-hint{display:none;font-size:11.5px;font-weight:600;color:var(--gris);margin-top:8px;text-align:right}
+#cbp-rg .sbox.dk .sbox-hint{color:#cbd5e1}
 #cbp-rg .sbox svg{display:block;width:100%;height:auto}
 
 /* Grilles de cartes compactes */
@@ -100,7 +103,7 @@
 #cbp-rg .card li{margin-bottom:4px}
 
 /* Tables propres */
-#cbp-rg .twrap{overflow-x:auto;border:1.5px solid var(--trait);border-radius:12px;background:#fff;margin-bottom:18px}
+#cbp-rg .twrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1.5px solid var(--trait);border-radius:12px;background:#fff;margin-bottom:18px}
 #cbp-rg table.rtbl{width:100%;border-collapse:collapse;font-size:13.8px;min-width:560px}
 #cbp-rg table.rtbl th{background:#111318;color:#fff;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:11px 13px}
 #cbp-rg table.rtbl td{padding:10px 13px;border-top:1px solid var(--trait);vertical-align:top;color:#222630}
@@ -129,6 +132,11 @@
   #cbp-rg .head{grid-template-columns:1fr}
   #cbp-rg .g4{grid-template-columns:repeat(2,1fr)}
   #cbp-rg .g3{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  #cbp-rg .sbox-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+  #cbp-rg .sbox-scroll svg{min-width:680px}
+  #cbp-rg .sbox-hint{display:block}
 }
 @media(max-width:600px){
   #cbp-rg section.sec{padding:40px 0}
@@ -175,7 +183,7 @@
 
       <div class="sbox dk">
         <div class="sbox-t"><span><!--c:t018-->Schéma — Déroulé &amp; cadences d’un combat Classic</span><span><!--c:t019-->Échecs = 1 seule partie continue</span></div>
-        <svg viewBox="0 0 960 198" role="img" aria-label="D&#233;roul&#233; d'un combat de Chessboxing Classic">
+        <div class="sbox-scroll"><svg viewBox="0 0 960 198" role="img" aria-label="D&#233;roul&#233; d'un combat de Chessboxing Classic">
   <rect x="0" y="0" width="960" height="198" rx="10" fill="#111318"/>
   <!-- R1 Echecs -->
   <rect x="16" y="20" width="118" height="64" rx="8" fill="#f6f1e7"/>
@@ -241,12 +249,13 @@
 
   <line x1="16" y1="170" x2="946" y2="170" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
   <text x="481" y="186" text-anchor="middle" font-family="Roboto,Arial,sans-serif" font-size="11.5" fill="#cbd5e1">9 &#224; 11 ROUNDS &#183; Soir&#233;es IFC &amp; combats professionnels &#183; Pendule 7&#8242;30 &#224; 9&#8242; / joueur &#183; Pause 1&#8242; (coaching &#233;checs interdit)</text>
-</svg>
+</svg></div>
+        <div class="sbox-hint" aria-hidden="true">&#8592; Glisser le sch&#233;ma &#8594;</div>
       </div>
 
       <div class="sbox">
         <div class="sbox-t"><span><!--c:t020-->Schéma — Comment on gagne &amp; départage en cas de nulle</span><span><!--c:t021-->WCBO officiel</span></div>
-        <svg viewBox="0 0 960 228" role="img" aria-label="Comment on gagne et cascade de d&#233;partage en Chessboxing Classic">
+        <div class="sbox-scroll"><svg viewBox="0 0 960 228" role="img" aria-label="Comment on gagne et cascade de d&#233;partage en Chessboxing Classic">
   <rect x="0" y="0" width="960" height="228" rx="10" fill="#faf7f1"/>
   <!-- Colonne 1: Victoires directes -->
   <rect x="14" y="16" width="290" height="92" rx="9" fill="#111827"/>
@@ -302,7 +311,8 @@
   <text x="628" y="193" text-anchor="middle" font-family="Passion One,sans-serif" font-size="19" fill="#111827">3</text>
   <text x="652" y="185" font-family="Roboto,sans-serif" font-size="13.5" font-weight="700" fill="#F2B54F">Victoire aux pi&#232;ces noires</text>
   <text x="652" y="201" font-family="Roboto,sans-serif" font-size="12" fill="#d1d5db">Compensation du trait initial des Blancs</text>
-</svg>
+</svg></div>
+        <div class="sbox-hint" aria-hidden="true">&#8592; Glisser le sch&#233;ma &#8594;</div>
       </div>
 
       <div class="g2">
@@ -418,7 +428,7 @@
 
       <div class="sbox">
         <div class="sbox-t"><span><!--c:t124-->Schéma — Déroulé, barème par round &amp; seuils de victoire Light</span><span><!--c:t125-->WCBO &amp; FISP Art. 2.1 b / 2.2 / 4</span></div>
-        <svg viewBox="0 0 960 250" role="img" aria-label="D&#233;roul&#233; et bar&#232;me des points en Chessboxing Light">
+        <div class="sbox-scroll"><svg viewBox="0 0 960 250" role="img" aria-label="D&#233;roul&#233; et bar&#232;me des points en Chessboxing Light">
   <rect x="0" y="0" width="960" height="250" rx="10" fill="#faf7f1"/>
   <!-- Ligne 1 : Ordre des 6 rounds (COMMENCE PAR LA BOXE) -->
   <text x="18" y="25" font-family="Roboto,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#78350f">ORDRE DES ROUNDS (CONTRAIREMENT AU CLASSIC, ON COMMENCE PAR LA BOXE !)</text>
@@ -499,7 +509,8 @@
   <text x="498" y="193" font-family="Roboto,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#fff">TKO aux 15 touches :</text>
   <text x="498" y="208" font-family="Roboto,Arial,sans-serif" font-size="10.5" fill="#cbd5e1">d&#232;s le R3 (2&#232;me boxe), +15 touches</text>
   <text x="498" y="222" font-family="Roboto,Arial,sans-serif" font-size="10.5" fill="#cbd5e1">valides = arr&#234;t imm&#233;diat.</text>
-</svg>
+</svg></div>
+        <div class="sbox-hint" aria-hidden="true">&#8592; Glisser le sch&#233;ma &#8594;</div>
       </div>
 
       <div class="g2">
@@ -575,7 +586,7 @@
 
       <div class="sbox">
         <div class="sbox-t"><span><!--c:t182-->Schéma — Format 2/3 rounds &amp; calcul du coefficient technique RS</span><span><!--c:t183-->Livret WCBO 2025 (pp. 17–19)</span></div>
-        <svg viewBox="0 0 960 228" role="img" aria-label="D&#233;roul&#233; et calcul du coefficient RS en Chessboxing Fit">
+        <div class="sbox-scroll"><svg viewBox="0 0 960 228" role="img" aria-label="D&#233;roul&#233; et calcul du coefficient RS en Chessboxing Fit">
   <rect x="0" y="0" width="960" height="228" rx="10" fill="#faf7f1"/>
   <rect x="18" y="18" width="212" height="74" rx="9" fill="#F2B54F"/>
   <text x="34" y="38" font-family="Roboto,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#451a03">ROUND 1 &#183; BOXE AU SAC</text>
@@ -627,7 +638,8 @@
   <text x="722" y="178" font-family="Roboto,Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">&#215; 0,25</text>
   <text x="796" y="168" font-family="Roboto,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#fff">Non conforme</text>
   <text x="796" y="184" font-family="Roboto,Arial,sans-serif" font-size="10.5" fill="#fecaca">Majorit&#233; hors boxe</text>
-</svg>
+</svg></div>
+        <div class="sbox-hint" aria-hidden="true">&#8592; Glisser le sch&#233;ma &#8594;</div>
       </div>
 
       <div class="g2">
@@ -705,7 +717,8 @@
 </footer>
 <script>
 document.querySelector('.s-burger').onclick=function(){var t=document.querySelector('.s-top');var o=t.classList.toggle('s-open');this.setAttribute('aria-expanded',o)};
-document.querySelectorAll('.s-top nav a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.s-top').classList.remove('s-open')})});
+document.querySelectorAll('.s-top nav a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.s-top').classList.remove('s-open');document.querySelectorAll('.s-grp.s-open').forEach(function(g){g.classList.remove('s-open');var b=g.querySelector('.s-gl');if(b)b.setAttribute('aria-expanded','false')})})});
+(function(){var gs=document.querySelectorAll('.s-grp');function closeAll(except){gs.forEach(function(g){if(g===except)return;g.classList.remove('s-open');var b=g.querySelector('.s-gl');if(b)b.setAttribute('aria-expanded','false')})}gs.forEach(function(g){var b=g.querySelector('.s-gl');if(!b)return;b.addEventListener('click',function(e){e.stopPropagation();var o=g.classList.toggle('s-open');b.setAttribute('aria-expanded',o);if(o)closeAll(g)})});document.addEventListener('click',function(e){if(!e.target.closest('.s-grp'))closeAll()});document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();var t=document.querySelector('.s-top');if(t&&t.classList.contains('s-open')){t.classList.remove('s-open');var bg=document.querySelector('.s-burger');if(bg)bg.setAttribute('aria-expanded','false')}}})})();
 (function(){var h=location.hash,stop=false;if(!h||h.length<2)return;function go(){if(stop)return;var t=document.getElementById(decodeURIComponent(h.slice(1)));if(t)t.scrollIntoView()}['wheel','touchstart','keydown'].forEach(function(e){addEventListener(e,function(){stop=true},{once:true,passive:true})});addEventListener('load',function(){go();setTimeout(go,400);setTimeout(go,1200)})})();
 </script>
 </body>

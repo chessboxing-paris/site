@@ -18,7 +18,7 @@
 #cbp-ed [data-ed-zoom]:hover .zbadge{background:var(--or);color:var(--ink);border-color:var(--or)}
 
 /* En-tte */
-#cbp-ed .hero{position:relative;height:min(78vh,720px);min-height:480px;overflow:hidden;background-color:#0b0b0c !important}
+#cbp-ed .hero{position:relative;height:min(78vh,720px);height:min(78svh,720px);min-height:480px;overflow:hidden;background-color:#0b0b0c !important}
 #cbp-ed .hero>img{position:absolute;inset:0;opacity:.92;object-position:38% 30%}
 #cbp-ed .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,12,.84) 0%,rgba(11,11,12,.45) 52%,rgba(11,11,12,.08) 80%),linear-gradient(180deg,rgba(11,11,12,.12) 0%,rgba(11,11,12,.25) 45%,rgba(11,11,12,.94) 100%);pointer-events:none}
 #cbp-ed .hero .txt{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:0 20px 44px;max-width:1180px;margin:0 auto;color:#fff !important;pointer-events:none}
@@ -42,7 +42,7 @@
 
 /* Sections */
 #cbp-ed section.blk{padding:84px 0}
-#cbp-ed .titre{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(320px,.9fr);gap:40px;align-items:end;margin-bottom:32px}
+#cbp-ed .titre{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(min(100%,320px),.9fr);gap:40px;align-items:end;margin-bottom:32px}
 #cbp-ed .titre h2{font-size:clamp(42px,6vw,78px);margin-top:8px}
 #cbp-ed .titre p{font-size:18px;color:#2b2b2b;max-width:560px}
 #cbp-ed .sombre{background-color:#0b0b0c !important;color:#fff !important}
@@ -114,7 +114,7 @@
 #cbp-ed .porte p+p{margin-top:8px}
 
 /* Calendrier editorial 2019-2026 : Frise suisse + Carte Spotlight + Filmstrip */
-#cbp-ed .titre.compact{grid-template-columns:minmax(0,1.1fr) minmax(320px,.9fr);gap:36px;margin-bottom:26px}
+#cbp-ed .titre.compact{grid-template-columns:minmax(0,1.1fr) minmax(min(100%,320px),.9fr);gap:36px;margin-bottom:26px}
 #cbp-ed .titre.compact p{font-size:17px;max-width:540px}
 #cbp-ed .is-hid{display:none !important}
 #cbp-ed .cal-box{background-color:#0b0b0c !important;color:#fff !important;border:1px solid #242321;border-radius:18px;padding:18px 22px 14px;box-shadow:0 20px 50px rgba(11,11,12,.14)}
@@ -265,7 +265,7 @@
 #cbp-ed .euro-box .kick{margin-bottom:4px}
 #cbp-ed .euro-box p{font-size:15px;color:#d9d3c7;margin-top:4px}
 #cbp-ed .cols{display:grid;grid-template-columns:1.18fr 1fr;gap:48px;align-items:start}
-#cbp-ed .cols .photos{position:sticky;top:20px;display:grid;gap:12px}
+#cbp-ed .cols .photos{position:sticky;top:96px;display:grid;gap:12px}
 #cbp-ed .cols .photos figure{position:relative;height:300px;border-radius:14px;overflow:hidden;background:#222}
 #cbp-ed .drap{display:inline-block;width:28px;height:19px;border-radius:3px;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
 #cbp-ed .drap.fr{width:24px;height:16px}
@@ -363,7 +363,7 @@
 #cbp-ed .cta .credits-foot{margin-top:26px;font-size:12px;color:rgba(255,255,255,.62) !important;max-width:780px}
 
 /* Lightbox plein cran avec crdits obligatoires */
-#cbp-ed-lb{position:fixed !important;inset:0 !important;width:100vw;height:100vh;height:100dvh;background:rgba(8,10,14,.92);z-index:2147483647 !important;display:none;align-items:center;justify-content:center;padding:24px;backdrop-filter:blur(6px);overflow-y:auto}
+#cbp-ed-lb{position:fixed !important;inset:0 !important;height:100vh;height:100dvh;background:rgba(8,10,14,.92);z-index:2147483647 !important;display:none;align-items:center;justify-content:center;padding:24px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);overflow-y:auto}
 #cbp-ed-lb.is-open{display:flex !important}
 #cbp-ed-lb.is-anchored{position:absolute !important;inset:0 !important;width:100% !important;height:100% !important;align-items:flex-start !important}
 #cbp-ed-lb .lb-in{position:relative;max-width:960px;width:100%;display:flex;flex-direction:column;align-items:center;gap:12px;margin:0 auto}
@@ -391,7 +391,7 @@
 @media (max-width:860px){
   #cbp-ed .titre,#cbp-ed .titre.compact,#cbp-ed .cols,#cbp-ed .vgrid,#cbp-ed .sexes{grid-template-columns:1fr;gap:18px}
   #cbp-ed .infos{grid-template-columns:1fr 1fr}
-  #cbp-ed .cols .photos{position:relative;grid-template-columns:1fr 1fr}
+  #cbp-ed .cols .photos{position:relative;top:auto;grid-template-columns:1fr 1fr}
   #cbp-ed .cols .photos figure{height:210px}
   #cbp-ed section.blk{padding:58px 0}
   #cbp-ed .duo{grid-template-columns:1fr;height:auto}

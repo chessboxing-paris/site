@@ -9,7 +9,7 @@
 .cbp .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 
 /* En-tête */
-.cbp .hero{position:relative;height:min(78vh,720px);min-height:440px;overflow:hidden;background:var(--noir)}
+.cbp .hero{position:relative;height:min(78vh,720px);height:min(78svh,720px);min-height:440px;overflow:hidden;background:var(--noir)}
 .cbp .hero img{position:absolute;inset:0;opacity:.92}
 .cbp .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,12,.72) 0%,rgba(11,11,12,.35) 50%,rgba(11,11,12,0) 75%),linear-gradient(180deg,rgba(11,11,12,.1) 0%,rgba(11,11,12,.25) 45%,rgba(11,11,12,.92) 100%)}
 .cbp .hero .txt{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:0 20px 48px;max-width:1180px;margin:0 auto;color:#fff}
@@ -77,6 +77,8 @@
   .cbp .m6,.cbp .m7{grid-column:span 2;grid-row:span 2}
   .cbp .photos{height:420px}
   .cbp .salle,.cbp .cami{padding:60px 0}
+  .cbp .creneau{max-width:100%;flex-wrap:wrap;gap:8px 12px;border-radius:20px;padding:10px 14px}
+  .cbp .creneau b{font-size:24px}
   .cbp .btn.ghost{margin:10px 0 0}
 }
 </style>

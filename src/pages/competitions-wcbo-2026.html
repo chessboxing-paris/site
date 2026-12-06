@@ -1,14 +1,25 @@
-<div style="background: #000; padding: 24px 16px;">
-<div style="width: 100%; max-width: 1400px; margin: 0 auto; padding: 0;">
+<style>
+.cbp-wcbo{background:#000;padding:24px 16px}
+.cbp-wcbo-in{width:100%;max-width:1400px;margin:0 auto;padding:0}
+.cbp-wcbo-box{position:relative;width:100%;border-radius:20px;overflow:hidden;background:#000;border:6px solid #000}
+.cbp-wcbo-frame{display:block;width:100%;height:85vh;height:85dvh;min-height:750px;max-height:1000px;border:0;background:#000}
+@media (max-width:720px){
+  .cbp-wcbo{padding:16px 10px}
+  .cbp-wcbo-box{border-radius:14px;border-width:3px}
+  .cbp-wcbo-frame{height:76vh;height:76dvh;min-height:500px}
+}
+</style>
+<div class="cbp-wcbo">
+<div class="cbp-wcbo-in">
   <div style="text-align: center; margin-bottom: 14px;">
     {{T:t001}}
   </div>
 
-  <div style="position: relative; width: 100%; border-radius: 20px; overflow: hidden; background: #000; border: 6px solid #000;">
+  <div class="cbp-wcbo-box">
     <iframe
+      class="cbp-wcbo-frame"
       src="https://lassolas.github.io/chessboxing-worlds-2026/?lang=fr"
       title="Championnats du Monde de Chessboxing — Istanbul 2026"
-      style="display: block; width: 100%; height: 85vh; min-height: 750px; max-height: 1000px; border: 0; background: #000;"
       loading="lazy"
       allow="fullscreen"
       allowfullscreen
