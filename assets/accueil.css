@@ -109,10 +109,10 @@ section{padding:80px 0}
 .s-prix h3{font-size:32px;margin-bottom:14px}
 .s-prix .s-p{font-family:"Passion One",Impact,sans-serif;font-size:54px;color:var(--fort);line-height:1;margin-bottom:16px}
 .s-prix .s-top-choix .s-p{color:var(--noir)}
+.s-prix .s-p b{font-weight:inherit}
+.s-prix .s-p s{display:block;font-family:Inter,system-ui,sans-serif;font-size:16px;color:var(--doux);margin-bottom:4px}
 .s-prix .s-p span{display:block;font-family:Inter,system-ui,sans-serif;font-size:14px;color:var(--doux);margin-top:6px}
 .s-prix .s-top-choix .s-p span{color:#6b6459}
-.s-prix .s-reduit{display:inline-block;align-self:flex-start;margin:-4px 0 18px;padding:5px 12px;border-radius:40px;font-size:13px;font-weight:600;color:var(--fort);border:1px solid var(--line2)}
-.s-prix .s-top-choix .s-reduit{color:#2a2620;border-color:#d8cfbe}
 .s-tarifs p.s-note{margin:28px 0 0;font-size:14px;color:var(--doux);text-align:center}
 .s-prix ul{padding-left:18px;margin:0 0 26px;flex:1}
 .s-prix li{margin-bottom:6px}
@@ -149,3 +149,10 @@ section{padding:80px 0}
 .s-libre img{max-width:100%;height:auto;border-radius:14px}
 .s-libre ul,.s-libre ol{font-size:18px}
 .s-libre a{color:var(--fort);text-decoration-color:var(--or)}
+.s-tarif-choix{display:flex;flex-wrap:wrap;gap:8px;margin:-10px 0 30px}
+.s-tarif-choix[hidden]{display:none}
+.s-tarif-choix button{font:inherit;font-size:15px;font-weight:600;color:var(--fort);background:transparent;border:1px solid var(--line2);border-radius:40px;padding:9px 18px;cursor:pointer;text-align:left;line-height:1.2}
+.s-tarif-choix button small{display:block;font-size:12px;font-weight:400;color:var(--doux)}
+.s-tarif-choix button[aria-pressed="true"]{background:var(--or);border-color:var(--or);color:var(--noir)}
+.s-tarif-choix button[aria-pressed="true"] small{color:#3b3428}
+.s-tarif-choix button:focus-visible{outline:3px solid var(--or);outline-offset:2px}

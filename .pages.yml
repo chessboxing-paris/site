@@ -131,7 +131,8 @@ content:
               - { name: nom, label: Nom, type: string }
               - { name: prix, label: Prix, type: string }
               - { name: duree, label: Sous le prix (durée), type: string }
-              - { name: reduit, label: "Tarifs réduits (sous le prix, laisser vide si aucun)", type: string }
+              - { name: prix_reduit, label: "Prix réduit (étudiant·e, femme, demandeur·se d'emploi) — vide si aucun", type: string }
+              - { name: prix_couple, label: "Prix en couple, pour 2 abonnements — vide si aucun", type: string }
               - { name: texte, label: Description, type: text }
               - { name: points, label: Ce qui est inclus, type: string, list: true }
               - { name: lien, label: Lien d'inscription, type: string }

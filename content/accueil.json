@@ -240,7 +240,8 @@
         "nom": "Formule Chauffe Marcel",
         "prix": "50 €",
         "duree": "une fois seulement",
-        "reduit": "",
+        "prix_reduit": "",
+        "prix_couple": "",
         "texte": "Une affiliation symbolique pour soutenir le club et rester impliqué dans la communauté.",
         "points": [
           "5 séances cours & sparring",
@@ -254,7 +255,8 @@
         "nom": "Formule Chessboxer",
         "prix": "400 €",
         "duree": "de septembre 2026 à juin 2027",
-        "reduit": "Réduit 280 € · Couple 560 € pour 2",
+        "prix_reduit": "280 €",
+        "prix_couple": "560 €",
         "texte": "Un accompagnement global aux échecs et en boxe, pour progresser quand on débute.",
         "points": [
           "Cours d'échecs hebdomadaires",
@@ -269,7 +271,8 @@
         "nom": "Formule Ultimate",
         "prix": "650 €",
         "duree": "par an",
-        "reduit": "Réduit 455 € · Couple 910 € pour 2",
+        "prix_reduit": "455 €",
+        "prix_couple": "910 €",
         "texte": "",
         "points": [
           "Toute la Formule Chessboxer",
@@ -279,7 +282,7 @@
         "mise_en_avant": false
       }
     ],
-    "note": "Tarif réduit : étudiant·es, femmes, demandeur·ses d'emploi (justificatif à montrer au bureau). Couple : un seul paiement pour vous deux."
+    "note": "Tarif réduit : justificatif à montrer au bureau en séance. En couple : un seul paiement pour vos deux abonnements."
   },
   "faq": {
     "titre": "Questions fréquentes",
