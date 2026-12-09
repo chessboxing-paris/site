@@ -13,7 +13,7 @@
       "Les réductions abonnements mi-saison jan-juin 2027 arrivent bientôt.",
       "Profitez de nos packs « Chauffe » pour découvrir le CHESSBOXING : 5 séances à tarif réduit pour venir tester nos activités.",
       "Séances découvertes uniquement sur parrainage.",
-      "Inscription obligatoire : tous les participants doivent être inscrits sur SportEasy avant chaque séance."
+      "Inscription obligatoire : chaque participant s'inscrit à la séance depuis son espace membre."
     ],
     "boutons": [
       {
@@ -246,7 +246,7 @@
           "Affiliation à la Fédération",
           "Valable pour la séance du samedi et du dimanche"
         ],
-        "lien": "https://chessboxing-paris.sporteasy.net/collections/53993/checkout/",
+        "lien": "https://espace.chessboxingparis.com/rejoindre?formule=chauffe",
         "mise_en_avant": false
       },
       {
@@ -261,7 +261,7 @@
           "Sparring (tous les samedis)",
           "Prix réduit couples, femmes, étudiants, chercheurs d'emploi"
         ],
-        "lien": "https://chessboxing-paris.sporteasy.net/collections/53993/checkout/",
+        "lien": "https://espace.chessboxingparis.com/rejoindre?formule=chessboxer",
         "mise_en_avant": true
       },
       {
@@ -273,7 +273,7 @@
           "Toute la Formule Chessboxer",
           "2 cours de boxe / semaine au Racing Club de France"
         ],
-        "lien": "https://chessboxing-paris.sporteasy.net/collections/53993/checkout/",
+        "lien": "https://espace.chessboxingparis.com/rejoindre?formule=ultimate",
         "mise_en_avant": false
       }
     ]
@@ -311,7 +311,7 @@
     "titre": "Venez découvrir le chessboxing",
     "texte": "Avec la formule « Chauffe Marcel » à 50 € vous bénéficiez de 5 cours de 2h pendant les créneaux du week-end.",
     "bouton": "Je veux la formule « Chauffe Marcel »",
-    "lien": "https://chessboxing-paris.sporteasy.net/collections/32271/"
+    "lien": "https://espace.chessboxingparis.com/rejoindre?formule=chauffe"
   },
   "boutique": {
     "titre": "La boutique",
