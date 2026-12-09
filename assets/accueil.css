@@ -111,6 +111,9 @@ section{padding:80px 0}
 .s-prix .s-top-choix .s-p{color:var(--noir)}
 .s-prix .s-p span{display:block;font-family:Inter,system-ui,sans-serif;font-size:14px;color:var(--doux);margin-top:6px}
 .s-prix .s-top-choix .s-p span{color:#6b6459}
+.s-prix .s-reduit{display:inline-block;align-self:flex-start;margin:-4px 0 18px;padding:5px 12px;border-radius:40px;font-size:13px;font-weight:600;color:var(--fort);border:1px solid var(--line2)}
+.s-prix .s-top-choix .s-reduit{color:#2a2620;border-color:#d8cfbe}
+.s-tarifs p.s-note{margin:28px 0 0;font-size:14px;color:var(--doux);text-align:center}
 .s-prix ul{padding-left:18px;margin:0 0 26px;flex:1}
 .s-prix li{margin-bottom:6px}
 .s-prix .s-btn{align-self:flex-start}

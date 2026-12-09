@@ -240,6 +240,7 @@
         "nom": "Formule Chauffe Marcel",
         "prix": "50 €",
         "duree": "une fois seulement",
+        "reduit": "",
         "texte": "Une affiliation symbolique pour soutenir le club et rester impliqué dans la communauté.",
         "points": [
           "5 séances cours & sparring",
@@ -253,13 +254,13 @@
         "nom": "Formule Chessboxer",
         "prix": "400 €",
         "duree": "de septembre 2026 à juin 2027",
+        "reduit": "Réduit 280 € · Couple 560 € pour 2",
         "texte": "Un accompagnement global aux échecs et en boxe, pour progresser quand on débute.",
         "points": [
           "Cours d'échecs hebdomadaires",
           "Tournois & masterclass d'échecs hebdomadaires",
           "1 cours de chessboxing (week-end)",
-          "Sparring (tous les samedis)",
-          "Prix réduit couples, femmes, étudiants, chercheurs d'emploi"
+          "Sparring (tous les samedis)"
         ],
         "lien": "https://espace.chessboxingparis.com/rejoindre?formule=chessboxer",
         "mise_en_avant": true
@@ -268,6 +269,7 @@
         "nom": "Formule Ultimate",
         "prix": "650 €",
         "duree": "par an",
+        "reduit": "Réduit 455 € · Couple 910 € pour 2",
         "texte": "",
         "points": [
           "Toute la Formule Chessboxer",
@@ -276,7 +278,8 @@
         "lien": "https://espace.chessboxingparis.com/rejoindre?formule=ultimate",
         "mise_en_avant": false
       }
-    ]
+    ],
+    "note": "Tarif réduit : étudiant·es, femmes, demandeur·ses d'emploi (justificatif à montrer au bureau). Couple : un seul paiement pour vous deux."
   },
   "faq": {
     "titre": "Questions fréquentes",
