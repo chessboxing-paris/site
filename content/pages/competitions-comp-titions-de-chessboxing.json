@@ -33,7 +33,7 @@
   "t026": "Échecs ou boxe : 3 minutes chez les seniors, avec 1 minute de pause entre chaque round (coaching échiquéen strictement interdit). Chez les masters (40+), la boxe dure <strong>2 minutes</strong>.",
   "t027": "5<span>/</span>7<span>/</span>11",
   "t028": "Rounds",
-  "t029": "5 rounds en interclub et qualifications WCBO (4′30 à la pendule). 7 rounds en finales des Mondiaux (6′). 9 à 11 rounds en soirées IFC et combats professionnels (7′30 à 9′).",
+  "t029": "5 rounds en interclub et qualifications WCBO (4′30 à la pendule). 7 rounds en finales des Mondiaux (6′). 11 rounds en soirées IFC et combats professionnels (9′), le format original imaginé par Iepe Rubingh.",
   "t030": "Partie nulle",
   "t031": "Si la nulle survient avant le dernier round d’échecs, un round de boxe supplémentaire est disputé. Les juges de boxe tranchent aux points ; en cas d’égalité, moins d’avertissements, puis avantage aux <strong>pièces noires</strong>.",
   "t032": "TKO",
@@ -657,7 +657,7 @@
  "s07": {
   "t611": "Le sommet du spectacle · 7 éditions depuis 2019",
   "t612": "Intellectual Fight Club",
-  "t613": "Des combats en <strong>9 à 11 rounds</strong>, fidèles au format imaginé par Iepe Rubingh, cocréateur du sport. Un matchmaking calibré pour un suspense total jusqu’au dernier coup, des salles mythiques (Cabaret Sauvage, Théâtre de la Mer, L’Olympia, Théâtre de la Renaissance), des commentaires de Grands Maîtres comme <strong>Laurent Fressinet</strong> et <strong>Jules Moussard</strong>, une animation de ring portée par <strong>Monsieur Poulpe</strong> — et la fameuse <strong style=\"color:var(--or)\">couronne IFC</strong> en jeu.",
+  "t613": "Des combats toujours en <strong>11 rounds</strong>, le format original imaginé par Iepe Rubingh, cocréateur du sport. Un matchmaking calibré pour un suspense total jusqu’au dernier coup, des salles mythiques (Cabaret Sauvage, Théâtre de la Mer, L’Olympia, Théâtre de la Renaissance), des commentaires de Grands Maîtres comme <strong>Laurent Fressinet</strong> et <strong>Jules Moussard</strong>, une animation de ring portée par <strong>Monsieur Poulpe</strong> — et la fameuse <strong style=\"color:var(--or)\">couronne IFC</strong> en jeu.",
   "t614": "L’Olympia · Enki Bilal remet la couronne<small>© IFC - Yann Castanier</small>",
   "t615": "La couronne officielle IFC<small>© IFC - Yann Castanier</small>",
   "t616": "<strong>Focus Chessboxing Paris :</strong> dans le bas de chaque carte ci-dessous, seuls les combats impliquant des combattants parisiens sont mis en avant (chaque édition IFC compte d’autres affiches). Le gant repère les combattants du club et le vainqueur apparaît en blanc.",
