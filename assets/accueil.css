@@ -110,6 +110,7 @@ section{padding:80px 0}
 .s-prix .s-p{font-family:"Passion One",Impact,sans-serif;font-size:54px;color:var(--fort);line-height:1;margin-bottom:16px}
 .s-prix .s-top-choix .s-p{color:var(--noir)}
 .s-prix .s-p b{font-weight:inherit}
+.s-prix .s-p .s-eco{display:inline-block;vertical-align:middle;margin-left:10px;font-style:normal;font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:700;color:var(--noir);background:var(--or);border-radius:40px;padding:4px 10px;position:relative;top:-6px}
 .s-prix .s-p s{display:block;font-family:Inter,system-ui,sans-serif;font-size:16px;color:var(--doux);margin-bottom:4px}
 .s-prix .s-p span{display:block;font-family:Inter,system-ui,sans-serif;font-size:14px;color:var(--doux);margin-top:6px}
 .s-prix .s-top-choix .s-p span{color:#6b6459}

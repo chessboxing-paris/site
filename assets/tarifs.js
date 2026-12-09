@@ -5,6 +5,8 @@
   var cards = document.querySelectorAll(".s-prix .s-p");
   var links = document.querySelectorAll(".s-prix article a.s-btn");
   box.hidden = false;
+  function euros(t) { var n = parseFloat(String(t || "").replace(/\s/g, "").replace(",", ".")); return isNaN(n) ? 0 : n; }
+  function fmt(n) { return n.toLocaleString("fr-FR", { maximumFractionDigits: 2 }) + " €"; }
   function esc(t) { var d = document.createElement("div"); d.textContent = t; return d.innerHTML; }
   function show(mode) {
     box.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.tarif === mode)); });
@@ -13,9 +15,14 @@
       if (!price) {
         p.innerHTML = "<b>" + esc(p.dataset.normal) + "</b><span>" + esc(mode === "normal" ? p.dataset.duree : "tarif unique") + "</span>";
       } else {
-        var was = mode === "couple" ? "" : "<s>" + esc(p.dataset.normal) + "</s>";
-        var sub = mode === "couple" ? "pour 2 abonnements · " + p.dataset.duree : p.dataset.duree;
-        p.innerHTML = was + "<b>" + esc(price) + "</b><span>" + esc(sub) + "</span>";
+        // Compare with what it would cost without the reduction (2 full-price subscriptions for a couple).
+        var full = euros(p.dataset.normal) * (mode === "couple" ? 2 : 1);
+        var now = euros(price);
+        var save = full && now && full > now ? full - now : 0;
+        var was = full ? "<s>" + fmt(full) + (mode === "couple" ? " pour 2 abonnements" : "") + "</s>" : "";
+        var badge = save ? '<em class="s-eco">−' + fmt(save) + "</em>" : "";
+        var sub = mode === "couple" ? "pour vous deux · " + p.dataset.duree : p.dataset.duree;
+        p.innerHTML = was + "<b>" + esc(price) + "</b>" + badge + "<span>" + esc(sub) + "</span>";
       }
     });
     links.forEach(function (a) {
