@@ -103,7 +103,7 @@ def render(d):
                     + f'<a class="s-btn{"" if top else " s-ghost"}" href="{link(fo["lien"])}"{ext(fo["lien"])}>Adhérer</a></article>')
     out.append(f'<section data-cms="formules" class="s-tarifs" id="formules"><span id="68498da60573f056cf4cf4cf"></span><div class="s-wrap"><h2>{e(f["titre"])}</h2><p class="s-intro">{e(f["intro"])}</p>'
                 f'<div class="s-tarif-choix" role="group" aria-label="Afficher les tarifs" hidden>'
-                f'<button type="button" data-tarif="normal" aria-pressed="true">Tarif normal</button>'
+                f'<button type="button" data-tarif="normal" aria-pressed="true">Plein tarif</button>'
                 f'<button type="button" data-tarif="reduit" aria-pressed="false">Tarif réduit<small>étudiant·e, chômeur·se, femme</small></button>'
                 f'<button type="button" data-tarif="couple" aria-pressed="false">En couple<small>prix pour 2 abonnements</small></button></div>'
                 f'<div class="s-prix">{"".join(arts)}</div>{f'<p class="s-note">{e(f["note"])}</p>' if f.get("note") else ""}</div><script src="{{{{P}}}}assets/tarifs.js" defer></script></section>')
