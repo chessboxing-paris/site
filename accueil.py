@@ -79,8 +79,13 @@ def render(d):
         f'<article><img src="{img(k["image"])}" alt="{e(k["image_alt"])}" loading="lazy"><h3>{e(k["titre"])}</h3><p>{e(k["texte"])}</p>'
         + (f'<p class="s-credit">{e(k["credit"])}</p>' if k.get("credit") else "") + "</article>" for k in s["cartes"])
     out.append(f'<section data-cms="services" class="s-services"><div class="s-wrap"><h2>{e(s["titre"])}</h2><p class="s-intro">{e(s["intro"])}</p><div class="s-cards">{cards}</div></div></section>')
-    photos = "".join(f'<img src="{img(ph["image"])}" alt="{e(ph["image_alt"])}" loading="lazy">' for ph in c["photos"])
-    out.append(f'<section data-cms="champions" class="s-texte"><div class="s-wrap s-col"><h2>{e(c["titre"])}</h2>{rich(c["texte"])}</div><div class="s-galerie" tabindex="0" aria-label="Photos du club">{photos}</div></section>')
+    photos = "".join(f'<img src="{img(ph["image"])}" alt="{e(ph["image_alt"])}" loading="lazy" data-pos="{q}" style="--pos:{q}">' for k, ph in enumerate(c["photos"]) for q in [k if k <= len(c["photos"]) // 2 else k - len(c["photos"])])
+    out.append(f'<section data-cms="champions" class="s-texte"><div class="s-wrap s-col"><h2>{e(c["titre"])}</h2>{rich(c["texte"])}</div>'
+               f'<div class="s-galerie" role="region" aria-roledescription="carrousel" aria-label="Photos du club">'
+               f'<div class="s-piste">{photos}</div>'
+               f'<button class="s-fl s-prec" type="button" aria-label="Photo précédente">&#8249;</button>'
+               f'<button class="s-fl s-suiv" type="button" aria-label="Photo suivante">&#8250;</button>'
+               f'<div class="s-points"></div></div><script src="{{{{P}}}}assets/galerie.js" defer></script></section>')
     avis = "".join(f'<blockquote><p>{e(a["texte"])}</p><cite>{e(a["auteur"])}</cite></blockquote>' for a in d["avis"])
     out.append(f'<section data-cms="avis" class="s-avis"><div class="s-wrap">{avis}</div></section>')
     ebts = "".join(btn(b, "s-btn" if k == 0 else "s-btn s-ghost") for k, b in enumerate(es.get("boutons", [])))
