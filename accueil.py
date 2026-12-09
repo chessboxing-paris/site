@@ -95,11 +95,18 @@ def render(d):
         top = fo.get("mise_en_avant")
         li = "".join(f"<li>{e(x)}</li>" for x in fo.get("points", []))
         arts.append(f'<article{" class=\"s-top-choix\"" if top else ""}>' + ('<div class="s-badge">Populaire</div>' if top else "")
-                    + f'<h3>{e(fo["nom"])}</h3><div class="s-p">{e(fo["prix"])}<span>{e(fo["duree"])}</span></div>'
-                    + (f'<p class="s-reduit">{e(fo["reduit"])}</p>' if fo.get("reduit") else "")
+                    + f'<h3>{e(fo["nom"])}</h3><div class="s-p" data-normal="{e(fo["prix"])}" data-duree="{e(fo["duree"])}"'
+                    + (f' data-reduit="{e(fo["prix_reduit"])}"' if fo.get("prix_reduit") else "")
+                    + (f' data-couple="{e(fo["prix_couple"])}"' if fo.get("prix_couple") else "")
+                    + f'><b>{e(fo["prix"])}</b><span>{e(fo["duree"])}</span></div>'
                     + (f'<p>{e(fo["texte"])}</p>' if fo.get("texte") else "") + f'<ul>{li}</ul>'
                     + f'<a class="s-btn{"" if top else " s-ghost"}" href="{link(fo["lien"])}"{ext(fo["lien"])}>Adhérer</a></article>')
-    out.append(f'<section data-cms="formules" class="s-tarifs" id="formules"><span id="68498da60573f056cf4cf4cf"></span><div class="s-wrap"><h2>{e(f["titre"])}</h2><p class="s-intro">{e(f["intro"])}</p><div class="s-prix">{"".join(arts)}</div>{f'<p class="s-note">{e(f["note"])}</p>' if f.get("note") else ""}</div></section>')
+    out.append(f'<section data-cms="formules" class="s-tarifs" id="formules"><span id="68498da60573f056cf4cf4cf"></span><div class="s-wrap"><h2>{e(f["titre"])}</h2><p class="s-intro">{e(f["intro"])}</p>'
+                f'<div class="s-tarif-choix" role="group" aria-label="Afficher les tarifs" hidden>'
+                f'<button type="button" data-tarif="normal" aria-pressed="true">Tarif normal</button>'
+                f'<button type="button" data-tarif="reduit" aria-pressed="false">Tarif réduit<small>étudiant·e, chômeur·se, femme</small></button>'
+                f'<button type="button" data-tarif="couple" aria-pressed="false">En couple<small>prix pour 2 abonnements</small></button></div>'
+                f'<div class="s-prix">{"".join(arts)}</div>{f'<p class="s-note">{e(f["note"])}</p>' if f.get("note") else ""}</div><script src="{{{{P}}}}assets/tarifs.js" defer></script></section>')
     qs = "".join(f'<details><summary>{e(q["question"])}</summary>{rich(q["reponse"])}</details>' for q in d["faq"]["questions"])
     out.append(f'<section data-cms="faq" class="s-faq"><div class="s-wrap s-col"><h2>{e(d["faq"]["titre"])}</h2>{qs}</div></section>')
     ct = d["cta"]
