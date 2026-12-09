@@ -31,25 +31,49 @@ def btn(b, cls="s-btn"):
     return f'<a class="{cls}" href="{link(b["lien"])}"{ext(b["lien"])}>{e(b["texte"])}</a>'
 
 
+JOURS = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"]
+DISCIPLINES = {"boxe": ("Boxe", "#d9917f"), "echecs": ("Échecs", "#8fb3d9"), "chessboxing": ("Chessboxing", "#F2B54F")}
+
+
+def planning(p):
+    """Semaine type rendue en grille (une colonne par jour), à partir de planning.seances."""
+    cols = []
+    for j in JOURS:
+        ss = sorted((x for x in p["seances"] if x.get("jour") == j), key=lambda x: x.get("debut", ""))
+        cartes = "".join(
+            f'<div class="s-seance s-{e(x.get("discipline", ""))}"><strong>{e(x.get("titre"))}</strong>'
+            f'<span class="s-h">{e(x.get("debut"))}–{e(x.get("fin"))}</span><br><span class="s-l">{e(x.get("lieu"))}</span></div>'
+            for x in ss)
+        cols.append(f'<div class="s-jour{"" if ss else " s-vide"}"><h3>{j}</h3>{cartes}</div>')
+    leg = "".join(f'<span style="--c:{c}">{n}</span>' for n, c in DISCIPLINES.values())
+    titre = f'<h2>{e(p.get("titre") or "Le planning")}</h2>'
+    intro = f'<p class="s-intro">{e(p["intro"])}</p>' if p.get("intro") else ""
+    return f'{titre}{intro}<div class="s-semaine">{"".join(cols)}</div><div class="s-legende">{leg}</div>'
+
+
 def render(d):
     h, i, s, c, es, f = d["hero"], d["infos"], d["services"], d["champions"], d["essor"], d["formules"]
     out = []
     out.append(f'''<section data-cms="hero" class="s-hero">
-  <img src="{img(h["image"])}" alt="{e(h["image_alt"])}" fetchpriority="high">
-  <div class="s-wrap s-txt">
-    <div class="s-kick">{e(h["accroche"])}</div>
-    <h1>{e(h["titre"])}</h1>
-    <p>{e(h["texte"]).replace(chr(10), "<br>")}</p>
-    <a class="s-btn" href="#formules">{e(h["bouton"])}</a>
+  <div class="s-wrap">
+    <div class="s-pan">
+      <div class="s-kick">{e(h["accroche"])}</div>
+      <h1>{e(h["titre"])}</h1>
+      <p>{e(h["texte"]).replace(chr(10), "<br>")}</p>
+      <div class="s-btns"><a class="s-btn" href="#formules">{e(h["bouton"])}</a><a class="s-btn s-ghost" href="#planning">Voir le planning</a></div>
+    </div>
+    <figure class="s-photo"><img src="{img(h["image"])}" alt="{e(h["image_alt"])}" fetchpriority="high"></figure>
   </div>
 </section>''')
     pts = "".join(f"<li>{e(p)}</li>" for p in i["points"])
     bts = "".join(btn(b, "s-btn" if k == 0 else "s-btn s-ghost") for k, b in enumerate(i.get("boutons", [])))
-    out.append(f'<section data-cms="infos" class="s-infos"><div class="s-wrap"><h2>{e(i["titre"])}</h2><ul>{pts}</ul><div class="s-btns">{bts}</div></div></section>')
+    out.append(f'<section data-cms="infos" class="s-infos"><div class="s-wrap"><div><h2>{e(i["titre"])}</h2><ul>{pts}</ul><div class="s-btns">{bts}</div></div></div></section>')
     out.append(f'<section data-cms="presentation" class="s-texte"><div class="s-wrap s-col"><h2>{e(d["presentation"]["titre"])}</h2>{rich(d["presentation"]["texte"])}</div></section>')
     p = d["planning"]
-    if p.get("image"):
-        out.append(f'<section data-cms="planning" class="s-planning"><div class="s-wrap"><img src="{img(p["image"])}" alt="{e(p["image_alt"])}" loading="lazy"></div></section>')
+    if p.get("seances"):
+        out.append(f'<section data-cms="planning" class="s-planning" id="planning"><div class="s-wrap">{planning(p)}</div></section>')
+    elif p.get("image"):
+        out.append(f'<section data-cms="planning" class="s-planning" id="planning"><div class="s-wrap"><img src="{img(p["image"])}" alt="{e(p["image_alt"])}" loading="lazy"></div></section>')
     out.append(f'<section data-cms="histoire" class="s-texte s-noir"><div class="s-wrap s-col"><h2>{e(d["histoire"]["titre"])}</h2>{rich(d["histoire"]["texte"])}</div></section>')
     cards = "".join(
         f'<article><img src="{img(k["image"])}" alt="{e(k["image_alt"])}" loading="lazy"><h3>{e(k["titre"])}</h3><p>{e(k["texte"])}</p>'
@@ -73,7 +97,7 @@ def render(d):
     qs = "".join(f'<details><summary>{e(q["question"])}</summary>{rich(q["reponse"])}</details>' for q in d["faq"]["questions"])
     out.append(f'<section data-cms="faq" class="s-faq"><div class="s-wrap s-col"><h2>{e(d["faq"]["titre"])}</h2>{qs}</div></section>')
     ct = d["cta"]
-    out.append(f'<section data-cms="cta" class="s-cta"><div class="s-wrap"><h2>{e(ct["titre"])}</h2><p>{e(ct["texte"])}</p><a class="s-btn" href="{link(ct["lien"])}"{ext(ct["lien"])}>{e(ct["bouton"])}</a></div></section>')
+    out.append(f'<section data-cms="cta" class="s-cta"><div class="s-wrap"><div><h2>{e(ct["titre"])}</h2><p>{e(ct["texte"])}</p><a class="s-btn" href="{link(ct["lien"])}"{ext(ct["lien"])}>{e(ct["bouton"])}</a></div></div></section>')
     bo = d["boutique"]
     out.append(f'<section data-cms="boutique" class="s-duo"><div class="s-wrap"><img src="{img(bo["image"])}" alt="{e(bo["image_alt"])}" loading="lazy"><div><h2>{e(bo["titre"])}</h2>{rich(bo["texte"])}<a class="s-btn" href="{link(bo["lien"])}"{ext(bo["lien"])}>{e(bo["bouton"])}</a></div></div></section>')
     out.append(f'''<section data-cms="contact" class="s-contact" id="contact">

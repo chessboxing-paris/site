@@ -11,7 +11,7 @@ EMAIL = "contact@chessboxingparis.com"
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-         '<link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">')
+         '<link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">')
 
 IG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>'
 WA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>'
@@ -57,7 +57,7 @@ def header(current, p):
     return f'''<a class="s-skip" href="#main">Aller au contenu</a>
 <header class="s-top">
   <div class="s-wrap">
-    <a class="s-logo" href="{p}./"><img src="{p}img/logo.png" alt="Chessboxing Paris" width="150" height="60"></a>
+    <a class="s-logo" href="{p}./"><img src="{p}img/logo-horizontal.png" alt="Chessboxing Paris" width="176" height="28"></a>
     <button class="s-burger" aria-label="Menu" aria-expanded="false">{BURGER}</button>
     <nav>
       {grp("Vie du club", VIE)}
@@ -65,7 +65,8 @@ def header(current, p):
       <a href="{p}./#formules">Formules</a>
       <a href="{p}./#contact">Contact</a>
       <span class="s-soc"><a href="https://instagram.com/chessboxingparis" target="_blank" rel="noopener" aria-label="Instagram">{IG}</a><a href="https://chat.whatsapp.com/HmdaGqhkMjO8ZLsoGLKDnB" target="_blank" rel="noopener" aria-label="WhatsApp">{WA}</a></span>
-      <a class="s-btn" href="https://pendule.chessboxingparis.com/" target="_blank" rel="noopener">Teste notre pendule</a>
+      <a href="https://pendule.chessboxingparis.com/" target="_blank" rel="noopener">Pendule</a>
+      <a class="s-btn" href="https://espace.chessboxingparis.com/">Espace membre</a>
     </nav>
   </div>
 </header>'''
