@@ -45,8 +45,21 @@ content:
         label: Planning
         type: object
         fields:
-          - { name: image, label: Image du planning, type: image }
-          - { name: image_alt, label: Description, type: string }
+          - { name: titre, label: Titre, type: string }
+          - { name: intro, label: Phrase d'introduction, type: string }
+          - name: seances
+            label: Séances de la semaine
+            type: object
+            list: true
+            fields:
+              - { name: jour, label: Jour, type: select, options: { values: [Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche] } }
+              - { name: discipline, label: Discipline, type: select, options: { values: [{ value: boxe, label: Boxe }, { value: echecs, label: Échecs }, { value: chessboxing, label: Chessboxing }] } }
+              - { name: titre, label: Nom de la séance, type: string }
+              - { name: debut, label: Début (ex. 20:00), type: string }
+              - { name: fin, label: Fin (ex. 21:15), type: string }
+              - { name: lieu, label: Lieu, type: string }
+          - { name: image, label: Image du planning (utilisée seulement s'il n'y a aucune séance), type: image }
+          - { name: image_alt, label: Description de l'image, type: string }
       - name: histoire
         label: Histoire du club
         type: object

@@ -31,6 +31,90 @@
     "texte": "<p>Imaginé en bande dessinée par Enki Bilal en 1992, le chessboxing connaît aujourd’hui un véritable essor. Compétitions, médias, combat à l’Olympia en juillet 2024 dans le cadre de l’Olympiade Culturelle de Paris : la discipline séduit un public toujours plus large.</p><p>La <a href=\"https://www.chessboxingfrance.fr/\">Fédération Chessboxing France</a> compte désormais près de 2 000 adhérents et une vingtaine de clubs actifs dans les plus grandes villes de France.</p><p>Fondé en 2019, Chessboxing Paris fait partie des pionniers. Le club fédère aujourd’hui une communauté d’environ 200 membres, portée par une quarantaine d’adhérents assidus.</p><p>Que vous soyez <strong>compétiteur</strong>, <strong>loisir</strong> ou <strong>débutant</strong> dans l'une ou même les deux disciplines, nous vous accueillerons avec un grand sourire, un gambit et un touche-épaule. Notre force est notre communauté bienveillante, alors rassurez-vous...</p><p>Nous sommes des joueurs d'échecs après tout 😈</p>"
   },
   "planning": {
+    "titre": "Le planning de la semaine",
+    "intro": "Saison 2026-2027. Les horaires peuvent bouger pendant les vacances scolaires.",
+    "seances": [
+      {
+        "jour": "Lundi",
+        "discipline": "boxe",
+        "titre": "Boxe débutants",
+        "debut": "20:00",
+        "fin": "21:15",
+        "lieu": "Racing Club de France, Paris 7"
+      },
+      {
+        "jour": "Lundi",
+        "discipline": "boxe",
+        "titre": "Boxe confirmés",
+        "debut": "21:00",
+        "fin": "22:30",
+        "lieu": "Racing Club de France, Paris 7"
+      },
+      {
+        "jour": "Mardi",
+        "discipline": "echecs",
+        "titre": "Tournoi ChessBar",
+        "debut": "19:00",
+        "fin": "20:00",
+        "lieu": "Application ChessBar"
+      },
+      {
+        "jour": "Mercredi",
+        "discipline": "boxe",
+        "titre": "Boxe débutants",
+        "debut": "20:00",
+        "fin": "21:15",
+        "lieu": "Racing Club de France, Paris 7"
+      },
+      {
+        "jour": "Mercredi",
+        "discipline": "boxe",
+        "titre": "Boxe confirmés",
+        "debut": "21:00",
+        "fin": "22:30",
+        "lieu": "Racing Club de France, Paris 7"
+      },
+      {
+        "jour": "Jeudi",
+        "discipline": "echecs",
+        "titre": "Échecs en ligne (Elo < 1400)",
+        "debut": "20:15",
+        "fin": "21:15",
+        "lieu": "En ligne"
+      },
+      {
+        "jour": "Samedi",
+        "discipline": "echecs",
+        "titre": "Échecs",
+        "debut": "10:00",
+        "fin": "12:00",
+        "lieu": "Palamède échecs, Paris 16"
+      },
+      {
+        "jour": "Samedi",
+        "discipline": "boxe",
+        "titre": "Sparring",
+        "debut": "18:00",
+        "fin": "20:00",
+        "lieu": "Gymnase Buffault, Paris 9"
+      },
+      {
+        "jour": "Dimanche",
+        "discipline": "chessboxing",
+        "titre": "Chessboxing",
+        "debut": "10:00",
+        "fin": "12:00",
+        "lieu": "Camilienne, Paris 12"
+      },
+      {
+        "jour": "Dimanche",
+        "discipline": "echecs",
+        "titre": "Tournoi en ligne du club",
+        "debut": "18:00",
+        "fin": "19:00",
+        "lieu": "En ligne"
+      }
+    ],
     "image": "img/accueil/planning-2026-2027.png",
     "image_alt": "Planning de la saison 2026-2027 : séances d'échecs, de boxe et de chessboxing du lundi au dimanche."
   },
