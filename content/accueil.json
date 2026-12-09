@@ -92,7 +92,7 @@
       },
       {
         "jour": "Samedi",
-        "discipline": "boxe",
+        "discipline": "chessboxing",
         "titre": "Sparring",
         "debut": "18:00",
         "fin": "20:00",
@@ -100,7 +100,7 @@
       },
       {
         "jour": "Dimanche",
-        "discipline": "chessboxing",
+        "discipline": "boxe",
         "titre": "Chessboxing",
         "debut": "10:00",
         "fin": "12:00",
