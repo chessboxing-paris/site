@@ -53,7 +53,7 @@ content:
             list: true
             fields:
               - { name: jour, label: Jour, type: select, options: { values: [Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche] } }
-              - { name: discipline, label: Discipline, type: select, options: { values: [{ value: boxe, label: Boxe }, { value: echecs, label: Échecs }, { value: chessboxing, label: Chessboxing }] } }
+              - { name: discipline, label: Focus, type: select, options: { values: [{ value: boxe, label: Focus boxe }, { value: echecs, label: Focus échecs }, { value: chessboxing, label: Focus chessboxing }] } }
               - { name: titre, label: Nom de la séance, type: string }
               - { name: debut, label: Début (ex. 20:00), type: string }
               - { name: fin, label: Fin (ex. 21:15), type: string }

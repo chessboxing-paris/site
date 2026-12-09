@@ -32,7 +32,7 @@ def btn(b, cls="s-btn"):
 
 
 JOURS = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"]
-DISCIPLINES = {"boxe": ("Boxe", "#d9917f"), "echecs": ("Échecs", "#8fb3d9"), "chessboxing": ("Chessboxing", "#F2B54F")}
+DISCIPLINES = {"boxe": ("Focus boxe", "#d9917f"), "echecs": ("Focus échecs", "#8fb3d9"), "chessboxing": ("Focus chessboxing", "#F2B54F")}
 
 
 def planning(p):
