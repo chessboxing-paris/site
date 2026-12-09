@@ -97,7 +97,7 @@ def render(d):
         arts.append(f'<article{" class=\"s-top-choix\"" if top else ""}>' + ('<div class="s-badge">Populaire</div>' if top else "")
                     + f'<h3>{e(fo["nom"])}</h3><div class="s-p">{e(fo["prix"])}<span>{e(fo["duree"])}</span></div>'
                     + (f'<p>{e(fo["texte"])}</p>' if fo.get("texte") else "") + f'<ul>{li}</ul>'
-                    + f'<a class="s-btn{"" if top else " s-ghost"}" href="{link(fo["lien"])}"{ext(fo["lien"])}>+ d\'infos</a></article>')
+                    + f'<a class="s-btn{"" if top else " s-ghost"}" href="{link(fo["lien"])}"{ext(fo["lien"])}>Adhérer</a></article>')
     out.append(f'<section data-cms="formules" class="s-tarifs" id="formules"><span id="68498da60573f056cf4cf4cf"></span><div class="s-wrap"><h2>{e(f["titre"])}</h2><p class="s-intro">{e(f["intro"])}</p><div class="s-prix">{"".join(arts)}</div></div></section>')
     qs = "".join(f'<details><summary>{e(q["question"])}</summary>{rich(q["reponse"])}</details>' for q in d["faq"]["questions"])
     out.append(f'<section data-cms="faq" class="s-faq"><div class="s-wrap s-col"><h2>{e(d["faq"]["titre"])}</h2>{qs}</div></section>')
