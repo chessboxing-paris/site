@@ -1011,6 +1011,11 @@
     "type": "text"
    },
    {
+    "name": "t233",
+    "label": "Point · Départage : si le blitz du R2 se termine sans…",
+    "type": "text"
+   },
+   {
     "name": "t193",
     "label": "Point · Catégories (âge uniquement) : Juniors (−18 ans…",
     "type": "text"
