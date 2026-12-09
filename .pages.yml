@@ -131,10 +131,12 @@ content:
               - { name: nom, label: Nom, type: string }
               - { name: prix, label: Prix, type: string }
               - { name: duree, label: Sous le prix (durée), type: string }
+              - { name: reduit, label: "Tarifs réduits (sous le prix, laisser vide si aucun)", type: string }
               - { name: texte, label: Description, type: text }
               - { name: points, label: Ce qui est inclus, type: string, list: true }
               - { name: lien, label: Lien d'inscription, type: string }
               - { name: mise_en_avant, label: Mise en avant (Populaire), type: boolean }
+          - { name: note, label: "Note sous les formules (tarifs réduits)", type: text }
       - name: faq
         label: Questions fréquentes
         type: object
