@@ -130,6 +130,7 @@ content:
             fields:
               - { name: nom, label: Nom, type: string }
               - { name: prix, label: Prix, type: string }
+              - { name: prix_plein, label: "Prix plein tarif barré (avant la réduction de mi-saison) — vide si aucun", type: string }
               - { name: duree, label: Sous le prix (durée), type: string }
               - { name: prix_reduit, label: "Prix réduit (étudiant·e, femme, demandeur·se d'emploi) — vide si aucun", type: string }
               - { name: prix_couple, label: "Prix en couple, pour 2 abonnements — vide si aucun", type: string }

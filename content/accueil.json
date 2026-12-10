@@ -239,6 +239,7 @@
       {
         "nom": "Formule Chauffe Marcel",
         "prix": "50 €",
+        "prix_plein": "",
         "duree": "une fois seulement",
         "prix_reduit": "",
         "prix_couple": "",
@@ -253,10 +254,11 @@
       },
       {
         "nom": "Formule Chessboxer",
-        "prix": "400 €",
-        "duree": "de septembre 2026 à juin 2027",
-        "prix_reduit": "280 €",
-        "prix_couple": "560 €",
+        "prix": "250 €",
+        "prix_plein": "400 €",
+        "duree": "tarif mi-saison, jusqu'en juin 2027",
+        "prix_reduit": "200 €",
+        "prix_couple": "420 €",
         "texte": "Un accompagnement global aux échecs et en boxe, pour progresser quand on débute.",
         "points": [
           "Cours d'échecs hebdomadaires",
@@ -269,10 +271,11 @@
       },
       {
         "nom": "Formule Ultimate",
-        "prix": "650 €",
-        "duree": "par an",
-        "prix_reduit": "455 €",
-        "prix_couple": "910 €",
+        "prix": "450 €",
+        "prix_plein": "650 €",
+        "duree": "tarif mi-saison, jusqu'en juin 2027",
+        "prix_reduit": "315 €",
+        "prix_couple": "630 €",
         "texte": "",
         "points": [
           "Toute la Formule Chessboxer",
@@ -282,7 +285,7 @@
         "mise_en_avant": false
       }
     ],
-    "note": "Tarif réduit : justificatif à montrer au bureau en séance. En couple : un seul paiement pour vos deux abonnements."
+    "note": "Tarifs de mi-saison, déjà appliqués. Tarif réduit : justificatif à montrer au bureau en séance. En couple : un seul paiement pour vos deux abonnements."
   },
   "faq": {
     "titre": "Questions fréquentes",
