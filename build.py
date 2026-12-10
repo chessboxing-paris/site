@@ -62,7 +62,7 @@ def header(current, p):
     <nav>
       {grp("Vie du club", VIE)}
       {grp("Compétitions", COMP)}
-      <a href="{p}./#formules">Formules</a>
+      <a href="{p}nos-formules"{" aria-current=\"page\"" if current == "nos-formules" else ""}>Formules</a>
       <a href="{p}./#contact">Contact</a>
       <span class="s-soc"><a href="https://instagram.com/chessboxingparis" target="_blank" rel="noopener" aria-label="Instagram">{IG}</a><a href="https://chat.whatsapp.com/HmdaGqhkMjO8ZLsoGLKDnB" target="_blank" rel="noopener" aria-label="WhatsApp">{WA}</a></span>
       <a href="https://pendule.chessboxingparis.com/" target="_blank" rel="noopener">Pendule</a>
@@ -195,7 +195,7 @@ def embed(name, s=None):
     s = re.sub(r'https://drive\.google\.com/thumbnail\?id=([A-Za-z0-9_-]+)(&(amp;)?sz=[a-z0-9-]+)?', r'{{P}}img/drive/\1.jpg', s)
     s = s.replace('https://lh7-rt.googleusercontent.com/docsz/AD_4nXcuQJWKFOfSh1Kzyk9MllFmCC_9mSVOHNA5KosUb7HrdZVOvPkSGbYGV5esWquXvHHwxYhQuW8sTchad6kobu0cmJvJojO8iufS60d2ufajoN2_aSQ8TFRx0csc-23cyXy9F8n8cNeF6TAK-9MPuA=s1200?key=c0ZYO3j-QTgBTQJUoOaFFQ', '{{P}}img/drive/docs-1.jpg')
     s = s.replace('https://lh7-rt.googleusercontent.com/docsz/AD_4nXd376Mga9Jnu64GtYuV_lBKsgI4vRnHMsZpD_u5c-EORbUa6c_pS4ZXbZrBvXl8DU56cvOP_lliqy2XVdH9nTR3He02v9iE6MV_x7U9d9jyaM9AszTcYr71s7pGdoToOaCryHyGshDMAkPi_VEJIFk=s1200?key=c0ZYO3j-QTgBTQJUoOaFFQ', '{{P}}img/drive/docs-2.jpg')
-    s = s.replace('https://chessboxingparis.com/#68498da60573f056cf4cf4cf', '{{P}}./#formules')
+    s = s.replace('https://chessboxingparis.com/#68498da60573f056cf4cf4cf', '{{P}}nos-formules')
     s = re.sub(r'https://(www\.)?chessboxingparis\.com/([^"\'\s#)]*)', lambda m: '{{P}}' + (m.group(2) or './'), s)
     s = s.replace(' target="_top"', '')
     s = s.replace('mailto:chessboxingparis@gmail.com', 'mailto:' + EMAIL)
@@ -242,6 +242,11 @@ except Exception:
 page("", "Chessboxing Paris",
      "Rejoignez le Chessboxing Paris, un club en plein essor qui rassemble vos passions : les échecs, la boxe, et ce sport unique et inédit qui combine les deux. Découvrez le chessboxing, sport inventé par Enki Bilal en 1992.",
      accueil.render(json.loads((ROOT / "content" / "accueil.json").read_text(encoding="utf-8"))), css="accueil.css", keywords=KEYWORDS, jsonld=ORG, cms=("file/accueil", "accueil"))
+
+_acc_data = json.loads((ROOT / "content" / "accueil.json").read_text(encoding="utf-8"))
+page("nos-formules", "Nos formules et tarifs · Chessboxing Paris",
+     "Formules et tarifs du club Chessboxing Paris : Chauffe Marcel pour découvrir, Chessboxer et Ultimate à l'année, tarifs réduits et en couple.",
+     accueil.formules(_acc_data["formules"]), css="accueil.css", keywords=KEYWORDS, cms=("file/accueil", "accueil"))
 
 page("vie-du-club", "Vie du club · Chessboxing Paris", "Salles, champions et actualités du club Chessboxing Paris.",
      hub("Vie du club", VIE), css="accueil.css", index=True)
