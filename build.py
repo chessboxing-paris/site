@@ -99,6 +99,17 @@ document.querySelectorAll('.s-top nav a').forEach(function(a){{a.addEventListene
 SITEMAP = []
 
 
+def version_assets(html):
+    """Ajoute ?v=<empreinte> aux CSS et JS du site : un téléphone recharge le fichier dès qu'il change."""
+    import hashlib
+    def v(m):
+        f = ROOT / "assets" / m.group(2)
+        if not f.exists():
+            return m.group(0)
+        return f'{m.group(1)}assets/{m.group(2)}?v={hashlib.sha1(f.read_bytes()).hexdigest()[:8]}"'
+    return re.sub(r'((?:href|src)="[^"]*?)assets/([\w./-]+\.(?:css|js))"', v, html)
+
+
 def page(path, title, desc, body, css="", keywords="", jsonld=None, index=False, own=True, cms=None):
     """path = URL sans slash initial ('' = accueil). index=True -> path/index.html (URL path/)."""
     depth = path.count("/") + (1 if index else 0)
@@ -146,6 +157,7 @@ def page(path, title, desc, body, css="", keywords="", jsonld=None, index=False,
 '''
     out = ROOT / (path + "/index.html" if index and path else (path or "index") + ".html")
     out.parent.mkdir(parents=True, exist_ok=True)
+    html = version_assets(html)
     out.write_text(html, encoding="utf-8")
     SITEMAP.append(url)
     print("écrit", out.relative_to(ROOT))
