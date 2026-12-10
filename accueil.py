@@ -51,6 +51,23 @@ def planning(p):
     return f'{titre}{intro}<div class="s-semaine">{"".join(cols)}</div><div class="s-legende">{leg}</div>'
 
 
+def _euros(t):
+    try:
+        return float(str(t or "").replace("€", "").replace("\u202f", "").replace(" ", "").replace(",", "."))
+    except ValueError:
+        return 0.0
+
+
+def plein_html(fo):
+    """Full-season price struck through before the mid-season price (« réduit de réduit » on the cards)."""
+    return f"<s>{e(fo['prix_plein'])}</s>" if fo.get("prix_plein") else ""
+
+
+def eco_html(fo):
+    save = _euros(fo.get("prix_plein")) - _euros(fo.get("prix"))
+    return f'<em class="s-eco">−{int(save) if save == int(save) else save} €</em>' if fo.get("prix_plein") and save > 0 else ""
+
+
 def formules(f):
     """Page « Nos formules » (données : content/accueil.json, bloc formules)."""
     arts = []
@@ -61,7 +78,8 @@ def formules(f):
                     + f'<h3>{e(fo["nom"])}</h3><div class="s-p" data-normal="{e(fo["prix"])}" data-duree="{e(fo["duree"])}"'
                     + (f' data-reduit="{e(fo["prix_reduit"])}"' if fo.get("prix_reduit") else "")
                     + (f' data-couple="{e(fo["prix_couple"])}"' if fo.get("prix_couple") else "")
-                    + f'><b>{e(fo["prix"])}</b><span>{e(fo["duree"])}</span></div>'
+                    + (f' data-plein="{e(fo["prix_plein"])}"' if fo.get("prix_plein") else "")
+                    + f'>{plein_html(fo)}<b>{e(fo["prix"])}</b>{eco_html(fo)}<span>{e(fo["duree"])}</span></div>'
                     + (f'<p>{e(fo["texte"])}</p>' if fo.get("texte") else "") + f'<ul>{li}</ul>'
                     + f'<a class="s-btn{"" if top else " s-ghost"}" href="{link(fo["lien"])}"{ext(fo["lien"])}>Adhérer</a></article>')
     return (f'<section data-cms="formules" class="s-tarifs" id="formules"><div class="s-wrap"><div class="s-kick">Nos formules</div><h1 style="font-size:clamp(44px,7vw,84px);margin:10px 0 18px">{e(f["titre"])}</h1><p class="s-intro">{e(f["intro"])}</p>'
