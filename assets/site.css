@@ -50,10 +50,15 @@ body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background
 .s-grp .s-sub a{display:block;padding:9px 12px;border-radius:8px}
 .s-grp .s-sub a:hover{background:var(--surf2)}
 .s-grp::before{content:"";position:absolute;left:0;right:0;top:100%;height:12px}
+.s-top .s-esp{display:none;padding:9px 14px;font-size:14px;color:var(--noir);white-space:nowrap;margin-left:auto}
 .s-burger{display:none;background:var(--surf);border:0;border-radius:10px;color:var(--fort);width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer}
 .s-burger svg{width:22px;height:22px;fill:currentColor}
 @media (max-width:900px){
   .s-burger{display:inline-flex}
+  /* Espace membre stays in the bar on phones (outside the burger menu) */
+  .s-top .s-esp{display:inline-flex}
+  .s-top .s-wrap{gap:10px}
+  .s-top nav .s-btn{display:none}
   .s-top nav{display:none;position:absolute;left:0;right:0;top:75px;background:var(--bg);flex-direction:column;align-items:flex-start;gap:16px;padding:20px 24px 28px;border-bottom:1px solid var(--line)}
   .s-top.s-open nav{display:flex;max-height:calc(100vh - 72px);max-height:calc(100dvh - 72px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
   .s-grp .s-gl{color:var(--doux);font-size:12px;letter-spacing:.12em;text-transform:uppercase;pointer-events:none}
@@ -70,4 +75,5 @@ body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background
 .s-foot a:hover{color:var(--fort)}
 .s-foot .s-links{display:flex;flex-direction:column;gap:8px;text-align:right}
 .s-foot .s-small{color:#7d8790;margin-top:10px}
+@media (max-width:420px){.s-top .s-logo img{height:20px}.s-top .s-esp{padding:8px 11px;font-size:13px}}
 @media (max-width:760px){.s-foot .s-wrap{grid-template-columns:1fr}.s-foot .s-links{text-align:left}}

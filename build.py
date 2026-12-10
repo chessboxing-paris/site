@@ -58,6 +58,7 @@ def header(current, p):
 <header class="s-top">
   <div class="s-wrap">
     <a class="s-logo" href="{p}./"><img src="{p}img/logo-horizontal.png" alt="Chessboxing Paris" width="176" height="28"></a>
+    <a class="s-btn s-esp" href="https://espace.chessboxingparis.com/">Espace membre</a>
     <button class="s-burger" aria-label="Menu" aria-expanded="false">{BURGER}</button>
     <nav>
       {grp("Vie du club", VIE)}
