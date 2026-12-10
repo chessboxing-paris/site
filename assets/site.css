@@ -27,6 +27,9 @@ body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background
 /* En-tête */
 .s-top,.s-foot{--bg:#1d2126;--surf:#242a30;--surf2:#2a3138;--surf3:#323a42;--line:#2d343b;--line2:#3a434c;--text:#e4e0d8;--fort:#f4f1ea;--doux:#9aa3ad;--nav:#b2bac3;--or-t:#F2B54F}
 .s-top{background:var(--bg);color:var(--fort);position:sticky;top:0;z-index:50;border-bottom:3px solid var(--or)}
+/* Own compositing layer: mobile browsers (iOS Safari especially) can otherwise lose the sticky header after a scroll
+   that moves the address bar, until the next scroll. */
+.s-top{-webkit-transform:translate3d(0,0,0);transform:translate3d(0,0,0);-webkit-backface-visibility:hidden;backface-visibility:hidden}
 .s-top .s-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
 .s-top .s-logo img{height:26px;width:auto;opacity:.92}
 .s-top nav{display:flex;align-items:center;gap:22px}
