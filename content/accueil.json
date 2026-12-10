@@ -3,16 +3,16 @@
     "accroche": "Mens Sana in Corpore Sano",
     "titre": "Bienvenue au Chessboxing Paris",
     "texte": "Un esprit sain dans un corps sain.\nC'est la devise du premier club de France.",
-    "bouton": "Rejoignez-nous",
+    "bouton": "Rejoins-nous",
     "image": "img/accueil/hero.jpg",
     "image_alt": "Deux joueurs d'échecs en gants et bandes de boxe jouent une partie au temps pendant un entraînement de chessboxing."
   },
   "infos": {
     "titre": "Informations importantes",
     "points": [
-      "Les réductions abonnements mi-saison jan-juin 2027 arrivent bientôt.",
-      "Profitez de nos packs « Chauffe » pour découvrir le CHESSBOXING : 5 séances à tarif réduit pour venir tester nos activités.",
-      "Séances découvertes uniquement sur parrainage.",
+      "Tarifs de mi-saison déjà appliqués, jusqu'au 31 août 2027.",
+      "Profite de la formule « Chauffe Marcel » pour découvrir le CHESSBOXING : 5 séances à 50 €, partageables à deux.",
+      "Pour essayer : les séances ouvertes, avec un simple compte, ou sur invitation d'un membre.",
       "Inscription obligatoire : chaque participant s'inscrit à la séance depuis son espace membre."
     ],
     "boutons": [
@@ -27,8 +27,8 @@
     ]
   },
   "presentation": {
-    "titre": "Connaissez-vous le chessboxing ?",
-    "texte": "<p>Imaginé en bande dessinée par Enki Bilal en 1992, le chessboxing connaît aujourd’hui un véritable essor. Compétitions, médias, combat à l’Olympia en juillet 2024 dans le cadre de l’Olympiade Culturelle de Paris : la discipline séduit un public toujours plus large.</p><p>La <a href=\"https://www.chessboxingfrance.fr/\">Fédération Chessboxing France</a> compte désormais près de 2 000 adhérents et une vingtaine de clubs actifs dans les plus grandes villes de France.</p><p>Fondé en 2019, Chessboxing Paris fait partie des pionniers. Le club fédère aujourd’hui une communauté d’environ 200 membres, portée par une quarantaine d’adhérents assidus.</p><p>Que vous soyez <strong>compétiteur</strong>, <strong>loisir</strong> ou <strong>débutant</strong> dans l'une ou même les deux disciplines, nous vous accueillerons avec un grand sourire, un gambit et un touche-épaule. Notre force est notre communauté bienveillante, alors rassurez-vous...</p><p>Nous sommes des joueurs d'échecs après tout 😈</p>"
+    "titre": "Tu connais le chessboxing ?",
+    "texte": "<p>Imaginé en bande dessinée par Enki Bilal en 1992, le chessboxing connaît aujourd’hui un véritable essor. Compétitions, médias, combat à l’Olympia en juillet 2024 dans le cadre de l’Olympiade Culturelle de Paris : la discipline séduit un public toujours plus large.</p><p>La <a href=\"https://www.chessboxingfrance.fr/\">Fédération Chessboxing France</a> compte désormais près de 2 000 adhérents et une vingtaine de clubs actifs dans les plus grandes villes de France.</p><p>Fondé en 2019, Chessboxing Paris est le premier club de France. Le club fédère aujourd’hui une communauté d’environ 200 membres, portée par une quarantaine d’adhérents assidus.</p><p>Que tu sois <strong>compétiteur</strong>, <strong>loisir</strong> ou <strong>débutant</strong> dans l'une ou même les deux disciplines, on t'accueillera avec un grand sourire, un gambit et un touche-épaule. Notre force est notre communauté bienveillante, alors rassure-toi...</p><p>Nous sommes des joueurs d'échecs après tout 😈</p>"
   },
   "planning": {
     "titre": "Le planning de la semaine",
@@ -56,7 +56,7 @@
         "titre": "Tournoi ChessBar",
         "debut": "19:00",
         "fin": "20:00",
-        "lieu": "Application ChessBar"
+        "lieu": "ChessBar (sur place, parties sur l'app)"
       },
       {
         "jour": "Mercredi",
@@ -93,14 +93,14 @@
       {
         "jour": "Samedi",
         "discipline": "chessboxing",
-        "titre": "Sparring",
+        "titre": "Sparring chessboxing",
         "debut": "18:00",
         "fin": "20:00",
         "lieu": "Gymnase Buffault, Paris 9"
       },
       {
         "jour": "Dimanche",
-        "discipline": "boxe",
+        "discipline": "chessboxing",
         "titre": "Chessboxing",
         "debut": "10:00",
         "fin": "12:00",
@@ -120,36 +120,36 @@
   },
   "histoire": {
     "titre": "Déjà 7 ans d’existence",
-    "texte": "<p>Créé en 2019, Chessboxing Paris est un des pionniers du sport français.</p><p>Ce qui n’était que quelques copains qui s’entraînaient dans un parc est aujourd’hui le club le plus développé de France, avec +50 adhérents par an et une communauté privée de +180 personnes curieuses et passionnées.</p>"
+    "texte": "<p>Créé en 2019, Chessboxing Paris est le premier club de France.</p><p>Ce qui n’était que quelques copains qui s’entraînaient dans un parc est aujourd’hui le premier club de France, avec environ 200 membres, dont une quarantaine d'adhérents assidus.</p>"
   },
   "services": {
-    "titre": "Devenez le chessboxer de demain",
-    "intro": "Nous proposons un accompagnement complet. Échecs, boxe, sparring et tournois, pour progresser sur tous les fronts, rapidement.",
+    "titre": "Deviens le chessboxer de demain",
+    "intro": "On t'accompagne de A à Z. Échecs, boxe, sparring et tournois, pour progresser sur tous les fronts, rapidement.",
     "cartes": [
       {
         "titre": "Cours de boxe exclusifs",
-        "texte": "2 fois par semaine, rendez-vous au Racing Club de France, une institution du sport et du monde de la boxe, pour vous entraîner avec leurs meilleurs coachs.",
+        "texte": "2 fois par semaine, rendez-vous au Racing Club de France, une institution du sport et du monde de la boxe, pour t'entraîner avec leurs meilleurs coachs.",
         "image": "img/accueil/boxe-racing.jpg",
         "image_alt": "Sparring en plein air entre deux membres du club",
         "credit": ""
       },
       {
         "titre": "Entraînements de chessboxing",
-        "texte": "Le week-end, rejoignez les cours de 2 heures pour travailler votre cardio, condition physique, boxe technique, et mise en situation.",
+        "texte": "Le week-end, rejoins les séances de 2 heures pour travailler ton cardio, condition physique, boxe technique, et mise en situation.",
         "image": "img/accueil/entrainement.jpg",
         "image_alt": "Entraînement de chessboxing en salle, parties d'échecs en gants",
         "credit": ""
       },
       {
-        "titre": "Montez sur le ring",
-        "texte": "Tous les mois, faites un ou plusieurs sparring contre un chessboxer du club pour vous entraîner et vous dépasser sur le ring.",
+        "titre": "Monte sur le ring",
+        "texte": "Tous les mois, fais un ou plusieurs sparrings contre un chessboxer du club pour t'entraîner et te dépasser sur le ring.",
         "image": "img/accueil/ring-ifc.jpg",
         "image_alt": "Entrée d'un combattant dans la salle lors d'un Intellectual Fight Club",
         "credit": "Crédit photo : Intellectual Fight Club - Yann Castanier"
       },
       {
         "titre": "Cours & tournois d'échecs",
-        "texte": "Chaque semaine, participez aux cours par niveaux ou aux tournois organisés avec notre partenaire le Blitz Society.",
+        "texte": "Chaque semaine, participe aux cours par niveaux ou aux tournois organisés avec notre partenaire le Blitz Society.",
         "image": "img/accueil/echecs.jpg",
         "image_alt": "Pièces d'échecs blanches sur l'échiquier",
         "credit": ""
@@ -218,7 +218,7 @@
   ],
   "essor": {
     "titre": "Un sport en plein essor",
-    "texte": "<p>La France est un des pays où le chessboxing se développe le plus rapidement. Les pratiquants se multiplient, les clubs émergent dans tout le pays, des évènements de rencontres s'organisent. Entre IFC et Fédération Chessboxing France, découvrez la progression du sport dans tout le pays.</p>",
+    "texte": "<p>La France est un des pays où le chessboxing se développe le plus rapidement. Les pratiquants se multiplient, les clubs émergent dans tout le pays, des évènements de rencontres s'organisent. Entre IFC et Fédération Chessboxing France, découvre la progression du sport dans tout le pays.</p>",
     "image": "img/accueil/essor.jpg",
     "image_alt": "Membres du club pendant une séance d'échecs en gants",
     "boutons": [
@@ -233,21 +233,21 @@
     ]
   },
   "formules": {
-    "titre": "Rejoignez le Club Chessboxing Paris",
-    "intro": "Que vous soyez novices et curieux ou aspirez à devenir champion du monde, nous vous proposons des options différentes et adaptées.",
+    "titre": "Rejoins le club Chessboxing Paris",
+    "intro": "Que tu sois novice et curieux ou que tu vises un titre de champion du monde, il y a une formule pour toi.",
     "liste": [
       {
         "nom": "Formule Chauffe Marcel",
         "prix": "50 €",
         "prix_plein": "",
-        "duree": "une fois seulement",
+        "duree": "une fois par saison",
         "prix_reduit": "",
         "prix_couple": "",
-        "texte": "Une affiliation symbolique pour soutenir le club et rester impliqué dans la communauté.",
+        "texte": "Pour découvrir le club : 5 séances, seul ou à deux.",
         "points": [
           "5 séances cours & sparring",
-          "Affiliation à la Fédération",
-          "Valable pour la séance du samedi et du dimanche"
+          "Partageable à deux",
+          "Séances du samedi et du dimanche, et tournoi ChessBar du mardi"
         ],
         "lien": "https://espace.chessboxingparis.com/rejoindre?formule=chauffe",
         "mise_en_avant": false
@@ -256,9 +256,9 @@
         "nom": "Formule Chessboxer",
         "prix": "250 €",
         "prix_plein": "400 €",
-        "duree": "tarif mi-saison, jusqu'en juin 2027",
+        "duree": "tarif mi-saison, jusqu'au 31 août 2027",
         "prix_reduit": "200 €",
-        "prix_couple": "420 €",
+        "prix_couple": "400 €",
         "texte": "Un accompagnement global aux échecs et en boxe, pour progresser quand on débute.",
         "points": [
           "Cours d'échecs hebdomadaires",
@@ -273,9 +273,9 @@
         "nom": "Formule Ultimate",
         "prix": "450 €",
         "prix_plein": "650 €",
-        "duree": "tarif mi-saison, jusqu'en juin 2027",
-        "prix_reduit": "315 €",
-        "prix_couple": "630 €",
+        "duree": "tarif mi-saison, jusqu'au 31 août 2027",
+        "prix_reduit": "360 €",
+        "prix_couple": "720 €",
         "texte": "",
         "points": [
           "Toute la Formule Chessboxer",
@@ -285,7 +285,7 @@
         "mise_en_avant": false
       }
     ],
-    "note": "Tarifs de mi-saison, déjà appliqués. Tarif réduit : justificatif à montrer au bureau en séance. En couple : un seul paiement pour vos deux abonnements."
+    "note": "Tarifs de mi-saison, déjà appliqués. Tarif réduit : justificatif à montrer au bureau en séance. En couple : un seul paiement pour vos deux abonnements, chacun son compte."
   },
   "faq": {
     "titre": "Questions fréquentes",
@@ -296,29 +296,29 @@
       },
       {
         "question": "Est-ce que je peux essayer même si je suis débutant.e ?",
-        "reponse": "<p>Absolument. Nos cours sont ouverts à tout le monde, peu importe votre niveau de boxe ou d'échecs. Vous êtes là pour apprendre et nous vous accompagnons tout au long du processus.</p>"
+        "reponse": "<p>Absolument. Nos cours sont ouverts à tout le monde, peu importe ton niveau de boxe ou d'échecs. Tu es là pour apprendre et on t'accompagne tout du long.</p>"
       },
       {
-        "question": "Proposez-vous un cours d'essai gratuit ?",
-        "reponse": "<p>Les cours d'essai sont accessibles par cooptation de nos membres mais nous avons créé la formule « Chauffe Marcel » à 50 € pour 5 cours de 2h pendant les créneaux du week-end. Parfait pour venir découvrir l'atmosphère et vous immerger dans le chessboxing.</p>"
+        "question": "Y a-t-il une séance d'essai gratuite ?",
+        "reponse": "<p>Oui : les séances ouvertes, avec un simple compte sur l'espace membre, ou une invitation d'un membre. Pour aller plus loin, la formule « Chauffe Marcel » à 50 € donne 5 séances de 2h, partageables à deux. Parfait pour découvrir l'atmosphère et t'immerger dans le chessboxing.</p>"
       },
       {
         "question": "Puis-je prendre un abonnement mensuel ?",
-        "reponse": "<p>Non, nous ne proposons pas d'abonnement mensuel. Vous pouvez prendre une formule « Chauffe Marcel », ou un abonnement annuel dont le tarif est dégressif au fil de l'année. La formule « Chauffe Marcel » peut être partagée par deux personnes.</p>"
+        "reponse": "<p>Non, pas d'abonnement mensuel. Tu peux prendre une formule « Chauffe Marcel » (une fois par saison), ou un abonnement annuel dont le tarif est dégressif au fil de l'année. La formule « Chauffe Marcel » peut être partagée par deux personnes.</p>"
       },
       {
-        "question": "Est-ce que je peux m'abonner en milieu d'année, et si oui, combien ça coûte ?",
-        "reponse": "<p>Oui, il est possible de s'abonner tout au long de l'année. Le tarif est mis à jour pour la rentrée du 1er janvier de chaque année.</p>"
+        "question": "Est-ce que je peux m'abonner en milieu d'année, et combien ça coûte ?",
+        "reponse": "<p>Oui, il est possible de s'abonner tout au long de l'année. Le tarif de mi-saison s'applique jusqu'au 31 août, fin de la saison.</p>"
       },
       {
         "question": "Est-ce que je risque de me blesser pendant les cours ?",
-        "reponse": "<p>Bien qu'il n'y ait pas de risque zéro, il est peu probable de vous blesser gravement pendant les cours. Bien sûr, ce sont des cours de boxe, mais tout est à la touche et sous l'œil vigilant des coachs.</p>"
+        "reponse": "<p>Bien qu'il n'y ait pas de risque zéro, il est peu probable de te blesser gravement pendant les séances. Bien sûr, ce sont des cours de boxe, mais tout est à la touche et sous l'œil vigilant des coachs.</p>"
       }
     ]
   },
   "cta": {
-    "titre": "Venez découvrir le chessboxing",
-    "texte": "Avec la formule « Chauffe Marcel » à 50 € vous bénéficiez de 5 cours de 2h pendant les créneaux du week-end.",
+    "titre": "Viens découvrir le chessboxing",
+    "texte": "Avec la formule « Chauffe Marcel » à 50 €, tu as 5 séances de 2h, partageables à deux.",
     "bouton": "Je veux la formule « Chauffe Marcel »",
     "lien": "https://espace.chessboxingparis.com/rejoindre?formule=chauffe"
   },
