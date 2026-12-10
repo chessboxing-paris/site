@@ -1,11 +1,13 @@
-/* CHESSBOXING PARIS · styles communs — design « Ardoise douce »
-   Ardoise et gris doux pour lire et naviguer ; or, noir et crème seulement pour l'action principale. */
-:root{--bg:#1d2126;--surf:#242a30;--surf2:#2a3138;--surf3:#323a42;--line:#2d343b;--line2:#3a434c;
-  --text:#e4e0d8;--fort:#f4f1ea;--doux:#9aa3ad;--nav:#b2bac3;--or:#F2B54F;--noir:#0b0b0c;--creme:#f4f1ea;
+/* CHESSBOXING PARIS · styles communs — design « Gris perle, filet doré »
+   Contenu clair (gris perle, cartes blanches), en-tête et pied de page ardoise soulignés d'un filet doré.
+   --or : fonds et boutons ; --or-t : or foncé, lisible quand il sert de couleur de texte sur fond clair. */
+:root{--bg:#f1f3f5;--surf:#ffffff;--surf2:#f7f8fa;--surf3:#e6e9ed;--line:#d9dee4;--line2:#c3cad2;
+  --text:#1f252b;--fort:#111417;--doux:#56606b;--nav:#3a434c;--or:#F2B54F;--or-t:#94600a;--noir:#0b0b0c;--creme:#f4f1ea;
+  --ardoise:#1d2126;--ombre:0 1px 2px rgba(17,20,23,.06),0 6px 18px rgba(17,20,23,.05);
   --ink:#111827;--os:#f6f1e7;--gris:#6b6459;--trait:#e5dfd3}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-[id]{scroll-margin-top:72px}
+[id]{scroll-margin-top:76px}
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
 .s-c img,.s-top img,.s-foot img{max-width:100%;display:block}
 .s-c a,.s-top a,.s-foot a{color:inherit}
@@ -19,16 +21,18 @@ body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background
 .s-c .s-btn{color:var(--noir)}.s-c .s-btn.s-ghost{color:var(--fort)}
 .s-btns{display:flex;flex-wrap:wrap;gap:12px}
 .s-skip{position:absolute;left:-999px}.s-skip:focus{left:10px;top:10px;z-index:99;background:#fff;padding:8px}
-:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+:focus-visible{outline:3px solid var(--or-t);outline-offset:2px}
+.s-top :focus-visible,.s-foot :focus-visible{outline-color:var(--or)}
 
 /* En-tête */
-.s-top{background:var(--bg);color:var(--fort);position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line)}
+.s-top,.s-foot{--bg:#1d2126;--surf:#242a30;--surf2:#2a3138;--surf3:#323a42;--line:#2d343b;--line2:#3a434c;--text:#e4e0d8;--fort:#f4f1ea;--doux:#9aa3ad;--nav:#b2bac3;--or-t:#F2B54F}
+.s-top{background:var(--bg);color:var(--fort);position:sticky;top:0;z-index:50;border-bottom:3px solid var(--or)}
 .s-top .s-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
 .s-top .s-logo img{height:26px;width:auto;opacity:.92}
 .s-top nav{display:flex;align-items:center;gap:22px}
 .s-top nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--nav)}
 .s-top nav a:hover{color:var(--fort)}
-.s-top nav a[aria-current]{color:var(--or)}
+.s-top nav a[aria-current]{color:var(--or-t)}
 .s-top nav .s-btn{padding:10px 16px;font-size:14px;color:var(--noir)}
 .s-top nav .s-btn:hover{color:var(--noir)}
 .s-top .s-soc{display:flex;gap:14px}
@@ -37,7 +41,7 @@ body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background
 .s-grp .s-gl{background:none;border:0;color:var(--nav);font:inherit;padding:0;cursor:pointer;font-weight:500;font-size:15px;display:inline-flex;align-items:center;gap:6px}
 .s-grp .s-gl:hover{color:var(--fort)}
 .s-grp .s-gl::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .15s}
-.s-grp.s-on .s-gl{color:var(--or)}
+.s-grp.s-on .s-gl{color:var(--or-t)}
 .s-grp.s-open .s-gl{color:var(--fort)}
 .s-grp.s-open .s-gl::after{transform:rotate(-135deg) translateY(-1px)}
 .s-grp .s-sub{display:none;position:absolute;top:100%;left:-12px;min-width:250px;background:var(--surf);border:1px solid var(--line2);border-radius:12px;padding:8px;margin-top:0;box-shadow:0 16px 40px rgba(0,0,0,.35)}
@@ -50,7 +54,7 @@ body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background
 .s-burger svg{width:22px;height:22px;fill:currentColor}
 @media (max-width:900px){
   .s-burger{display:inline-flex}
-  .s-top nav{display:none;position:absolute;left:0;right:0;top:72px;background:var(--bg);flex-direction:column;align-items:flex-start;gap:16px;padding:20px 24px 28px;border-bottom:1px solid var(--line)}
+  .s-top nav{display:none;position:absolute;left:0;right:0;top:75px;background:var(--bg);flex-direction:column;align-items:flex-start;gap:16px;padding:20px 24px 28px;border-bottom:1px solid var(--line)}
   .s-top.s-open nav{display:flex;max-height:calc(100vh - 72px);max-height:calc(100dvh - 72px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
   .s-grp .s-gl{color:var(--doux);font-size:12px;letter-spacing:.12em;text-transform:uppercase;pointer-events:none}
   .s-grp .s-gl::after{display:none}
@@ -59,7 +63,7 @@ body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background
 }
 
 /* Pied de page */
-.s-foot{background:#1a1e23;color:var(--doux);padding:48px 0 36px;font-size:14px;border-top:1px solid var(--line)}
+.s-foot{background:var(--bg);color:var(--doux);padding:48px 0 36px;font-size:14px;border-top:3px solid var(--or)}
 .s-foot .s-wrap{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:start}
 .s-foot img{height:88px;width:auto;border-radius:10px;opacity:.9}
 .s-foot a{color:var(--text);text-decoration:none}
