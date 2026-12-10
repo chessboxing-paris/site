@@ -118,7 +118,7 @@ content:
               - { name: texte, label: Texte, type: string }
               - { name: lien, label: Lien, type: string }
       - name: formules
-        label: Formules et tarifs
+        label: Formules et tarifs (page Nos formules)
         type: object
         fields:
           - { name: titre, label: Titre, type: string }
