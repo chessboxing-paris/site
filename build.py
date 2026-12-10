@@ -226,7 +226,7 @@ def hub(title, items):
 
 INSTA = ["DgBxs0eop31", "Dco3VckN-U9", "DcGhNyChSfr", "DbprEt3NckY", "DbV0cu9NyF9", "Dazqix5tEJd"]
 insta = ('<section><div class="s-wrap"><div class="s-kick">Instagram</div>'
-         '<h1 style="font-size:clamp(48px,8vw,96px);margin:10px 0 20px">Suivez la vie du club</h1>'
+         '<h1 style="font-size:clamp(48px,8vw,96px);margin:10px 0 20px">Suis la vie du club</h1>'
          '<p><a class="s-btn" href="https://www.instagram.com/chessboxingparis/" target="_blank" rel="noopener">@chessboxingparis</a></p>'
          '<div class="s-insta">' + "".join(
              f'<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/{c}/" data-instgrm-version="14"><a href="https://www.instagram.com/p/{c}/" target="_blank" rel="noopener">Voir la publication sur Instagram</a></blockquote>'
@@ -241,7 +241,7 @@ except Exception:
     pass
 
 page("", "Chessboxing Paris",
-     "Rejoignez le Chessboxing Paris, un club en plein essor qui rassemble vos passions : les échecs, la boxe, et ce sport unique et inédit qui combine les deux. Découvrez le chessboxing, sport inventé par Enki Bilal en 1992.",
+     "Rejoignez le Chessboxing Paris, un club en plein essor qui rassemble tes passions : les échecs, la boxe, et ce sport unique et inédit qui combine les deux. Découvre le chessboxing, sport inventé par Enki Bilal en 1992.",
      accueil.render(json.loads((ROOT / "content" / "accueil.json").read_text(encoding="utf-8"))), css="accueil.css", keywords=KEYWORDS, jsonld=ORG, cms=("file/accueil", "accueil"))
 
 _acc_data = json.loads((ROOT / "content" / "accueil.json").read_text(encoding="utf-8"))
@@ -258,7 +258,7 @@ page("vie-du-club/nos-champions", "Nos champions du monde · Chessboxing Paris",
      "Depuis 2022, Chessboxing Paris a formé plusieurs championnes et champions du monde de chessboxing WCBO. Retour en images sur leurs titres.",
      textes("vie-du-club-nos-champions.html"), keywords=KEYWORDS, own=False, cms=("file/" + CMS_FICHIERS["vie-du-club-nos-champions"], "vie-du-club-nos-champions"))
 page("vie-du-club/ig-chessboxingparis", "Notre Instagram · Chessboxing Paris",
-     "Suivez la vie du club Chessboxing Paris sur Instagram : entraînements, combats et coulisses.", insta, css="accueil.css")
+     "Suis la vie du club Chessboxing Paris sur Instagram : entraînements, combats et coulisses.", insta, css="accueil.css")
 
 page("competitions", "Compétitions · Chessboxing Paris", "Compétitions, règles, calendrier et résultats du chessboxing pour les combattants de Chessboxing Paris.",
      hub("Compétitions", COMP), css="accueil.css", index=True)

@@ -1,1 +1,2 @@
 vie-du-club/l-equipe.html
+vie-du-club/presse.html
