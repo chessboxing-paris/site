@@ -23,7 +23,8 @@
     "t019": "Chronologie des 5 Mondiaux",
     "t020": "Palmarès & photos Istanbul 2026",
     "t021": "Paroles de champions",
-    "t022": "Le secret du gymnase Buffault"
+    "t022": "Le secret du gymnase Buffault",
+    "t232": "Les combattants en dessins"
   },
   "s03": {
     "t023": "Une trajectoire unique",
@@ -131,6 +132,26 @@
     "t117": "Champion du monde 2026 · Pilier des Masters parisiens",
     "t118": "Acteur engagé de la vie et du rayonnement de Chessboxing Paris, Jérémy Marlin s'empare du titre mondial Masters -92 kg à Istanbul en novembre 2026 en s'imposant au temps au 5ème round face au Russe Konstantin Novinskii, couronnant une édition historique pour les vétérans du club.",
     "t119": "<span class=\"cbp-year-chip\">Or · Istanbul 2026</span>"
+  },
+  "s11": {
+    "t233": "Istanbul 2026, au trait",
+    "t234": "Sur le ring, à l'échiquier",
+    "t235": "Treize combattants du club, dessinés d'après leurs photos des Mondiaux d'Istanbul. Touche un dessin pour voir l'autre moitié du sport.",
+    "t236": "Sur le ring",
+    "t237": "À l'échiquier",
+    "t238": "Valentin Marcel",
+    "t239": "Lucille Ballarini",
+    "t240": "Jean-Baptiste Landy",
+    "t241": "Camille Pionnier",
+    "t242": "Jérémy Marlin",
+    "t243": "Paul Sergent",
+    "t244": "Jean-Yves Marty",
+    "t245": "Timothé Arby",
+    "t246": "Gwendal Le Floch",
+    "t247": "François Fugagnoli",
+    "t248": "Alexandre Johann",
+    "t249": "Jérôme Dargent",
+    "t250": "Mialy Rozec"
   },
   "s05": {
     "t120": "Récit des cinq éditions",
