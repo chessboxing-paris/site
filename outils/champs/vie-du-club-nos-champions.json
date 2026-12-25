@@ -120,6 +120,11 @@
     "name": "t022",
     "label": "Lien · Le secret du gymnase Buffault",
     "type": "string"
+   },
+   {
+    "name": "t232",
+    "label": "Lien · Les combattants en dessins",
+    "type": "string"
    }
   ]
  },
@@ -654,6 +659,103 @@
     "name": "t119",
     "label": "Texte · Or · Istanbul 2026",
     "type": "text"
+   }
+  ]
+ },
+ {
+  "name": "s11",
+  "label": "4 bis. Les combattants en dessins",
+  "type": "object",
+  "fields": [
+   {
+    "name": "t233",
+    "label": "Texte · Istanbul 2026, au trait",
+    "type": "string"
+   },
+   {
+    "name": "t234",
+    "label": "Titre · Sur le ring, à l'échiquier",
+    "type": "string"
+   },
+   {
+    "name": "t235",
+    "label": "Texte · Treize combattants du club, dessinés d'après…",
+    "type": "text"
+   },
+   {
+    "name": "t236",
+    "label": "Bouton · Sur le ring",
+    "type": "string"
+   },
+   {
+    "name": "t237",
+    "label": "Bouton · À l'échiquier",
+    "type": "string"
+   },
+   {
+    "name": "t238",
+    "label": "Nom · Valentin Marcel",
+    "type": "string"
+   },
+   {
+    "name": "t239",
+    "label": "Nom · Lucille Ballarini",
+    "type": "string"
+   },
+   {
+    "name": "t240",
+    "label": "Nom · Jean-Baptiste Landy",
+    "type": "string"
+   },
+   {
+    "name": "t241",
+    "label": "Nom · Camille Pionnier",
+    "type": "string"
+   },
+   {
+    "name": "t242",
+    "label": "Nom · Jérémy Marlin",
+    "type": "string"
+   },
+   {
+    "name": "t243",
+    "label": "Nom · Paul Sergent",
+    "type": "string"
+   },
+   {
+    "name": "t244",
+    "label": "Nom · Jean-Yves Marty",
+    "type": "string"
+   },
+   {
+    "name": "t245",
+    "label": "Nom · Timothé Arby",
+    "type": "string"
+   },
+   {
+    "name": "t246",
+    "label": "Nom · Gwendal Le Floch",
+    "type": "string"
+   },
+   {
+    "name": "t247",
+    "label": "Nom · François Fugagnoli",
+    "type": "string"
+   },
+   {
+    "name": "t248",
+    "label": "Nom · Alexandre Johann",
+    "type": "string"
+   },
+   {
+    "name": "t249",
+    "label": "Nom · Jérôme Dargent",
+    "type": "string"
+   },
+   {
+    "name": "t250",
+    "label": "Nom · Mialy Rozec",
+    "type": "string"
    }
   ]
  },
